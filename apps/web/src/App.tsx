@@ -1,37 +1,43 @@
-import { NavLink, Outlet } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Outlet } from 'react-router-dom';
+import { ToastViewport } from './components/Toast';
+import { useSessionStore } from './stores/session';
 
-const NAV: Array<{ to: string; label: string; end?: boolean }> = [
-  { to: '/', label: '今日', end: true },
-  { to: '/subjects/accounting', label: '学科' },
-  { to: '/subjects/comprehensive', label: '综合素质' },
-  { to: '/search', label: '搜索' },
-  { to: '/login', label: '登录' },
-];
-
-/** 脚手架壳：TopBar 最小锚点 + Outlet。正式外壳由 left-nav（T06）实现。 */
+/**
+ * 应用根：启动时拉一次 /api/auth/me（会话 + settings），应用主题，挂全局 Toast。
+ * 路由树见 router.tsx（login/register 在壳外，其余页面在 AppShell 内）。
+ */
 export function App() {
+  const theme = useSessionStore((s) => s.settings.theme);
+
+  useEffect(() => {
+    void useSessionStore.getState().loadMe();
+  }, []);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    const mq =
+      typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+        ? window.matchMedia('(prefers-color-scheme: dark)')
+        : null;
+    const apply = () => {
+      const resolved = theme === 'system' ? (mq?.matches ? 'dark' : 'light') : theme;
+      document.documentElement.setAttribute('data-theme', resolved);
+    };
+    apply();
+    if (mq && typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', apply);
+      return () => mq.removeEventListener('change', apply);
+    }
+    return undefined;
+  }, [theme]);
+
   return (
-    <div className="app-shell">
-      <header className="app-shell__bar">
-        <span className="app-shell__logo">accounting-site</span>
-        <nav className="app-shell__nav" aria-label="占位导航">
-          {NAV.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className={({ isActive }) =>
-                isActive ? 'app-shell__link is-active' : 'app-shell__link'
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </nav>
-      </header>
-      <main className="app-shell__main">
-        <Outlet />
-      </main>
-    </div>
+    <>
+      <Outlet />
+      <ToastViewport />
+    </>
   );
 }
+
+export default App;

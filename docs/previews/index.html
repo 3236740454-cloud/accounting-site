@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T05 · 风格预览导航 — 会计研习社</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#F3F3F0;color:#151515;font-family:"Helvetica Neue","Inter",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,p,ul{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header.top{padding:40px 0 8px}
+.kicker{font:600 11px/1.5 "SFMono-Regular",Consolas,monospace;letter-spacing:.12em;color:#D0261A;text-transform:uppercase;margin-bottom:8px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.12;letter-spacing:-.015em;font-weight:800;margin-bottom:10px}
+.lead{max-width:78ch;color:#55554f;font-size:14.5px}
+.status{display:inline-block;margin-top:12px;font:700 12px/1.6 "SFMono-Regular",Consolas,monospace;letter-spacing:.04em;background:#111;color:#fff;padding:3px 10px}
+.top-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.top-links a{display:inline-block;text-decoration:none;font-weight:700;font-size:13px;padding:8px 14px;border:1px solid #111;background:#fff}
+.top-links a:hover{background:#111;color:#fff}
+.top-links a.primary{background:#111;color:#fff}
+.top-links a.primary:hover{background:#D0261A;border-color:#D0261A}
+main{padding:26px 0 48px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media (min-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #DCDCD7;border-radius:4px;padding:20px 20px 16px;text-decoration:none;min-width:0}
+.card:hover{border-color:#111;box-shadow:4px 4px 0 #111}
+.swatch{display:flex;gap:0;margin-bottom:14px;height:26px;width:132px}
+.swatch i{flex:1 1 0;border:1px solid rgba(0,0,0,.12)}
+.card-k{font:600 10.5px/1.5 "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#6b6b65;margin-bottom:2px}
+.card h2{font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+.card p{color:#55554f;font-size:13px;margin-bottom:10px}
+.card-diffs{display:grid;gap:4px;margin-bottom:12px}
+.card-diffs li{font-size:12.5px;line-height:1.6;padding-left:12px;position:relative}
+.card-diffs li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;background:#D0261A}
+.card-diffs b{display:inline-block;margin-right:6px;font-size:10.5px;letter-spacing:.05em;border:1px solid #111;padding:0 4px;line-height:1.6;vertical-align:1px;font-weight:700}
+.go{margin-top:auto;font-size:13px;font-weight:700;color:#D0261A}
+.card:hover .go{text-decoration:underline;text-underline-offset:2px}
+.notes{margin-top:28px;background:#fff;border:1px solid #DCDCD7;padding:16px 20px;font-size:13px;color:#3a3a36}
+.notes h2{font-size:15px;font-weight:800;margin-bottom:6px;color:#151515}
+.notes ol{margin:0;padding-left:18px;display:grid;gap:4px}
+.notes code{font-family:"SFMono-Regular",Consolas,monospace;font-size:12px;background:#EFEFEB;padding:1px 5px}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid #D5D5D0;color:#6b6b65;font-size:12px;display:flex;flex-wrap:wrap;gap:4px 18px}
+footer a{color:#111;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:720px){.wrap{padding:0 12px}header.top{padding-top:24px}h1{font-size:27px}.card{padding:16px 14px 14px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">accounting-site · T05 · 2026-12-28</p>
+    <h1>会计研习社 · 风格预览导航</h1>
+    <p class="lead">同一屏内容（TopBar + 左侧双层栏 5 学科与章节树 + 今日推流卡 + 右侧 4 模块 + 手机 375 缩略 + 登录页缩略）做了 4 版纯静态预览。每份都是单文件自包含 HTML（内联 CSS、系统字体、无外链、无网络请求），浏览器直接双击打开即可；每版页面底部有「设计要点」说明块，标出主色 / accent 用法 / 字体 / 圆角 / 阴影 / 密度等差异。</p>
+    <span class="status">状态：待南哥选定</span>
+    <div class="top-links">
+      <a class="primary" href="对比.html">并排对比 →</a>
+      <a href="风格-A.html">方案 A</a>
+      <a href="风格-B.html">方案 B</a>
+      <a href="风格-C.html">方案 C</a>
+      <a href="风格-D.html">方案 D</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="cards">
+      <a class="card" href="风格-A.html">
+        <span class="swatch" aria-hidden="true"><i style="background:#F4EEE2"></i><i style="background:#9A2F1E"></i><i style="background:#2B241B"></i></span>
+        <span class="card-k">方案 A · Paper Ledger</span>
+        <h2>纸墨账簿</h2>
+        <p>暖纸、宋体、朱批：把账簿的克制感搬进学习界面。</p>
+        <ul class="card-diffs">
+          <li><b>主色</b>暖纸 #F4EEE2 + 墨 #2B241B，朱砂 #9A2F1E 只作「朱批」</li>
+          <li><b>字体</b>宋体显示 27px + 无衬线正文 15px / 行高 1.75</li>
+          <li><b>圆角 · 阴影</b>2–8px 小圆角，3px 双线 + 页边红线替代阴影</li>
+        </ul>
+        <span class="go">打开 风格-A.html →</span>
+      </a>
+      <a class="card" href="风格-B.html">
+        <span class="swatch" aria-hidden="true"><i style="background:#0A0E13"></i><i style="background:#4FD1C5"></i><i style="background:#D6E2EE"></i></span>
+        <span class="card-k">方案 B · Data Terminal</span>
+        <h2>数据终端</h2>
+        <p>深色终端、等宽数字、青绿光标：高密度刷题仪表盘。</p>
+        <ul class="card-diffs">
+          <li><b>主色</b>深墨 #0A0E13 + 青绿 #4FD1C5（唯一强调色）</li>
+          <li><b>字体</b>全等宽栈，正文 13px / 题干 22px</li>
+          <li><b>圆角 · 阴影</b>0–4px 直角，1px 描边 + 青色微光，点阵底</li>
+        </ul>
+        <span class="go">打开 风格-B.html →</span>
+      </a>
+      <a class="card" href="风格-C.html">
+        <span class="swatch" aria-hidden="true"><i style="background:#EFEBFF"></i><i style="background:#6C4DFF"></i><i style="background:#FFC53D"></i></span>
+        <span class="card-k">方案 C · Game Lobby</span>
+        <h2>游戏大厅</h2>
+        <p>电光紫 + 金色徽章 + 大圆角：把刷题做成闯关大厅。</p>
+        <ul class="card-diffs">
+          <li><b>主色</b>电光紫 #6C4DFF + 金 #FFC53D，淡紫底白卡浮起</li>
+          <li><b>字体</b>圆润无衬线 800 字重，题干 24px / 按钮 46px</li>
+          <li><b>圆角 · 阴影</b>10 / 16 / 24px 大圆角 + 三层紫色投影 + 立体底边</li>
+        </ul>
+        <span class="go">打开 风格-C.html →</span>
+      </a>
+      <a class="card" href="风格-D.html">
+        <span class="swatch" aria-hidden="true"><i style="background:#F2F2EF"></i><i style="background:#D0261A"></i><i style="background:#111111"></i></span>
+        <span class="card-k">方案 D · Swiss Minimal</span>
+        <h2>极简瑞士</h2>
+        <p>无衬线大字、网格、红黑：瑞士国际主义的理性面孔。</p>
+        <ul class="card-diffs">
+          <li><b>主色</b>瑞士红 #D0261A + 纯黑 #111，暖白 #F2F2EF 底</li>
+          <li><b>字体</b>单一无衬线族 800 字重，题干 32px / base 14px</li>
+          <li><b>圆角 · 阴影</b>0 圆角 0 阴影，2px 黑线 + 8px 红顶条</li>
+        </ul>
+        <span class="go">打开 风格-D.html →</span>
+      </a>
+  </div>
+
+  <section class="notes" aria-label="阅读说明">
+    <h2>怎么看</h2>
+    <ol>
+      <li>先打开 <a href="对比.html">对比.html</a> 看四版并排缩略与差异对照表（可直接双击，缩略实时渲染各版）。</li>
+      <li>再逐版打开 <code>风格-A/B/C/D.html</code>：顶部是 1440 设计宽主屏（会自动适配到 375 及以下，无横向溢出），下方是「设计要点」说明块，最后是手机 375 缩略与登录页缩略。</li>
+      <li>每版 token 草案（色板 / 字体 / 圆角 / 阴影 / 间距）见 <a href="README.md">README.md</a>；选定记录见 <a href="../design/风格选定.md">docs/design/风格选定.md</a>（当前「待南哥选定」）。</li>
+    </ol>
+  </section>
+
+  <footer>
+    <span>T05 · left-nav · 2026-12-28</span>
+    <a href="对比.html">对比</a>
+    <a href="README.md">README</a>
+    <a href="../design/风格选定.md">风格选定</a>
+  </footer>
+</main>
+</body>
+</html>

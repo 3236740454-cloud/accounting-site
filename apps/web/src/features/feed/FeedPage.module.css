@@ -1,0 +1,146 @@
+/* FeedPage 样式（05 §4.4 空态 / 异常态；05 §3 布局：内容列居中） */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  width: 100%;
+  min-height: 100%;
+  padding: var(--sp-4) var(--sp-3) var(--sp-6);
+}
+
+.staleBanner {
+  padding: var(--sp-2) var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--c-warn);
+  background: var(--c-surface);
+  border: 1px solid var(--c-warn);
+  border-radius: var(--r-md);
+  text-align: center;
+}
+
+.stage {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+}
+
+.centerBox,
+.emptyBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--sp-7) var(--sp-5);
+  text-align: center;
+  background: var(--c-surface);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-1);
+}
+
+.centerTitle,
+.emptyTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: var(--lh-tight);
+}
+
+.centerText {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 112px;
+  padding: 0 var(--sp-5);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--c-accent-contrast);
+  background: var(--c-accent);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--r-md);
+  cursor: pointer;
+}
+
+.primaryButton:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- 底部切换栏 ---------- */
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.navButton {
+  min-height: 44px;
+  min-width: 88px;
+  padding: 0 var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--c-text);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-full);
+  cursor: pointer;
+}
+
+.navButton:hover:not(:disabled) {
+  border-color: var(--c-accent);
+}
+
+.navButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.navButton:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.progress {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navButton,
+  .primaryButton {
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding: var(--sp-3) var(--sp-2) var(--sp-5);
+  }
+
+  .stage {
+    justify-content: flex-start;
+  }
+}

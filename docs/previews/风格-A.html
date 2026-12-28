@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>A 纸墨账簿 — 会计研习社 · T05 风格预览</title>
+<style>
+/* ============ T05 preview base (shared skeleton) ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--c-bg);color:var(--c-text);font-family:var(--font-body);font-size:var(--fs-base);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input{font:inherit;color:inherit}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:2px solid var(--c-focus);outline-offset:2px}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+
+/* ---- preview chrome ---- */
+.pv-bar{max-width:1440px;margin:0 auto;padding:18px 24px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.pv-bar__lead{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;min-width:0}
+.pv-kicker{font:600 11px/1.5 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--c-accent);border:1px solid currentColor;padding:2px 6px;border-radius:var(--r-sm);white-space:nowrap}
+.pv-name{font-family:var(--font-display);font-size:18px;font-weight:700;letter-spacing:.01em}
+.pv-desc{color:var(--c-text-muted);font-size:13px}
+.pv-nav{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:13px;align-items:center}
+.pv-nav a{color:var(--c-text-muted);text-decoration:none;border-bottom:1px solid transparent;padding:4px 0;white-space:nowrap}
+.pv-nav a:hover{color:var(--c-text)}
+.pv-nav a.is-on{color:var(--c-accent);border-bottom-color:var(--c-accent);font-weight:600}
+.pv-page{max-width:1440px;margin:0 auto;padding:0 24px 56px}
+
+/* ---- stage caption ---- */
+.stage__cap{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;margin:22px 0 10px;font:600 11px/1.5 var(--font-mono);letter-spacing:.06em;color:var(--c-text-muted);text-transform:uppercase}
+.stage__hint{font-weight:400;letter-spacing:0;text-transform:none;font-family:var(--font-body);font-size:12px}
+
+/* ---- product app shell ---- */
+.app{background:var(--c-bg);border:1px solid var(--c-border);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-2)}
+.topbar{display:flex;align-items:center;gap:12px 20px;padding:10px 20px;min-height:56px;background:var(--c-surface);border-bottom:1px solid var(--c-border);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 auto;font-family:var(--font-display);font-weight:700;font-size:17px;line-height:1;background:var(--c-accent);color:var(--c-accent-contrast);border-radius:var(--r-sm)}
+.logo-mark--sm{width:28px;height:28px;font-size:13px}
+.brand__txt{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand__txt strong{font-family:var(--font-display);font-size:var(--fs-lg);font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.brand__txt small{font-size:11px;color:var(--c-text-muted);white-space:nowrap}
+.search{flex:1 1 280px;min-width:0;display:flex;align-items:center;gap:8px;background:var(--c-surface-2);border:1px solid var(--c-border);border-radius:var(--r-md);padding:0 10px;height:40px}
+.search__ico{width:16px;height:16px;color:var(--c-text-muted);flex:0 0 auto}
+.search input{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;outline:none;font-size:14px;color:var(--c-text);padding:0}
+.search input::placeholder{color:var(--c-text-muted);opacity:1}
+.search kbd{font:11px/1.4 var(--font-mono);color:var(--c-text-muted);border:1px solid var(--c-border);border-radius:var(--r-sm);padding:2px 6px;background:var(--c-surface);white-space:nowrap;flex:0 0 auto}
+.topbar__right{display:flex;align-items:center;gap:14px;margin-left:auto;flex:0 0 auto}
+.ring{position:relative;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:0 0 auto}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:4}
+.ring__bg{stroke:var(--c-surface-2)}
+.ring__fg{stroke:var(--c-accent);stroke-linecap:round}
+.ring__txt{position:relative;font:600 9.5px/1 var(--font-mono);color:var(--c-text);letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ring__txt small{font-size:7px;color:var(--c-text-muted);font-weight:500}
+.me{display:flex;align-items:center;gap:8px}
+.avatar{display:inline-flex;width:32px;height:32px;border-radius:var(--r-full);align-items:center;justify-content:center;background:var(--c-surface-2);color:var(--c-text);border:1px solid var(--c-border);font-size:13px;font-weight:600;flex:0 0 auto}
+.me__name{font-size:13px;white-space:nowrap}
+
+/* ---- three-column shell ---- */
+.shell{display:grid;grid-template-columns:224px minmax(0,1fr) 304px;align-items:stretch}
+.sidebar{padding:14px 12px 18px 16px;border-right:1px solid var(--c-border);min-width:0}
+.main-col{padding:16px 20px 24px;min-width:0}
+.right-panel{padding:16px 16px 18px 14px;border-left:1px solid var(--c-border);min-width:0;display:flex;flex-direction:column;gap:14px}
+
+/* ---- left: two-level nav ---- */
+.subjects{display:flex;flex-direction:column;gap:2px}
+.subject{display:flex;align-items:center;gap:9px;padding:8px;border-radius:var(--r-sm);color:var(--c-text);text-decoration:none;font-size:14px;line-height:1.3;border:1px solid transparent;min-height:38px}
+.subject:hover{background:var(--c-surface-2)}
+.subject.is-active{background:var(--c-surface-2);font-weight:600}
+.s-ico{width:16px;height:16px;flex:0 0 auto;color:var(--c-text-muted)}
+.subject.is-active .s-ico{color:var(--c-accent)}
+.s-name{flex:1 1 auto;min-width:0;white-space:nowrap}
+.s-meta{font-size:10px;line-height:1;letter-spacing:.04em;padding:3px 5px;border-radius:var(--r-sm);border:1px solid var(--c-border);color:var(--c-text-muted);background:var(--c-surface);white-space:nowrap;flex:0 0 auto}
+.subject.is-active .s-meta{border-color:var(--c-accent);color:var(--c-accent)}
+.chapters{margin-top:16px}
+.panel-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 4px 8px;font-size:11px;letter-spacing:.08em;color:var(--c-text-muted);text-transform:uppercase;border-bottom:1px solid var(--c-border);margin-bottom:6px}
+.panel-h__meta{font-family:var(--font-mono);letter-spacing:0;text-transform:none}
+.chapter-list{display:flex;flex-direction:column;gap:1px}
+.chapter{display:flex;align-items:center;gap:8px;padding:7px 6px;text-decoration:none;color:var(--c-text);font-size:13px;line-height:1.35;border-radius:var(--r-sm);border-left:2px solid transparent;min-height:34px}
+.chapter:hover{background:var(--c-surface-2)}
+.ch-no{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);flex:0 0 auto}
+.ch-title{flex:1 1 auto;min-width:0}
+.ch-n{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);flex:0 0 auto}
+.chapter.is-current{font-weight:600;background:var(--c-surface-2);border-left-color:var(--c-accent)}
+.chapter.is-current .ch-no{color:var(--c-accent)}
+.kp-list{margin:2px 0 6px 14px;padding-left:8px;border-left:1px dashed var(--c-border)}
+.kp{display:block;padding:6px 8px;font-size:12.5px;line-height:1.4;color:var(--c-text-muted);text-decoration:none;border-radius:var(--r-sm)}
+.kp:hover{color:var(--c-text);background:var(--c-surface-2)}
+.kp.is-current{color:var(--c-text);font-weight:600;background:var(--c-surface-2)}
+.kp.is-current::before{content:var(--kp-marker);color:var(--c-accent)}
+
+/* ---- feed ---- */
+.feed-head{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:10px}
+.feed-title{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;min-width:0}
+.feed-title strong{font-family:var(--font-display);font-size:var(--fs-lg);font-weight:700;letter-spacing:.01em}
+.feed-sub{font-size:11.5px;color:var(--c-text-muted);font-family:var(--font-mono);white-space:nowrap}
+.feed-date{font-size:11.5px;color:var(--c-text-muted);font-family:var(--font-mono);white-space:nowrap}
+.card{position:relative;background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-md);padding:18px 20px 16px;box-shadow:var(--sh-1);min-width:0}
+.card-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:12px}
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:11px;line-height:1;padding:4px 8px;border-radius:var(--r-full);white-space:nowrap}
+.tag--subject{background:var(--c-accent);color:var(--c-accent-contrast);font-weight:600;letter-spacing:.02em}
+.kp-ref{font-size:13px;font-weight:600;color:var(--c-text)}
+.q-ref{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);margin-left:auto;overflow-wrap:anywhere}
+.pin-btn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid var(--c-border);background:var(--c-surface);border-radius:var(--r-sm);color:var(--c-text-muted);flex:0 0 auto}
+.pin-btn svg{width:15px;height:15px}
+.pin-btn:hover{color:var(--c-accent);border-color:var(--c-accent)}
+.stem{font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:700;line-height:var(--lh-tight);letter-spacing:.01em;margin:4px 0 8px;overflow-wrap:break-word}
+.stem-sub{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);margin-bottom:14px}
+.options{display:flex;flex-direction:column;gap:8px;margin:6px 0 14px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;line-height:1.45;color:var(--c-text);min-height:44px}
+.opt:hover{border-color:var(--c-border-strong);background:var(--c-surface-2)}
+.opt-key{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:var(--r-full);border:1px solid var(--c-border-strong);font-family:var(--font-mono);font-size:12px;font-weight:600;flex:0 0 auto;color:var(--c-text-muted);background:var(--c-surface)}
+.opt-txt{flex:1 1 auto;min-width:0}
+.opt-mark{font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--c-success);white-space:nowrap;flex:0 0 auto;display:none}
+.opt.is-correct{border-color:var(--c-success)}
+.opt.is-correct .opt-mark{display:inline}
+.opt.is-correct .opt-key{background:var(--c-success);border-color:var(--c-success);color:var(--c-accent-contrast)}
+.verdict{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:2px 0 0}
+.verdict-badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:4px 9px;border-radius:var(--r-full);background:var(--c-success);color:var(--c-accent-contrast);white-space:nowrap}
+.verdict-ans{font-size:13px}
+.verdict-ans b{font-family:var(--font-mono);font-size:14px}
+.verdict-time{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);margin-left:auto;white-space:nowrap}
+.explain{background:var(--c-surface-2);border-radius:var(--r-sm);padding:12px 14px;margin:10px 0 14px;border-left:3px solid var(--c-accent)}
+.explain__h{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--c-text-muted);margin-bottom:4px;text-transform:uppercase}
+.explain p{font-size:14px;line-height:1.75}
+.meta-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 22px;padding:12px 0 2px;border-top:1px dashed var(--c-border)}
+.meta-block{min-width:0}
+.meta-label{font-size:11px;letter-spacing:.06em;color:var(--c-text-muted);margin-bottom:5px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.conf-level{font-size:10px;line-height:1.5;padding:0 6px;border-radius:var(--r-full);border:1px solid var(--c-success);color:var(--c-success);font-weight:600;letter-spacing:0;white-space:nowrap}
+.src{font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.src .mono{font-size:11.5px;color:var(--c-text)}
+.src-loc{color:var(--c-text-muted)}
+.src-sub{font-size:11.5px;color:var(--c-text-muted);margin-top:2px;overflow-wrap:anywhere}
+.dims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px}
+.dim{display:grid;grid-template-columns:auto minmax(20px,1fr) auto;align-items:center;gap:5px;font-size:10.5px;line-height:1.5;color:var(--c-text-muted);min-width:0}
+.dim-name{white-space:nowrap}
+.dim-bar{display:block;height:5px;border-radius:var(--r-full);background:var(--c-border);overflow:hidden}
+.dim-bar i{display:block;height:100%;width:var(--v);background:var(--c-accent);border-radius:inherit}
+.dim-val{font-family:var(--font-mono);font-size:10px;color:var(--c-text);white-space:nowrap}
+.card-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;font-size:14px;font-weight:600;border-radius:var(--r-sm);border:1px solid transparent;text-decoration:none;white-space:nowrap;line-height:1}
+.btn--primary{background:var(--c-accent);color:var(--c-accent-contrast);border-color:var(--c-accent)}
+.btn--primary:hover{filter:brightness(1.08)}
+.btn--ghost{background:transparent;color:var(--c-text-muted);border-color:var(--c-border)}
+.btn--ghost:hover{color:var(--c-text);border-color:var(--c-border-strong)}
+.btn--block{width:100%}
+.foot-note{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);margin-left:auto}
+
+/* ---- right panel modules ---- */
+.rp-mod{min-width:0}
+.rp-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px;padding-bottom:5px;border-bottom:1px solid var(--c-border)}
+.rp-head h2{font-family:var(--font-display);font-size:13px;font-weight:700;letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+.rp-mark{font-family:var(--font-mono);font-size:10px;font-weight:600;color:var(--c-accent);letter-spacing:0}
+.rp-count{font-family:var(--font-mono);font-size:10px;line-height:1.5;color:var(--c-text-muted);border:1px solid var(--c-border);border-radius:var(--r-full);padding:0 6px;white-space:nowrap;flex:0 0 auto}
+.rp-list{display:flex;flex-direction:column}
+.rp-item{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;background:transparent;padding:7px 2px;font-size:12.5px;line-height:1.45;color:var(--c-text);border-bottom:1px dashed var(--c-border);border-radius:0}
+.rp-item:last-child{border-bottom:0}
+.rp-item:hover{color:var(--c-accent)}
+.rp-t{min-width:0;overflow-wrap:anywhere}
+.rp-m{font-family:var(--font-mono);font-size:10.5px;color:var(--c-text-muted);white-space:nowrap;flex:0 0 auto}
+
+/* ---- design notes ---- */
+.notes{background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-md);padding:20px 22px 18px;margin-top:22px;box-shadow:var(--sh-1);min-width:0}
+.notes__kicker{display:block;font:600 10.5px/1.5 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c-accent);margin-bottom:4px}
+.notes h2{font-family:var(--font-display);font-size:var(--fs-xl);font-weight:700;margin-bottom:6px}
+.notes h2 small{font-family:var(--font-mono);font-size:11px;color:var(--c-text-muted);font-weight:400;margin-left:8px;letter-spacing:0}
+.notes__lead{font-size:13.5px;color:var(--c-text-muted);margin-bottom:12px;max-width:82ch}
+.notes__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 26px;margin-bottom:12px}
+.notes__list li{font-size:13px;line-height:1.7;padding-left:14px;position:relative;min-width:0}
+.notes__list li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--c-accent)}
+.notes__list b{font-weight:700;margin-right:4px}
+.notes__foot{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:10px;border-top:1px dashed var(--c-border);font-size:12px;line-height:1.6;color:var(--c-text-muted)}
+.notes__meta{margin-left:auto}
+
+/* ---- thumbs: phone + login ---- */
+.thumbs{display:flex;flex-wrap:wrap;gap:28px 36px;align-items:flex-start}
+.thumb-col{min-width:0;max-width:100%}
+.thumb-col--phone{flex:0 1 375px;max-width:375px}
+.thumb-col--login{flex:1 1 380px;max-width:560px}
+.phone{width:100%;max-width:375px;border-radius:34px;background:var(--c-bg);border:1px solid var(--c-border-strong);box-shadow:var(--sh-2);padding:10px 10px 0;overflow:hidden}
+.phone__bar{display:flex;align-items:center;gap:8px;padding:4px 4px 10px}
+.phone__brand{font-family:var(--font-display);font-weight:700;font-size:14px;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone__ring{width:40px;height:40px}
+.phone__ring .ring__txt{font-size:8.5px}
+.phone__ring .ring__txt small{font-size:6.5px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--r-sm);border:1px solid var(--c-border);background:var(--c-surface);color:var(--c-text-muted);flex:0 0 auto}
+.icon-btn svg{width:18px;height:18px}
+.phone .icon-btn{width:44px;height:44px}
+.phone__card{background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-md);padding:12px 12px 14px}
+.p-top{display:flex;align-items:center;gap:6px;margin-bottom:8px;min-width:0}
+.p-tag{font-size:10px;line-height:1;padding:4px 7px;border-radius:var(--r-full);background:var(--c-accent);color:var(--c-accent-contrast);font-weight:600;white-space:nowrap;flex:0 0 auto}
+.p-kp{font-size:11.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.p-no{margin-left:auto;font:9px var(--font-mono);color:var(--c-text-muted);white-space:nowrap;flex:0 0 auto}
+.p-stem{font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.45;margin:4px 0 10px;overflow-wrap:anywhere}
+.p-opts{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.p-opt{display:flex;align-items:center;gap:8px;border:1px solid var(--c-border);border-radius:var(--r-sm);padding:8px 9px;font-size:12px;line-height:1.4;min-height:40px;background:var(--c-surface);min-width:0}
+.p-opt .k{width:20px;height:20px;border-radius:var(--r-full);border:1px solid var(--c-border-strong);display:inline-flex;align-items:center;justify-content:center;font:600 10px var(--font-mono);flex:0 0 auto;color:var(--c-text-muted)}
+.p-opt.is-correct{border-color:var(--c-success)}
+.p-opt.is-correct .k{background:var(--c-success);border-color:var(--c-success);color:var(--c-accent-contrast)}
+.p-ok{color:var(--c-success);font-weight:700;font-size:12px;margin-left:auto;flex:0 0 auto}
+.p-verdict{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:11px;font-weight:700;color:var(--c-success);margin-bottom:10px}
+.p-verdict-ans{font-weight:500;color:var(--c-text-muted);font-family:var(--font-mono);font-size:10.5px}
+.p-next{width:100%;min-height:44px}
+.phone__tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:10px -10px 0;background:var(--c-surface);border-top:1px solid var(--c-border)}
+.ptab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;min-width:0;text-decoration:none;color:var(--c-text-muted);font-size:10.5px;line-height:1.2;text-align:center}
+.ptab svg{width:20px;height:20px}
+.ptab.is-on{color:var(--c-accent);font-weight:600}
+
+.login-mini{display:flex;justify-content:center}
+.login-card{width:100%;max-width:400px;background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-lg);box-shadow:var(--sh-2);padding:24px 24px 20px;min-width:0}
+.login-head{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.login-head strong{font-family:var(--font-display);font-size:16px;display:block;line-height:1.3}
+.login-head small{font-size:11px;color:var(--c-text-muted)}
+.l-title{font-family:var(--font-display);font-size:var(--fs-xl);font-weight:700;margin-bottom:4px;line-height:1.3}
+.l-sub{font-size:12.5px;color:var(--c-text-muted);margin-bottom:16px}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12px;color:var(--c-text-muted);margin-bottom:4px}
+.field input{width:100%;height:42px;border:1px solid var(--c-border);background:var(--c-surface);border-radius:var(--r-sm);padding:0 12px;font-size:14px;color:var(--c-text)}
+.field input::placeholder{color:var(--c-text-muted);opacity:1}
+.links{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-top:12px;font-size:12px}
+.links a{color:var(--c-accent);text-decoration:none;border-bottom:1px solid transparent}
+.links a:hover{border-bottom-color:var(--c-accent)}
+
+/* ============ responsive ============ */
+@media (max-width:1080px){
+  [data-theme] .shell{grid-template-columns:208px minmax(0,1fr)}
+  [data-theme] .right-panel{grid-column:1 / -1;border-left:0;border-top:1px solid var(--c-border);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px;align-items:start}
+  [data-theme="c"] .right-panel{border-top:0}
+  [data-theme] .notes__list{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  [data-theme] .shell{grid-template-columns:minmax(0,1fr)}
+  [data-theme] .sidebar{order:2;border-right:0;border-top:1px solid var(--c-border)}
+  [data-theme="c"] .sidebar{border-top:0}
+  [data-theme] .main-col{order:1}
+  [data-theme] .right-panel{order:3;grid-template-columns:minmax(0,1fr)}
+  [data-theme] .meta-row{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  [data-theme] .pv-bar{padding:12px 14px 8px}
+  [data-theme] .pv-name{font-size:16px}
+  [data-theme] .pv-desc{font-size:12px}
+  [data-theme] .pv-nav{gap:2px 12px;font-size:12px}
+  [data-theme] .pv-page{padding:0 12px 40px}
+  [data-theme] .stage__cap{margin:16px 0 8px}
+  [data-theme] .topbar{padding:10px 12px;gap:8px 10px}
+  [data-theme] .brand__txt small{display:none}
+  [data-theme] .brand__txt strong{font-size:16px}
+  [data-theme] .search{order:3;flex-basis:100%;height:40px}
+  [data-theme] .me__name{display:none}
+  [data-theme] .ring{width:42px;height:42px}
+  [data-theme] .main-col{padding:12px 12px 16px}
+  [data-theme] .sidebar{padding:12px}
+  [data-theme] .right-panel{padding:12px;gap:16px}
+  [data-theme] .card{padding:14px 14px 16px}
+  [data-theme="a"] .card{padding:14px 12px 14px 20px}
+  [data-theme="a"] .card::before{left:8px}
+  [data-theme="d"] .card{padding:16px 14px 14px}
+  [data-theme] .stem{font-size:19px}
+  [data-theme="a"] .stem{font-size:20px}
+  [data-theme="d"] .stem{font-size:24px}
+  [data-theme] .dims{grid-template-columns:minmax(0,1fr)}
+  [data-theme] .thumbs{gap:20px}
+  [data-theme] .notes{padding:16px 14px 14px}
+  [data-theme] .notes__list{gap:8px 14px}
+  [data-theme] .notes__meta{margin-left:0}
+  [data-theme] .phone{border-radius:26px}
+  [data-theme] .login-card{padding:18px 16px 16px}
+}
+
+/* ============ A · 纸墨账簿（Paper Ledger） ============ */
+[data-theme="a"]{
+  color-scheme:light;
+  --c-bg:#F4EEE2;--c-surface:#FCF8EF;--c-surface-2:#EFE6D5;
+  --c-border:#D9CCB4;--c-border-strong:#B7A382;
+  --c-text:#2B241B;--c-text-muted:#6D6150;
+  --c-accent:#9A2F1E;--c-accent-contrast:#FFF9EE;
+  --c-success:#3D6B4E;--c-warn:#8A5F16;--c-danger:#A3281B;--c-info:#3C5A74;
+  --c-focus:#9A2F1E;
+  --font-display:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",SimSun,Georgia,serif;
+  --font-body:"PingFang SC","Microsoft YaHei","Noto Sans SC","Helvetica Neue",sans-serif;
+  --font-mono:"Cascadia Mono",Consolas,"SFMono-Regular",Menlo,monospace;
+  --fs-xs:12px;--fs-sm:13px;--fs-md:15px;--fs-lg:17px;--fs-xl:21px;--fs-2xl:27px;--fs-3xl:33px;
+  --fs-base:15px;--lh-tight:1.35;--lh-body:1.75;
+  --r-sm:2px;--r-md:4px;--r-lg:8px;--r-full:999px;
+  --sh-1:0 1px 0 rgba(43,36,27,.07);
+  --sh-2:0 3px 10px rgba(43,36,27,.09);
+  --sh-3:0 10px 26px rgba(43,36,27,.14);
+  --kp-marker:"▪ ";
+  --paper-line:rgba(154,47,30,.26);
+}
+[data-theme="a"] body{background:radial-gradient(1100px 480px at 50% -8%,rgba(255,252,244,.95),transparent 70%),var(--c-bg)}
+[data-theme="a"] .pv-kicker{font-family:var(--font-display);letter-spacing:.12em;border-radius:2px;border-color:var(--c-border-strong);color:var(--c-accent)}
+[data-theme="a"] .pv-name{letter-spacing:.06em}
+[data-theme="a"] .pv-nav a.is-on{font-weight:700}
+[data-theme="a"] .app{border:1px solid var(--c-border-strong);border-radius:4px;box-shadow:0 1px 0 rgba(43,36,27,.10),0 3px 10px rgba(43,36,27,.09)}
+[data-theme="a"] .topbar{padding:12px 20px;border-bottom:3px double var(--c-border-strong)}
+[data-theme="a"] .logo-mark{background:var(--c-accent);color:var(--c-accent-contrast);border-radius:3px;transform:rotate(-3deg);box-shadow:inset 0 0 0 2px rgba(255,249,238,.35),inset 0 0 0 3px var(--c-accent);font-size:17px}
+[data-theme="a"] .brand__txt strong{letter-spacing:.08em}
+[data-theme="a"] .brand__txt small{font-family:var(--font-display);letter-spacing:.06em}
+[data-theme="a"] .search{background:transparent;border-radius:2px;border-color:var(--c-border);border-bottom-color:var(--c-border-strong)}
+[data-theme="a"] .search kbd{border-radius:2px;background:transparent}
+[data-theme="a"] .avatar{border-radius:2px;background:transparent;border-color:var(--c-accent);color:var(--c-accent);font-family:var(--font-display);font-weight:700}
+[data-theme="a"] .ring__fg{stroke-linecap:butt}
+[data-theme="a"] .subject{border-radius:0;border-left:2px solid transparent;border-bottom:1px dotted var(--c-border);padding-left:8px}
+[data-theme="a"] .subject.is-active{background:transparent;border-left-color:var(--c-accent);font-family:var(--font-display);font-weight:700}
+[data-theme="a"] .subject.is-active .s-meta{background:transparent;border-color:var(--c-accent);color:var(--c-accent);border-radius:2px;font-family:var(--font-display)}
+[data-theme="a"] .s-meta{border-radius:2px;background:transparent}
+[data-theme="a"] .panel-h{border-bottom:1px dotted var(--c-border-strong);letter-spacing:.14em;font-family:var(--font-display);font-weight:700}
+[data-theme="a"] .chapter{border-radius:0;border-left:2px solid transparent;border-bottom:1px dotted var(--c-border);font-size:13.5px}
+[data-theme="a"] .chapter.is-current{background:transparent;border-left-color:var(--c-accent)}
+[data-theme="a"] .chapter:hover{background:rgba(239,230,213,.55)}
+[data-theme="a"] .kp-list{border-left:1px dotted var(--c-border-strong)}
+[data-theme="a"] .kp{font-family:var(--font-body)}
+[data-theme="a"] .kp.is-current{background:transparent;color:var(--c-accent)}
+[data-theme="a"] .feed-title strong{letter-spacing:.12em}
+[data-theme="a"] .card{padding:22px 24px 18px 30px;border:1px solid var(--c-border-strong);border-radius:2px;box-shadow:0 1px 0 rgba(43,36,27,.08)}
+[data-theme="a"] .card::before{content:"";position:absolute;left:14px;top:10px;bottom:10px;width:1px;background:var(--paper-line)}
+[data-theme="a"] .tag--subject{background:transparent;color:var(--c-accent);border:1px solid var(--c-accent);border-radius:2px;font-family:var(--font-display);font-weight:700;letter-spacing:.1em;padding:3px 7px}
+[data-theme="a"] .kp-ref{font-family:var(--font-display);font-size:14px}
+[data-theme="a"] .pin-btn{border-radius:2px}
+[data-theme="a"] .stem{font-size:var(--fs-2xl);line-height:1.5;letter-spacing:.02em}
+[data-theme="a"] .stem-sub{letter-spacing:.02em}
+[data-theme="a"] .opt{border-radius:2px;background:transparent;border-color:var(--c-border);padding:9px 12px}
+[data-theme="a"] .opt:hover{background:rgba(154,47,30,.04);border-color:var(--c-border-strong)}
+[data-theme="a"] .opt-key{background:transparent;border-radius:2px;border-color:var(--c-border-strong);font-family:var(--font-display)}
+[data-theme="a"] .opt.is-correct{border-color:var(--c-accent);background:rgba(154,47,30,.05)}
+[data-theme="a"] .opt.is-correct .opt-key{background:var(--c-accent);border-color:var(--c-accent);color:var(--c-accent-contrast)}
+[data-theme="a"] .opt.is-picked{box-shadow:inset 3px 0 0 var(--c-accent)}
+[data-theme="a"] .opt-mark{color:var(--c-accent);font-family:var(--font-display);font-weight:700}
+[data-theme="a"] .verdict-badge{background:var(--c-accent);color:var(--c-accent-contrast);border-radius:2px;font-family:var(--font-display);letter-spacing:.08em;padding:4px 10px}
+[data-theme="a"] .explain{background:rgba(239,230,213,.55);border-left:3px double var(--c-accent);border-radius:2px}
+[data-theme="a"] .explain__h{font-family:var(--font-display);letter-spacing:.3em}
+[data-theme="a"] .meta-row{border-top:1px dotted var(--c-border-strong)}
+[data-theme="a"] .conf-level{border-radius:2px;background:transparent}
+[data-theme="a"] .btn{border-radius:2px}
+[data-theme="a"] .btn--primary{font-family:var(--font-display);letter-spacing:.1em}
+[data-theme="a"] .btn--ghost{font-family:var(--font-display)}
+[data-theme="a"] .rp-head{border-bottom:3px double var(--c-border-strong)}
+[data-theme="a"] .rp-head h2{letter-spacing:.12em}
+[data-theme="a"] .rp-item{border-bottom:1px dotted var(--c-border)}
+[data-theme="a"] .rp-count{border-radius:2px;background:transparent}
+[data-theme="a"] .notes{border:1px solid var(--c-border-strong);border-radius:2px;box-shadow:0 2px 0 rgba(43,36,27,.06)}
+[data-theme="a"] .notes__kicker{font-family:var(--font-display);letter-spacing:.2em}
+[data-theme="a"] .notes__list li::before{border-radius:0;transform:rotate(45deg)}
+[data-theme="a"] .phone{border-radius:24px;box-shadow:0 2px 8px rgba(43,36,27,.10)}
+[data-theme="a"] .phone__card{border-radius:2px;box-shadow:inset 3px 0 0 var(--paper-line)}
+[data-theme="a"] .p-tag{border-radius:2px;background:transparent;color:var(--c-accent);border:1px solid var(--c-accent);font-family:var(--font-display)}
+[data-theme="a"] .p-opt{border-radius:2px}
+[data-theme="a"] .p-opt.is-correct{border-color:var(--c-accent)}
+[data-theme="a"] .p-opt.is-correct .k{background:var(--c-accent);border-color:var(--c-accent)}
+[data-theme="a"] .p-next{border-radius:2px;font-family:var(--font-display);letter-spacing:.08em}
+[data-theme="a"] .phone__tabs{border-top:1px solid var(--c-border-strong)}
+[data-theme="a"] .ptab.is-on{color:var(--c-accent)}
+[data-theme="a"] .login-card{border-radius:2px;border-color:var(--c-border-strong);box-shadow:0 2px 0 rgba(43,36,27,.08)}
+[data-theme="a"] .l-title{letter-spacing:.06em}
+[data-theme="a"] .field input{border-radius:2px;background:transparent}
+[data-theme="a"] .links a{font-family:var(--font-display)}
+</style>
+</head>
+<body>
+<header class="pv-bar">
+  <div class="pv-bar__lead">
+    <span class="pv-kicker">T05 · 风格预览</span>
+    <strong class="pv-name">方案 A · 纸墨账簿</strong>
+    <span class="pv-desc">Paper Ledger · 暖纸、宋体、细线，账簿感</span>
+  </div>
+  <nav class="pv-nav" aria-label="预览页导航">
+      <a href="index.html">导航</a>
+      <a href="对比.html">并排对比</a>
+      <a href="风格-A.html" class="is-on" aria-current="page">A 纸墨账簿</a>
+      <a href="风格-B.html">B 数据终端</a>
+      <a href="风格-C.html">C 游戏大厅</a>
+      <a href="风格-D.html">D 极简瑞士</a>
+  </nav>
+</header>
+<main class="pv-page">
+  <section class="stage" aria-label="桌面主屏：今日推流">
+    <div class="stage__cap"><span>01 · 桌面主屏 · 今日推流（1440 设计宽，自适应至 375）</span><span class="stage__hint">示例数据：一条已完成作答的推流卡 + 右侧面板 4 模块</span></div>
+    <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-mark" aria-hidden="true">账</span>
+        <div class="brand__txt"><strong>会计研习社</strong><small>CPA 日课 · 会计学主线</small></div>
+      </div>
+      <div class="search" role="search">
+        <svg class="search__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input type="search" placeholder="搜索知识点、题目（支持近义词）" aria-label="搜索知识点、题目（支持近义词）">
+        <kbd>/</kbd>
+      </div>
+      <div class="topbar__right">
+        
+      <span class="ring" role="progressbar" aria-valuemin="0" aria-valuemax="150" aria-valuenow="56" aria-label="今日进度 56 / 150">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring__bg" cx="22" cy="22" r="18"/><circle class="ring__fg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="70.86"/></svg>
+        <span class="ring__txt">56<small>/150</small></span>
+      </span>
+        <div class="me"><span class="avatar" aria-hidden="true">南</span><span class="me__name">南哥</span></div>
+      </div>
+    </header>
+      <div class="shell">
+      <aside class="sidebar" aria-label="学科与章节（左侧双层栏）">
+        <div class="panel-h"><span>学科</span><span class="panel-h__meta">5 个 · 同级</span></div>
+        <nav class="subjects" aria-label="一级学科">
+        <a class="subject is-active" href="#" aria-current="true"><svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="3.5" width="15" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="s-name">会计学</span><span class="s-meta">主线</span></a>
+        <a class="subject" href="#"><svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6"/><circle cx="7.5" cy="7.5" r="2.3"/><circle cx="16.5" cy="16.5" r="2.3"/></svg><span class="s-name">税法</span></a>
+        <a class="subject" href="#"><svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 20h12M4 8h16"/><path d="M4 8l-2.2 5.2h4.4zM20 8l-2.2 5.2h4.4z"/><circle cx="12" cy="4.5" r="1"/></svg><span class="s-name">经济法</span></a>
+        <a class="subject" href="#"><svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.4c0 4.4 2.9 7.8 7 9.8 4.1-2 7-5.4 7-9.8V5.8z"/></svg><span class="s-name">战略与风控</span></a>
+        <a class="subject" href="#"><svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.5 6 .9-4.3 4.2 1 6L12 17.3 6.7 20.1l1-6L3.4 9.9l6-.9z"/></svg><span class="s-name">综合素质</span></a>
+        </nav>
+        <div class="chapters">
+          <div class="panel-h"><span>会计学 · 章节</span><span class="panel-h__meta">24 KP</span></div>
+          <ol class="chapter-list"><li><a class="chapter" href="#"><span class="ch-no">01</span><span class="ch-title">总论</span><span class="ch-n">3</span></a></li><li><a class="chapter is-current" href="#" aria-current="true"><span class="ch-no">02</span><span class="ch-title">存货</span><span class="ch-n">4</span></a><ol class="kp-list"><li><a class="kp" href="#">存货的确认条件</a></li><li><a class="kp is-current" href="#" aria-current="true">存货的初始计量</a></li><li><a class="kp" href="#">发出存货的计量</a></li><li><a class="kp" href="#">存货的期末计量</a></li></ol></li><li><a class="chapter" href="#"><span class="ch-no">03</span><span class="ch-title">固定资产</span><span class="ch-n">4</span></a></li><li><a class="chapter" href="#"><span class="ch-no">04</span><span class="ch-title">无形资产</span><span class="ch-n">3</span></a></li><li><a class="chapter" href="#"><span class="ch-no">05</span><span class="ch-title">投资性房地产</span><span class="ch-n">2</span></a></li><li><a class="chapter" href="#"><span class="ch-no">06</span><span class="ch-title">长期股权投资</span><span class="ch-n">5</span></a></li><li><a class="chapter" href="#"><span class="ch-no">07</span><span class="ch-title">资产减值</span><span class="ch-n">3</span></a></li>
+          </ol>
+        </div>
+      </aside>
+        
+      <section class="main-col" aria-label="今日推流">
+        <div class="feed-head">
+          <div class="feed-title"><strong>今日推流</strong><span class="feed-sub">第 4 波 · 12 / 15</span></div>
+          <span class="feed-date">2026-12-28 · 周一</span>
+        </div>
+        <article class="card" aria-label="今日推流卡示例">
+          <div class="card-top">
+            <span class="tag tag--subject">会计学</span>
+            <span class="kp-ref">存货的初始计量</span>
+            <span class="q-ref">q.accounting.202612.0001</span>
+            <button class="pin-btn" type="button" aria-label="收藏本题（图钉）" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M8.5 3h7l-1 6 3 3.5h-11l3-3.5z"/></svg></button>
+          </div>
+          <h1 class="stem">下列各项中，不应计入外购存货成本的是（ ）。</h1>
+          <div class="stem-sub">单选题 · 难度 3/5 · 建议用时 45s</div>
+          <div class="options" role="group" aria-label="选项（示例：已选 C）">
+        <button class="opt" type="button" aria-pressed="false"><span class="opt-key">A</span><span class="opt-txt">购买价款</span></button>
+        <button class="opt" type="button" aria-pressed="false"><span class="opt-key">B</span><span class="opt-txt">入库前的挑选整理费</span></button>
+        <button class="opt is-correct is-picked" type="button" aria-pressed="true"><span class="opt-key">C</span><span class="opt-txt">运输途中的非正常损耗</span><span class="opt-mark">✓ 选对</span></button>
+        <button class="opt" type="button" aria-pressed="false"><span class="opt-key">D</span><span class="opt-txt">运输途中的合理损耗</span></button>
+          </div>
+          <div class="verdict">
+            <span class="verdict-badge">✓ 回答正确</span>
+            <span class="verdict-ans">正确答案 <b>C</b></span>
+            <span class="verdict-time">用时 32s</span>
+          </div>
+          <div class="explain">
+            <div class="explain__h">解析</div>
+            <p>运输途中的非正常损耗属于非正常消耗，计入当期损益，不计入存货采购成本。</p>
+          </div>
+          <div class="meta-row">
+            <div class="meta-block">
+              <div class="meta-label">来源</div>
+              <div class="src"><span class="mono">src.mof-2025-accounting</span><span class="src-loc"> · 第三章 存货 第一节</span></div>
+              <div class="src-sub">真题印证：2025-CPA-会计-单选-03</div>
+            </div>
+            <div class="meta-block">
+              <div class="meta-label">置信度 <b>0.89</b><span class="conf-level">已核验</span></div>
+              <div class="dims">
+                <span class="dim"><span class="dim-name">来源层级</span><span class="dim-bar" style="--v:85%"><i></i></span><span class="dim-val">0.85</span></span>
+                <span class="dim"><span class="dim-name">真题印证</span><span class="dim-bar" style="--v:100%"><i></i></span><span class="dim-val">1.00</span></span>
+                <span class="dim"><span class="dim-name">时效性</span><span class="dim-bar" style="--v:100%"><i></i></span><span class="dim-val">1.00</span></span>
+                <span class="dim"><span class="dim-name">多源一致</span><span class="dim-bar" style="--v:70%"><i></i></span><span class="dim-val">0.70</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="card-foot">
+            <button class="btn btn--primary" type="button">下一题 →</button>
+            <button class="btn btn--ghost" type="button">跳过</button>
+            <span class="foot-note">上滑 / ↓ 切下一题</span>
+          </div>
+        </article>
+      </section>
+        
+      <aside class="right-panel" aria-label="学习面板（4 模块）">
+        <section class="rp-mod" aria-label="错题">
+          <header class="rp-head"><h2><span class="rp-mark">01</span>错题</h2><span class="rp-count">10</span></header>
+          <ul class="rp-list">
+            <li><button class="rp-item" type="button"><span class="rp-t">固定资产的后续支出</span><span class="rp-m">错 3 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">存货跌价准备的转回</span><span class="rp-m">错 2 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">合同变更的收入确认</span><span class="rp-m">错 1 次</span></button></li>
+          </ul>
+        </section>
+        <section class="rp-mod" aria-label="易错点">
+          <header class="rp-head"><h2><span class="rp-mark">02</span>易错点</h2><span class="rp-count">10</span></header>
+          <ul class="rp-list">
+            <li><button class="rp-item" type="button"><span class="rp-t">存货的期末计量</span><span class="rp-m">错 8 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">长期股权投资的处置</span><span class="rp-m">错 6 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">递延所得税资产的确认</span><span class="rp-m">错 5 次</span></button></li>
+          </ul>
+        </section>
+        <section class="rp-mod" aria-label="近日重复搜索">
+          <header class="rp-head"><h2><span class="rp-mark">03</span>近日重复搜索</h2><span class="rp-count">3</span></header>
+          <ul class="rp-list">
+            <li><button class="rp-item" type="button"><span class="rp-t">存货跌价准备</span><span class="rp-m">3 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">合同资产</span><span class="rp-m">2 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">可收回金额</span><span class="rp-m">2 次</span></button></li>
+          </ul>
+        </section>
+        <section class="rp-mod" aria-label="重复做错">
+          <header class="rp-head"><h2><span class="rp-mark">04</span>重复做错</h2><span class="rp-count">4</span></header>
+          <ul class="rp-list">
+            <li><button class="rp-item" type="button"><span class="rp-t">固定资产的后续支出</span><span class="rp-m">错 3 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">存货跌价准备的转回</span><span class="rp-m">错 2 次</span></button></li>
+            <li><button class="rp-item" type="button"><span class="rp-t">固定资产折旧方法变更</span><span class="rp-m">错 2 次</span></button></li>
+          </ul>
+        </section>
+      </aside>
+      </div>
+    </div>
+  </section>
+  <section class="notes" aria-labelledby="notes-title">
+    <span class="notes__kicker">02 · 设计要点 · Design Notes</span>
+    <h2 id="notes-title">方案 A · 纸墨账簿 <small>Paper Ledger · 主题 A</small></h2>
+    <p class="notes__lead">用账簿的克制感承载每天 150 题：暖纸、宋体、朱批——学的是会计，界面也像一本摊开的账。</p>
+    <ul class="notes__list">
+      <li><b>主色</b> 暖纸 #F4EEE2 打底、墨色 #2B241B 书写；朱砂 #9A2F1E 只当「朱批」——Logo 印章、当前章节左线、选对圈与主按钮。</li>
+      <li><b>字体</b> 显示一律宋体栈（Songti SC → SimSun 回退），题干 27px；正文无衬线 15px / 行高 1.75；等宽只给题号与数值。</li>
+      <li><b>圆角 / 阴影</b> 2 / 4 / 8px 极小圆角、几乎无投影——靠 3px 双线、虚线分隔和卡内「账簿页边红线」建立层次。</li>
+      <li><b>密度</b> 中低：卡内边距 22–30px、选项高 44px、题干行高 1.5；右面板条目 7px 行距 + 点线分隔。</li>
+      <li><b>角标 accent 用法</b> 学科 tag 是朱砂描边方章而非实心色块；「回答正确」用朱批色替代通用绿；置信度徽标保留墨绿小圆章。</li>
+    </ul>
+    <div class="notes__foot"><span class="notes__risk">注意：宋体 12px 以下易发虚（Windows 回退 SimSun 更明显）；小字（题号、计数、标签）留给无衬线 / 等宽。</span><span class="notes__meta">token 草案见 README.md 对照表 · 字母：账 · 键盘提示：/</span></div>
+  </section>
+  <section class="thumbs-wrap" aria-label="手机与登录缩略">
+    <div class="stage__cap"><span>03 · 手机端（375）与登录页缩略</span><span class="stage__hint">手机底部 4 tab：今日 / 学科 / 综合素质 / 搜索</span></div>
+    <div class="thumbs">
+      <div class="thumb-col thumb-col--phone">
+      <div class="phone" aria-label="手机端 375 宽缩略">
+        <div class="phone__bar">
+          <span class="logo-mark logo-mark--sm" aria-hidden="true">账</span>
+          <span class="phone__brand">会计研习社</span>
+          
+      <span class="ring phone__ring" role="progressbar" aria-valuemin="0" aria-valuemax="150" aria-valuenow="56" aria-label="今日进度 56 / 150">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring__bg" cx="22" cy="22" r="18"/><circle class="ring__fg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="70.86"/></svg>
+        <span class="ring__txt">56<small>/150</small></span>
+      </span>
+          <button class="icon-btn" type="button" aria-label="打开右侧面板"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M14.5 4v16"/></svg></button>
+        </div>
+        <div class="phone__card">
+          <div class="p-top"><span class="p-tag">会计学</span><span class="p-kp">存货的初始计量</span><span class="p-no">0001</span></div>
+          <h3 class="p-stem">下列各项中，不应计入外购存货成本的是（ ）。</h3>
+          <div class="p-opts">
+          <div class="p-opt"><span class="k">A</span><span>购买价款</span></div>
+          <div class="p-opt"><span class="k">B</span><span>入库前的挑选整理费</span></div>
+          <div class="p-opt is-correct"><span class="k">C</span><span>运输途中的非正常损耗</span><span class="p-ok" aria-label="选对">✓</span></div>
+          <div class="p-opt"><span class="k">D</span><span>运输途中的合理损耗</span></div>
+          </div>
+          <div class="p-verdict"><span>✓ 回答正确</span><span class="p-verdict-ans">正确答案 C · 用时 32s</span></div>
+          <button class="btn btn--primary p-next" type="button">下一题 →</button>
+        </div>
+        <nav class="phone__tabs" aria-label="手机底部 4 tab">
+        <a class="ptab is-on" href="#" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m10 8.6 5.2 3.4-5.2 3.4z"/></svg><span>今日</span></a>
+        <a class="ptab" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 8.5 4.5L12 12.5 3.5 8z"/><path d="m4.5 12 7.5 4 7.5-4"/><path d="m4.5 15.8 7.5 4 7.5-4"/></svg><span>学科</span></a>
+        <a class="ptab" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.5 6 .9-4.3 4.2 1 6L12 17.3 6.7 20.1l1-6L3.4 9.9l6-.9z"/></svg><span>综合素质</span></a>
+        <a class="ptab" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>搜索</span></a>
+        </nav>
+      </div>
+      </div>
+      <div class="thumb-col thumb-col--login">
+      <div class="login-mini" aria-label="登录页缩略">
+        <div class="login-card">
+          <div class="login-head">
+            <span class="logo-mark" aria-hidden="true">账</span>
+            <div><strong>会计研习社</strong><small>CPA 日课 · 每日 150 题</small></div>
+          </div>
+          <h2 class="l-title">登录 / 注册</h2>
+          <p class="l-sub">登录后学习记录跨设备同步</p>
+          <label class="field"><span>邮箱</span><input type="email" placeholder="you@example.com" autocomplete="username"></label>
+          <label class="field"><span>密码</span><input type="password" placeholder="请输入密码" autocomplete="current-password"></label>
+          <button class="btn btn--primary btn--block" type="button">登录</button>
+          <div class="links"><a href="#">还没有账号？去注册</a><a href="#">忘记密码？</a></div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* Toast（05 §9）：自动消失 3s；aria-live polite。 */
+.viewport {
+  position: fixed;
+  right: var(--sp-4);
+  bottom: var(--sp-4);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-2);
+  max-width: min(360px, calc(100vw - 2 * var(--sp-4)));
+  pointer-events: none;
+}
+
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: var(--sp-3) var(--sp-4);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--c-text);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-left: 4px solid var(--c-info);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-3);
+  overflow-wrap: anywhere;
+}
+.success {
+  border-left-color: var(--c-success);
+}
+.error {
+  border-left-color: var(--c-danger);
+}
+.warn {
+  border-left-color: var(--c-warn);
+}
+.info {
+  border-left-color: var(--c-info);
+}
+
+@media (max-width: 767px) {
+  .viewport {
+    right: var(--sp-3);
+    left: var(--sp-3);
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+    align-items: stretch;
+    max-width: none;
+  }
+}

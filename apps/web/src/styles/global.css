@@ -107,3 +107,16 @@ a {
   margin: var(--sp-2) 0;
   color: var(--c-text-muted);
 }
+
+/* 屏幕阅读器专用文本（left-nav T06 追加）：仅视觉隐藏，仍可被辅助技术读取。 */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

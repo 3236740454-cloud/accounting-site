@@ -1,0 +1,88 @@
+/* EmptyState / ErrorState / Skeleton（05 §9）。 */
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+  padding: var(--sp-5) var(--sp-4);
+  text-align: center;
+  color: var(--c-text);
+  background: var(--c-surface);
+  border: 1px dashed var(--c-border);
+  border-radius: var(--r-lg);
+  min-width: 0;
+}
+.compact {
+  padding: var(--sp-3);
+  gap: var(--sp-2);
+}
+.error {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--c-danger) 45%, var(--c-border));
+}
+.icon {
+  display: inline-flex;
+  color: var(--c-text-muted);
+}
+.error .icon {
+  color: var(--c-danger);
+}
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-tight);
+  overflow-wrap: anywhere;
+}
+.compact .title {
+  font-size: var(--fs-md);
+}
+.desc {
+  margin: 0;
+  max-width: 46ch;
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  overflow-wrap: anywhere;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+}
+
+/* Skeleton */
+.skeleton {
+  display: block;
+  max-width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--c-surface-2) 0%,
+    color-mix(in srgb, var(--c-surface-2) 55%, var(--c-surface)) 50%,
+    var(--c-surface-2) 100%
+  );
+  background-size: 200% 100%;
+  border-radius: var(--r-sm);
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: 100%;
+}
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}

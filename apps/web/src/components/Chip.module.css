@@ -1,0 +1,84 @@
+/* Chip / Tag（05 §9）：default / active；交互 chip 触控高度 ≥44px。 */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  max-width: 100%;
+  padding: 2px var(--sp-2);
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--c-text);
+  background: var(--c-surface-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.interactive {
+  min-height: 44px;
+  padding: 0 var(--sp-3);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+
+.interactive:hover,
+.interactive[data-state='hover'] {
+  border-color: var(--c-accent);
+}
+
+.interactive:focus-visible,
+.interactive[data-state='focus-visible'] {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.interactive[aria-pressed='true'],
+.active {
+  background: var(--c-accent);
+  color: var(--c-accent-contrast);
+  border-color: var(--c-accent);
+}
+
+.interactive:disabled,
+.interactive[data-state='disabled'] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tone-neutral {
+  background: var(--c-surface-2);
+  color: var(--c-text-muted);
+  border-color: var(--c-border);
+}
+.tone-accent {
+  background: color-mix(in srgb, var(--c-accent) 12%, var(--c-surface));
+  color: var(--c-accent);
+  border-color: color-mix(in srgb, var(--c-accent) 35%, var(--c-border));
+}
+.tone-success {
+  background: color-mix(in srgb, var(--c-success) 12%, var(--c-surface));
+  color: var(--c-success);
+  border-color: color-mix(in srgb, var(--c-success) 35%, var(--c-border));
+}
+.tone-warn {
+  background: color-mix(in srgb, var(--c-warn) 12%, var(--c-surface));
+  color: var(--c-warn);
+  border-color: color-mix(in srgb, var(--c-warn) 35%, var(--c-border));
+}
+.tone-danger {
+  background: color-mix(in srgb, var(--c-danger) 10%, var(--c-surface));
+  color: var(--c-danger);
+  border-color: color-mix(in srgb, var(--c-danger) 35%, var(--c-border));
+}
+.tone-info {
+  background: color-mix(in srgb, var(--c-info) 12%, var(--c-surface));
+  color: var(--c-info);
+  border-color: color-mix(in srgb, var(--c-info) 35%, var(--c-border));
+}

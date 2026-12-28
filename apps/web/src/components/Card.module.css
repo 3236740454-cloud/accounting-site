@@ -1,0 +1,61 @@
+/* Card（05 §9）：default / hover（可点击时）/ selected。 */
+.card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: var(--sp-4);
+  background: var(--c-surface);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-1);
+  text-align: left;
+  font: inherit;
+  transition:
+    border-color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard);
+}
+
+.interactive {
+  cursor: pointer;
+  appearance: none;
+}
+
+.interactive:hover:not(:disabled),
+.interactive[data-state='hover'] {
+  border-color: color-mix(in srgb, var(--c-accent) 45%, var(--c-border));
+  box-shadow: var(--sh-2);
+}
+
+.interactive:active:not(:disabled),
+.interactive[data-state='active'] {
+  background: var(--c-surface-2);
+}
+
+.interactive:focus-visible,
+.interactive[data-state='focus-visible'] {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.selected,
+.interactive[aria-pressed='true'] {
+  border-color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 6%, var(--c-surface));
+  box-shadow: 0 0 0 1px var(--c-accent);
+}
+
+.interactive:disabled,
+.interactive[data-state='disabled'] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.interactive[data-state='error'] {
+  border-color: var(--c-danger);
+}
+
+.flat {
+  box-shadow: none;
+}

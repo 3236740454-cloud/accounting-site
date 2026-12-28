@@ -1,0 +1,118 @@
+/* Drawer / Sheet / Modal（05 §9）：遮罩 + 焦点陷阱 + Esc 关闭。 */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  background: color-mix(in srgb, var(--c-text) 45%, transparent);
+  z-index: var(--z-drawer);
+}
+.backdropModal {
+  z-index: var(--z-modal);
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-4);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: var(--c-surface);
+  color: var(--c-text);
+  box-shadow: var(--sh-3);
+  outline: none;
+}
+.panel:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: -2px;
+}
+
+.sideLeft {
+  height: 100%;
+  max-width: 320px;
+  margin-right: auto;
+  border-right: 1px solid var(--c-border);
+}
+.sideRight {
+  height: 100%;
+  max-width: 340px;
+  margin-left: auto;
+  border-left: 1px solid var(--c-border);
+}
+.sideBottom {
+  max-height: min(85dvh, 720px);
+  margin-top: auto;
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  overflow: hidden;
+}
+.sheetBody {
+  overflow-y: auto;
+  max-height: 75dvh;
+}
+
+.modalPanel {
+  max-width: 560px;
+  max-height: min(86dvh, 760px);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--c-border);
+  flex: none;
+}
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-tight);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.closeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--c-text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-full);
+  cursor: pointer;
+}
+.closeBtn:hover {
+  background: var(--c-surface-2);
+  color: var(--c-text);
+}
+.closeBtn:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--sp-4);
+  overscroll-behavior: contain;
+}
+.footer {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border-top: 1px solid var(--c-border);
+}

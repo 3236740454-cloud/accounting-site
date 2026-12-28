@@ -1,0 +1,162 @@
+/* Button 五 variant × 状态（05 §9）；颜色全部来自 tokens.css 变量。 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: 0 var(--sp-4);
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  border-radius: var(--r-full);
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
+}
+
+.btn:focus-visible,
+.btn[data-state='focus-visible'] {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.btn:disabled,
+.btn[aria-disabled='true'],
+.btn[data-state='disabled'] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---- primary ---- */
+.primary {
+  background: var(--c-accent);
+  color: var(--c-accent-contrast);
+}
+.primary:hover:not(:disabled),
+.primary[data-state='hover'] {
+  background: color-mix(in srgb, var(--c-accent) 88%, var(--c-text));
+}
+.primary:active:not(:disabled),
+.primary[data-state='active'] {
+  background: color-mix(in srgb, var(--c-accent) 78%, var(--c-text));
+  transform: translateY(1px);
+}
+
+/* ---- secondary ---- */
+.secondary {
+  background: var(--c-surface);
+  color: var(--c-text);
+  border-color: var(--c-border);
+}
+.secondary:hover:not(:disabled),
+.secondary[data-state='hover'] {
+  background: var(--c-surface-2);
+}
+.secondary:active:not(:disabled),
+.secondary[data-state='active'] {
+  background: color-mix(in srgb, var(--c-surface-2) 80%, var(--c-border));
+  transform: translateY(1px);
+}
+
+/* ---- ghost ---- */
+.ghost {
+  background: transparent;
+  color: var(--c-text-muted);
+}
+.ghost:hover:not(:disabled),
+.ghost[data-state='hover'] {
+  background: var(--c-surface-2);
+  color: var(--c-text);
+}
+.ghost:active:not(:disabled),
+.ghost[data-state='active'] {
+  background: color-mix(in srgb, var(--c-surface-2) 80%, var(--c-border));
+  transform: translateY(1px);
+}
+
+/* ---- danger ---- */
+.danger {
+  background: var(--c-danger);
+  color: var(--c-accent-contrast);
+}
+.danger:hover:not(:disabled),
+.danger[data-state='hover'] {
+  background: color-mix(in srgb, var(--c-danger) 88%, var(--c-text));
+}
+.danger:active:not(:disabled),
+.danger[data-state='active'] {
+  background: color-mix(in srgb, var(--c-danger) 78%, var(--c-text));
+  transform: translateY(1px);
+}
+
+/* ---- 状态：loading / error / empty ---- */
+.btn[data-state='loading'],
+.btn[aria-busy='true'] {
+  cursor: progress;
+}
+.btn[data-state='error'] {
+  border-color: var(--c-danger);
+  box-shadow: 0 0 0 1px var(--c-danger);
+}
+.btn[data-state='empty'] {
+  opacity: 0.7;
+  border-style: dashed;
+  border-color: var(--c-border);
+}
+
+/* ---- 尺寸 ---- */
+.sm {
+  min-height: 40px;
+  padding: 0 var(--sp-3);
+  font-size: var(--fs-xs);
+}
+.lg {
+  min-height: 48px;
+  padding: 0 var(--sp-5);
+  font-size: var(--fs-md);
+}
+.block {
+  display: flex;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .sm {
+    min-height: 44px;
+  }
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: btn-spin 0.8s linear infinite;
+}
+
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+  .btn {
+    transition: none;
+  }
+}

@@ -1,0 +1,96 @@
+/* Tabs（05 §9）：横向 chips 条，可横滑；键盘 ←→ Home End。 */
+.tablist {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 2px 6px;
+  margin: 0;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  max-width: 100%;
+  min-width: 0;
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  flex: none;
+  min-height: 36px;
+  padding: var(--sp-1) var(--sp-3);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--c-text-muted);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard);
+}
+.tab:hover {
+  color: var(--c-text);
+  background: var(--c-surface-2);
+}
+.tab:active {
+  background: color-mix(in srgb, var(--c-accent) 12%, var(--c-surface));
+}
+.tab[aria-selected='true'] {
+  color: var(--c-accent-contrast);
+  background: var(--c-accent);
+  border-color: var(--c-accent);
+}
+.tab:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.tab:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.tab:disabled:hover {
+  color: var(--c-text-muted);
+  background: var(--c-surface);
+}
+.tab[data-state='active'] {
+  color: var(--c-accent-contrast);
+  background: var(--c-accent);
+  border-color: var(--c-accent);
+}
+.tab[data-state='focus-visible'] {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 14%, var(--c-surface));
+  border-radius: var(--r-full);
+}
+.tab[aria-selected='true'] .badge {
+  color: var(--c-accent);
+  background: var(--c-surface);
+}
+@media (max-width: 767px) {
+  .tab {
+    min-height: 44px;
+    padding-left: var(--sp-4);
+    padding-right: var(--sp-4);
+  }
+}

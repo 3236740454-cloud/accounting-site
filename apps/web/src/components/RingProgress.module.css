@@ -1,0 +1,51 @@
+/* RingProgress：SVG 圆环 + 中央文字。 */
+.wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  color: var(--c-text);
+}
+
+.svg {
+  display: block;
+  transform: rotate(-90deg);
+}
+
+.track {
+  stroke: var(--c-surface-2);
+}
+
+.indicator {
+  stroke: var(--c-accent);
+  stroke-linecap: round;
+  transition: stroke-dashoffset var(--dur-slow) var(--ease-standard);
+}
+
+.success .indicator {
+  stroke: var(--c-success);
+}
+.warn .indicator {
+  stroke: var(--c-warn);
+}
+
+.label {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color: var(--c-text);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .indicator {
+    transition: none;
+  }
+}

@@ -1,3 +1,7 @@
+/**
+ * 每日队列纯函数（03 §4，E1–E7）。
+ * 无 I/O、无随机、无隐式时钟：now 由入参传入。
+ */
 import type {
   CardStateDTO,
   QueueOrigin,
@@ -5,7 +9,8 @@ import type {
   SettingsDTO,
   SubjectId,
 } from '@accounting/contracts';
-import { NotImplementedError } from '../errors';
+
+const EPSILON = 1e-9;
 
 export interface QueueItem {
   id: string;
@@ -50,12 +55,108 @@ export interface EnsureQueueOutput {
   toEvict: string[];
 }
 
+/** 字典序比较（按 UTF-16 code unit，不依赖 locale）。 */
+function cmpStr(a: string, b: string): number {
+  if (a < b) return -1;
+  if (a > b) return 1;
+  return 0;
+}
+
+/** 浮点降序：|a-b| <= EPSILON 视为相等。 */
+function descWithEps(a: number, b: number): number {
+  if (Math.abs(a - b) <= EPSILON) return 0;
+  return b - a;
+}
+
+/** 浮点升序：|a-b| <= EPSILON 视为相等。 */
+function ascWithEps(a: number, b: number): number {
+  if (Math.abs(a - b) <= EPSILON) return 0;
+  return a - b;
+}
+
 /**
  * 03 §4 纯函数：给定当日状态，计算应插入与应淘汰的队列项。
  * I-06：同 (user, dayKey) 幂等；I-04：回忆模式开启时永不淘汰 pending。
  */
-export function ensureQueue(_input: EnsureQueueInput): EnsureQueueOutput {
-  throw new NotImplementedError('ensureQueue');
+export function ensureQueue(input: EnsureQueueInput): EnsureQueueOutput {
+  const { settings, pending, todayItems, answeredTodayQuestionIds, states, candidates, now } = input;
+  const cap = settings.dailyCap;
+
+  // E1：自动名额只统计 origin ∈ {review, new} 的 pending（pin/search/mistake 不占预算）。
+  const autoPending = pending.filter((p) => p.origin === 'review' || p.origin === 'new');
+  let budget = cap - autoPending.length;
+
+  // E2：仅当回忆模式关闭且超预算时，淘汰最早创建的自动 pending。
+  const toEvict: string[] = [];
+  if (!settings.recallMode && budget < 0) {
+    const over = -budget;
+    const ordered = [...autoPending].sort((a, b) => {
+      const ta = Date.parse(a.createdAt);
+      const tb = Date.parse(b.createdAt);
+      if (ta !== tb) return ta - tb;
+      return cmpStr(a.id, b.id);
+    });
+    for (const item of ordered.slice(0, over)) toEvict.push(item.id);
+    budget = 0;
+  }
+
+  // E3：排除集 = 今日已入队 ∪ 全部 pending ∪ 今日已答。
+  const excluded = new Set<string>();
+  for (const item of todayItems) excluded.add(item.questionId);
+  for (const item of pending) excluded.add(item.questionId);
+  for (const qid of answeredTodayQuestionIds) excluded.add(qid);
+
+  // E4：到期复习题（state 1/2/3 且 nextDueAt <= now）。
+  const dueRows: Array<{ candidate: QueueCandidate; dueMs: number }> = [];
+  for (const candidate of candidates) {
+    if (excluded.has(candidate.questionId)) continue;
+    const state = states[candidate.questionId];
+    if (state === undefined) continue;
+    if (state.state === 0) continue;
+    if (state.nextDueAt === null) continue;
+    const dueMs = Date.parse(state.nextDueAt);
+    if (dueMs > now.getTime()) continue;
+    dueRows.push({ candidate, dueMs });
+  }
+  dueRows.sort((a, b) => {
+    if (a.dueMs !== b.dueMs) return a.dueMs - b.dueMs;
+    const w = descWithEps(a.candidate.examWeight, b.candidate.examWeight);
+    if (w !== 0) return w;
+    return cmpStr(a.candidate.questionId, b.candidate.questionId);
+  });
+  const dueTake = Math.min(dueRows.length, Math.max(0, budget));
+
+  // E5：新题（state 不存在或 state === 0）。
+  const newC = candidates.filter((candidate) => {
+    if (excluded.has(candidate.questionId)) return false;
+    const state = states[candidate.questionId];
+    return state === undefined || state.state === 0;
+  });
+  newC.sort((a, b) => {
+    const w = descWithEps(a.examWeight, b.examWeight);
+    if (w !== 0) return w;
+    const d = ascWithEps(a.difficulty, b.difficulty);
+    if (d !== 0) return d;
+    return cmpStr(a.questionId, b.questionId);
+  });
+  // +EPSILON 防止 57.99999999999999 这类浮点误差被 floor 少算 1 个名额。
+  const newBudget = Math.min(
+    Math.floor(cap * settings.newRatio + EPSILON),
+    Math.max(0, budget - dueTake),
+  );
+  const newTake = Math.min(newC.length, Math.max(0, newBudget));
+
+  // E6：review 在前、new 在后；priority 为各自列表内序号。
+  const toInsert: QueueInsertion[] = [];
+  for (let i = 0; i < dueTake; i += 1) {
+    toInsert.push({ questionId: dueRows[i].candidate.questionId, origin: 'review', priority: i });
+  }
+  for (let i = 0; i < newTake; i += 1) {
+    toInsert.push({ questionId: newC[i].questionId, origin: 'new', priority: i });
+  }
+
+  // E7
+  return { toInsert, toEvict };
 }
 
 /** 03 测试与 07 T02 验收使用的别名。 */

@@ -1,0 +1,210 @@
+/* /settings：账号 + 学习设置。 */
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-4) var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  min-width: 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-4);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+}
+.accountRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px dashed var(--c-border);
+}
+.accountRow:last-child {
+  border-bottom: none;
+}
+.accountKey {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}
+.accountVal {
+  font-size: var(--fs-md);
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+}
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px solid var(--c-border);
+}
+.row:last-of-type {
+  border-bottom: none;
+}
+.rowText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.rowTitle {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--c-text);
+  line-height: 1.4;
+}
+.rowHint {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  line-height: 1.5;
+}
+.control {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+}
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 48px;
+  height: 28px;
+  flex: none;
+  cursor: pointer;
+}
+.switch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.track {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-full);
+  background: var(--c-border);
+  transition: background var(--dur-fast) var(--ease-standard);
+  pointer-events: none;
+}
+.track::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--c-surface);
+  box-shadow: var(--sh-1);
+  transition: transform var(--dur-fast) var(--ease-standard);
+}
+.switch input:checked + .track {
+  background: var(--c-accent);
+}
+.switch input:checked + .track::after {
+  transform: translateX(20px);
+}
+.switch input:focus-visible + .track {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.switch input:disabled + .track {
+  opacity: 0.5;
+}
+.seg {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  background: var(--c-surface-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+}
+.segBtn {
+  min-height: 40px;
+  min-width: 48px;
+  padding: 0 var(--sp-3);
+  font: inherit;
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  background: transparent;
+  border: none;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.segBtn[aria-checked='true'] {
+  color: var(--c-accent-contrast);
+  background: var(--c-accent);
+  font-weight: 600;
+}
+.segBtn:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.segBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.sliderWrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: 220px;
+  max-width: 100%;
+}
+.sliderHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.sliderValue {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--c-text);
+}
+.slider {
+  width: 100%;
+  height: 44px;
+  accent-color: var(--c-accent);
+  cursor: pointer;
+}
+.slider:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  align-items: center;
+}
+.savingHint {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+}
+@media (max-width: 520px) {
+  .row {
+    flex-direction: column;
+  }
+  .control,
+  .sliderWrap {
+    width: 100%;
+  }
+}
