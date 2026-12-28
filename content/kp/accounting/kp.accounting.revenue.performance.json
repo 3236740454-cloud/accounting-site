@@ -1,0 +1,58 @@
+{
+  "id": "kp.accounting.revenue.performance",
+  "subject": "accounting",
+  "title": "某一时段内履行的履约义务",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 110,
+  "summary": "某一时段内履行履约义务的判断条件；履约进度（投入法/产出法）的确定与收入确认；履约进度不能合理确定的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "满足下列条件之一的，属于在某一时段内履行的履约义务：（一）客户在企业履约的同时即取得并消耗企业履约所带来的经济利益；（二）客户能够控制企业履约过程中在建的商品；（三）企业履约过程中所产出的商品具有不可替代用途，且企业在整个合同期间内有权就累计至今已完成的履约部分收取款项。"
+    },
+    {
+      "kind": "text",
+      "text": "对于在某一时段内履行的履约义务，企业应当在该段时间内按照履约进度确认收入，但是履约进度不能合理确定的除外。企业应当考虑商品的性质，采用产出法或投入法确定恰当的履约进度。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "当履约进度不能合理确定时，企业已经发生的成本预计能够得到补偿的，应当按照已经发生的成本金额确认收入，直到履约进度能够合理确定为止。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "履约义务",
+    "履约进度",
+    "投入法",
+    "产出法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·某一时段内履行的履约义务"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第11节 某一时段内履行的履约义务"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 某一时段内履行的履约义务 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

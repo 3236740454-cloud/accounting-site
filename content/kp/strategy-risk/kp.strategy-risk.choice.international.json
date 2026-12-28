@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.choice.international",
+  "subject": "strategy-risk",
+  "title": "国际化战略的选择与实施",
+  "chapterId": "ch04-choice",
+  "parentId": null,
+  "order": 30,
+  "summary": "国际化战略类型、全球价值链配置、国际化经营风险。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "国际化战略的选择主要考虑全球一体化的压力与本地响应的压力。全球一体化压力高、本地响应压力低时，宜采用全球化战略；本地响应压力高、全球一体化压力低时，宜采用多国本土化战略；两者压力均高时，宜采用跨国战略；两者压力均低时，可采取国际战略。"
+    },
+    {
+      "kind": "text",
+      "text": "国际化经营中，企业需要决定价值链活动在全球的配置方式：是集中配置以获取规模经济与学习效应，还是分散配置以贴近当地市场、降低运输成本与贸易壁垒。"
+    },
+    {
+      "kind": "text",
+      "text": "国际化经营面临的风险包括政治风险、汇率风险、法律与合规风险、文化差异风险、经营整合风险等。"
+    },
+    {
+      "kind": "text",
+      "text": "进入国际市场的方式选择应综合考虑控制程度、资源投入、风险承担、当地市场知识与速度等因素。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "国际化战略",
+    "全球价值链",
+    "跨国战略"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第4章 战略选择·国际化战略的选择与实施"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第4章 第3节 国际化战略的选择与实施"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第4章 国际化战略的选择与实施 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

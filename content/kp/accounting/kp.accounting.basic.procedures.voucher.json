@@ -1,0 +1,157 @@
+{
+  "id": "kp.accounting.basic.procedures.voucher",
+  "subject": "accounting",
+  "title": "记账凭证账务处理程序",
+  "chapterId": "bch08-procedures",
+  "parentId": null,
+  "order": 20,
+  "summary": "记账凭证账务处理程序直接根据记账凭证逐笔登记总分类账，是最基本的账务处理程序；程序简单明了、总账资料详细，但登记总账工作量大，适用于规模较小、经济业务量较少的单位。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "记账凭证账务处理程序是指对发生的经济业务，根据原始凭证或汇总原始凭证填制记账凭证，然后直接根据记账凭证逐笔登记总分类账的一种账务处理程序。它是最基本的账务处理程序。"
+    },
+    {
+      "kind": "text",
+      "text": "基本步骤：①根据原始凭证填制汇总原始凭证；②根据原始凭证或汇总原始凭证填制记账凭证；③根据收款凭证、付款凭证逐日逐笔登记库存现金日记账和银行存款日记账；④根据原始凭证、汇总原始凭证和记账凭证登记明细分类账；⑤根据记账凭证逐笔登记总分类账；⑥期末将日记账、明细分类账与总分类账核对相符；⑦根据总分类账和明细分类账编制财务报表。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "环节",
+        "登记依据"
+      ],
+      "rows": [
+        [
+          "库存现金日记账、银行存款日记账",
+          "收款凭证、付款凭证"
+        ],
+        [
+          "明细分类账",
+          "原始凭证、汇总原始凭证、记账凭证"
+        ],
+        [
+          "总分类账",
+          "记账凭证（逐笔登记）"
+        ],
+        [
+          "财务报表",
+          "总分类账和明细分类账"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "优点：简单明了，易于理解；总分类账能较详细地反映经济业务发生情况，便于查账。缺点：登记总分类账的工作量大。适用：规模较小、经济业务量较少的单位。"
+    },
+    {
+      "kind": "formula",
+      "latex": "登记总分类账笔数 = 记账凭证张数（逐笔登记）",
+      "text": "采用记账凭证账务处理程序，每张记账凭证都要逐笔登记总分类账。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "记账凭证账务处理程序下，总分类账不能先将记账凭证汇总后登记；按记账凭证逐笔登记正是其区别于科目汇总表账务处理程序的关键。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "记账凭证账务处理程序",
+    "登记总分类账"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第8章 账务处理程序·记账凭证账务处理程序"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·记账凭证账务处理程序 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "记账凭证账务处理程序",
+    "记账凭证核算形式",
+    "记账凭证核算程序"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "登记总分类账的直接依据",
+      "kind": "concept",
+      "prompt": "记账凭证账务处理程序下登记总账的依据是什么？",
+      "traps": "误以为要先将记账凭证汇总再登记总账。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "优缺点与适用范围判断",
+      "kind": "judgment",
+      "prompt": "记账凭证账务处理程序适用于规模较小、业务量较少的单位。",
+      "traps": "把优点「总账详细」与缺点「工作量大」混淆。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "登记总账笔数计算",
+      "kind": "calc",
+      "prompt": "按本月收款、付款、转账凭证张数计算登记总分类账的笔数。",
+      "traps": "只按转账凭证或某一类凭证张数计算。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "逐笔登记总账",
+      "text": "某小型商贸企业本月填制收款凭证 15 张、付款凭证 25 张、转账凭证 40 张，共 80 张记账凭证；采用记账凭证账务处理程序，登记总分类账 80 笔。"
+    },
+    {
+      "title": "业务量小的小店",
+      "text": "小餐馆每日业务笔数不多，采用记账凭证账务处理程序，根据记账凭证逐笔登记总分类账，简单明了、账目清楚。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.procedures.overview",
+      "note": "先理解账务处理程序的划分依据"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.procedures.summary",
+      "note": "逐笔登记 → 科目汇总表汇总登记"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.procedures.column",
+      "note": "对照汇总记账凭证程序的汇总登记方式"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第8章 记账凭证账务处理程序",
+      "text": "记账凭证账务处理程序是直接根据记账凭证逐笔登记总分类账的一种账务处理程序。"
+    }
+  ]
+}

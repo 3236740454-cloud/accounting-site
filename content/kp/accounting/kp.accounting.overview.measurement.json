@@ -1,0 +1,81 @@
+{
+  "id": "kp.accounting.overview.measurement",
+  "subject": "accounting",
+  "title": "会计计量属性",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 40,
+  "summary": "历史成本、重置成本、可变现净值、现值、公允价值五种计量属性的含义与适用情形。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计计量属性主要包括历史成本、重置成本、可变现净值、现值和公允价值。企业对会计要素进行计量时，一般应当采用历史成本；采用其他计量属性的，应当保证所确定的会计要素金额能够取得并可靠计量。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "计量属性",
+        "典型应用"
+      ],
+      "rows": [
+        [
+          "历史成本",
+          "外购固定资产、存货的初始入账"
+        ],
+        [
+          "重置成本",
+          "盘盈固定资产、盘盈存货入账"
+        ],
+        [
+          "可变现净值",
+          "存货期末计价（成本与可变现净值孰低）"
+        ],
+        [
+          "现值",
+          "具有融资性质的分期付款购入资产、预计负债计量"
+        ],
+        [
+          "公允价值",
+          "交易性金融资产、其他债权投资期末计量"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "可变现净值不是「售价」本身，需扣除至完工时估计将要发生的成本、估计的销售费用以及相关税费。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "计量属性",
+    "可变现净值"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·会计计量属性"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第4节 会计计量属性"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 会计计量属性 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "kp.strategy-risk.infosystem.governance",
+  "subject": "strategy-risk",
+  "title": "IT治理与信息系统规划",
+  "chapterId": "ch08-informationsystem",
+  "parentId": null,
+  "order": 50,
+  "summary": "IT治理目标、IT与业务战略对齐、信息系统规划与项目管理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "IT治理是董事会和管理层的职责，包括对信息技术战略方向、资源配置、风险控制与绩效评价的领导、监督与问责，其目标是使IT与业务战略保持一致，实现价值创造与风险可控。"
+    },
+    {
+      "kind": "text",
+      "text": "信息系统规划应当以企业战略和业务需求为导向，明确系统建设的目标、范围、进度与资源，并进行可行性分析（技术可行性、经济可行性、操作可行性等）。"
+    },
+    {
+      "kind": "text",
+      "text": "信息系统项目管理应明确项目目标、范围、进度、成本与质量，建立项目治理与变更控制，防范需求蔓延与项目失败风险。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "IT治理",
+    "IT战略",
+    "信息系统规划"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第8章 管理信息系统·IT治理与信息系统规划"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第8章 第5节 IT治理与信息系统规划"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第8章 IT治理与信息系统规划 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

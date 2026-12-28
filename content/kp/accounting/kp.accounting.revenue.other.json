@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.revenue.other",
+  "subject": "accounting",
+  "title": "交易价格、分摊与其他特殊交易",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 120,
+  "summary": "可变对价与最佳估计数、重大融资成分、非现金对价、应付客户对价；交易价格的分摊；附有客户额外购买选择权。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "交易价格是企业因向客户转让商品而预期有权收取的对价金额，不包括企业代第三方收取的款项以及企业预期将退还给客户的款项。交易价格应当考虑可变对价、合同中存在的重大融资成分、非现金对价、应付客户对价等因素的影响。"
+    },
+    {
+      "kind": "text",
+      "text": "合同中存在可变对价的，企业应当按照期望值或最可能发生金额确定可变对价的最佳估计数，但计入交易价格的可变对价金额不得超过相关不确定性消除时累计已确认收入极可能不会发生重大转回的金额。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当将交易价格分摊至各单项履约义务，通常按照各单项履约义务所承诺商品的单独售价的相对比例进行分摊。单独售价不能直接观察的，应当合理估计。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "交易价格",
+    "可变对价",
+    "分摊"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·交易价格、分摊与其他特殊交易"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第12节 交易价格、分摊与其他特殊交易"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 交易价格、分摊与其他特殊交易 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

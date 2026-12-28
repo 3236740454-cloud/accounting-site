@@ -1,0 +1,163 @@
+{
+  "id": "kp.accounting.basic.books.types",
+  "subject": "accounting",
+  "title": "日记账、总分类账与明细分类账",
+  "chapterId": "bch07-books",
+  "parentId": null,
+  "order": 30,
+  "summary": "库存现金日记账和银行存款日记账由出纳人员根据收付款凭证逐日逐笔登记，每日结出余额。总分类账按一级会计科目设置，提供总括核算指标；明细分类账按明细科目设置，提供详细资料，可采用三栏式、数量金额式、多栏式和横线登记式。总账与所属明细账应按平行登记原则登记，月末核对相符。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "日记账包括库存现金日记账和银行存款日记账，由出纳人员根据收付款凭证，按经济业务发生顺序逐日逐笔登记；每日终了，应结出余额。库存现金日记账余额应与库存现金实存数核对，银行存款日记账应定期与银行对账单核对。"
+    },
+    {
+      "kind": "text",
+      "text": "总分类账按一级会计科目设置，登记全部经济业务，提供总括核算指标，一般采用三栏式、订本账。总分类账可以根据记账凭证直接登记，也可以根据科目汇总表或汇总记账凭证登记（取决于账务处理程序）。"
+    },
+    {
+      "kind": "text",
+      "text": "明细分类账按明细科目设置，提供详细核算资料。明细账可采用三栏式（债权债务）、数量金额式（原材料、库存商品等存货）、多栏式（收入、费用、生产成本等）、横线登记式（材料采购等）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "明细账格式",
+        "适用范围"
+      ],
+      "rows": [
+        [
+          "三栏式",
+          "应收账款、应付账款等债权债务明细账"
+        ],
+        [
+          "数量金额式",
+          "原材料、库存商品、周转材料等存货明细账"
+        ],
+        [
+          "多栏式",
+          "管理费用、销售费用、生产成本、主营业务收入等"
+        ],
+        [
+          "横线登记式",
+          "材料采购、在途物资等需要逐笔对应核销的明细账"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "库存现金日记账、银行存款日记账由出纳人员登记，不得由会计人员兼管；出纳人员不得兼管稽核、会计档案保管和收入、支出、费用、债权债务账目的登记工作（钱账分管）。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "总账与所属明细账应平行登记：依据相同、方向相同、期间相同、金额相等。平行登记的结果是总账余额与其所属各明细账余额之和相等。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "日记账",
+    "总分类账",
+    "明细分类账"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 会计账簿·日记账、总分类账与明细分类账"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·日记账、总分类账与明细分类账 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "现金日记账",
+    "银行存款日记账",
+    "总账",
+    "明细账",
+    "平行登记"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "日记账的登记主体与要求",
+      "kind": "judgment",
+      "prompt": "现金日记账由谁登记、何时结出余额？",
+      "traps": "认为由会计登记或月末才结余额。",
+      "difficulty": 1,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "明细账账页格式的适用",
+      "kind": "concept",
+      "prompt": "三栏式、多栏式、数量金额式明细账分别适用于哪些科目？",
+      "traps": "把应收账款明细账误用多栏式。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "总账与明细账的核对关系",
+      "kind": "calc",
+      "prompt": "总账余额与所属明细账余额之和的关系。",
+      "traps": "误认为总账余额可以大于或小于明细账余额之和。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "现金日记账",
+      "text": "出纳人员根据现金收款凭证、付款凭证逐日逐笔登记库存现金日记账，每日终了计算当日收入合计、支出合计和结存数，并与库存现金实存数核对。"
+    },
+    {
+      "title": "应收账款明细账",
+      "text": "按每个债务人设置明细账，只反映金额增减及余额，采用三栏式账页。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.books.rules",
+      "note": "先掌握账簿登记规则，再学习各类账簿的登记"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.bookkeeping.parallel",
+      "note": "总账与明细账的平行登记原理"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.books.reconciliation",
+      "note": "账账、账实核对 → 对账与结账"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 日记账",
+      "text": "库存现金日记账和银行存款日记账必须逐日逐笔登记，每日终了结出余额。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 总分类账与明细分类账",
+      "text": "总分类账可以根据记账凭证直接登记，也可以根据科目汇总表或汇总记账凭证登记。"
+    }
+  ]
+}

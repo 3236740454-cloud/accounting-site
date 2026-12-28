@@ -1,0 +1,55 @@
+{
+  "id": "kp.tax.taxlaw.review",
+  "subject": "tax",
+  "title": "税务行政复议",
+  "chapterId": "ch09-taxlegal",
+  "parentId": null,
+  "order": 20,
+  "summary": "税务行政复议的受案范围、复议前置、申请期限与复议决定期限。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "纳税人、扣缴义务人、纳税担保人同税务机关在纳税上发生争议时，必须先依照税务机关的纳税决定缴纳或者解缴税款及滞纳金或者提供相应的担保，然后可以依法申请行政复议；对行政复议决定不服的，可以依法向人民法院起诉。"
+    },
+    {
+      "kind": "text",
+      "text": "申请人可以在知道税务机关作出具体行政行为之日起60日内提出行政复议申请。"
+    },
+    {
+      "kind": "text",
+      "text": "行政复议机关应当自受理申请之日起60日内作出行政复议决定；情况复杂，不能在规定期限内作出行政复议决定的，经行政复议机关的负责人批准，可以适当延长，并告知申请人和被申请人，但是延长期限最多不超过30日。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "税收行政法",
+    "行政复议"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第9章 税收行政法治·税务行政复议"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第9章 第2节 税务行政复议"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第9章 税务行政复议 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

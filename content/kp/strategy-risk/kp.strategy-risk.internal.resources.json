@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internal.resources",
+  "subject": "strategy-risk",
+  "title": "企业资源与核心能力",
+  "chapterId": "ch03-internal",
+  "parentId": null,
+  "order": 10,
+  "summary": "资源类型、能力、核心能力的判断标准与资源基础观。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业资源可以分为有形资源、无形资源和人力资源。有形资源包括实物资源和财务资源；无形资源包括品牌、商誉、技术、专利、商标、企业文化、组织经验等；人力资源包括员工的知识、技能、经验和管理能力等。"
+    },
+    {
+      "kind": "text",
+      "text": "企业能力是指企业配置和使用资源以完成一定任务或活动的技能和知识。能力通常体现在生产管理、市场营销、财务管理、研究与开发、组织管理等方面。"
+    },
+    {
+      "kind": "text",
+      "text": "核心能力是使企业具有竞争优势的能力，其判断标准通常包括：价值性（能够为顾客创造价值）、稀缺性（竞争者不易获得）、难以模仿性（竞争者难以复制）、不可替代性（难以被其他能力替代）。"
+    },
+    {
+      "kind": "text",
+      "text": "资源基础观认为，企业竞争优势来源于其拥有或控制的异质性资源和能力，尤其是难以模仿、难以替代的资源和能力。核心能力需要通过持续学习、知识积累和组织整合来培育和更新。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "资源基础观",
+    "核心能力",
+    "VRIN"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第3章 内部环境分析·企业资源与核心能力"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第3章 第1节 企业资源与核心能力"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第3章 企业资源与核心能力 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

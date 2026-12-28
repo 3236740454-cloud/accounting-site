@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.fixedassets.selfbuilt",
+  "subject": "accounting",
+  "title": "自行建造固定资产",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 30,
+  "summary": "自营工程与出包工程的成本确定；工程物资的核算；已达到预定可使用状态但尚未办理竣工决算的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "自行建造固定资产的成本，由建造该项资产达到预定可使用状态前所发生的必要支出构成，包括工程物资成本、人工成本、交纳的相关税费、应予资本化的借款费用以及应分摊的间接费用等。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "所建造的固定资产已达到预定可使用状态但尚未办理竣工决算的，应当自达到预定可使用状态之日起，按工程预算、造价或工程实际成本等估计价值转入固定资产，并计提折旧；待办理竣工决算后再按实际成本调整原暂估价值，但不再调整原已计提的折旧。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "在建工程",
+    "自营工程",
+    "出包工程"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·自行建造固定资产"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第3节 自行建造固定资产"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 自行建造固定资产 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

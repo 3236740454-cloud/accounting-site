@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.inventory.consigned",
+  "subject": "accounting",
+  "title": "委托加工物资与委托代销",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 80,
+  "summary": "委托加工物资成本的构成（含消费税处理）与委托代销商品不同方式下的收入确认。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "委托加工物资的成本包括发出加工材料的实际成本、支付的加工费、往返运输费、装卸费等，以及按规定应计入委托加工物资成本的税金。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "委托加工应税消费品收回后直接用于销售的，受托方代收代缴的消费税计入委托加工物资成本；收回后用于连续生产应税消费品的，代收代缴的消费税借记「应交税费——应交消费税」。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "委托加工物资",
+    "委托代销"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·委托加工物资与委托代销"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第8节 委托加工物资与委托代销"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 委托加工物资与委托代销 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

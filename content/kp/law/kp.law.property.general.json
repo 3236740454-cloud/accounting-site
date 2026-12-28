@@ -1,0 +1,60 @@
+{
+  "id": "kp.law.property.general",
+  "subject": "law",
+  "title": "物权变动与公示公信",
+  "chapterId": "ch02-property",
+  "parentId": null,
+  "order": 10,
+  "summary": "物权法定原则、不动产登记与动产交付的物权变动效力、善意取得与不动产登记簿的效力。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "不动产物权的设立、变更、转让和消灭，经依法登记，发生效力；未经登记，不发生效力，但是法律另有规定的除外。依法属于国家所有的自然资源，所有权可以不登记。"
+    },
+    {
+      "kind": "text",
+      "text": "动产物权的设立和转让，自交付时发生效力，但是法律另有规定的除外。船舶、航空器和机动车等的物权的设立、变更、转让和消灭，未经登记，不得对抗善意第三人。"
+    },
+    {
+      "kind": "text",
+      "text": "不动产权属证书记载的事项，应当与不动产登记簿一致；记载不一致的，除有证据证明不动产登记簿确有错误外，以不动产登记簿为准。"
+    },
+    {
+      "kind": "text",
+      "text": "当事人签订买卖房屋的协议或者签订其他不动产物权的协议，为保障将来实现物权，按照约定可以向登记机构申请预告登记。预告登记后，未经预告登记的权利人同意，处分该不动产的，不发生物权效力。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "物权",
+    "物权变动",
+    "不动产登记"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-law-outline",
+      "locator": "2026年考试大纲·第2章 物权法律制度·物权变动与公示公信"
+    },
+    {
+      "sourceId": "src.cpa-2026-law-textbook",
+      "locator": "第2章 第1节 物权变动与公示公信"
+    },
+    {
+      "sourceId": "src.npc-2026-laws",
+      "locator": "第2章 物权变动与公示公信 相关法律条文"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "kp.accounting.basic.elements.liabilities",
+  "subject": "accounting",
+  "title": "负债",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 20,
+  "summary": "负债是企业过去的交易或事项形成的、预期会导致经济利益流出企业的现时义务。按流动性分为流动负债与非流动负债；确认还须满足经济利益很可能流出、金额能够可靠计量两个条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "负债是指企业过去的交易或者事项形成的、预期会导致经济利益流出企业的现时义务。"
+    },
+    {
+      "kind": "text",
+      "text": "负债具有三个基本特征：①由企业过去的交易或者事项形成；②是企业承担的现时义务；③预期会导致经济利益流出企业。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "确认负债的两个条件：与该义务有关的经济利益很可能流出企业；未来流出的经济利益的金额能够可靠地计量。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类",
+        "常见内容"
+      ],
+      "rows": [
+        [
+          "流动负债",
+          "短期借款、应付票据、应付账款、预收款项（合同负债）、应付职工薪酬、应交税费、其他应付款等"
+        ],
+        [
+          "非流动负债",
+          "长期借款、应付债券、长期应付款、预计负债、递延收益等"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业预期在将来发生的交易或事项可能产生的债务（如计划借款）、双方均未履行的待执行合同，不属于企业现时义务，不能确认为负债。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "会计要素",
+    "负债"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·负债"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·负债 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.elements",
+  "aliases": [
+    "负债定义",
+    "负债特征",
+    "流动负债",
+    "非流动负债",
+    "现时义务"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "负债特征辨析",
+      "kind": "concept",
+      "prompt": "判断某项义务是否构成企业负债。",
+      "traps": "把计划中的借款、待执行合同当作负债。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "流动负债与非流动负债分类",
+      "kind": "concept",
+      "prompt": "下列各项中属于流动负债（或非流动负债）的是？",
+      "traps": "把应付债券、长期应付款误归为流动负债。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "预计负债的确认判断",
+      "kind": "judgment",
+      "prompt": "对外担保形成现时义务且金额能可靠计量的，是否确认负债？",
+      "traps": "认为担保业务尚未实际赔款就不确认负债。",
+      "difficulty": 3,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "仅签订借款意向书",
+      "text": "企业与银行签订借款意向书，银行尚未放款、企业尚未取得借款。此时尚未形成「过去的交易或事项」带来的现时义务，不确认负债。"
+    },
+    {
+      "title": "对外担保形成的预计负债",
+      "text": "企业为子公司银行贷款提供担保，被担保方很可能无力偿还且担保金额能可靠计量，企业应确认预计负债，并在附注中披露。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.elements.assets",
+      "note": "资产是资源，负债是现时义务"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.equity",
+      "note": "资产 − 负债 = 所有者权益"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.elements",
+      "note": "综合全集保留 CPA 会计「会计要素」的说法"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第二十三条 负债",
+      "text": "负债是指企业过去的交易或者事项形成的、预期会导致经济利益流出企业的现时义务。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 负债的特征与确认",
+      "text": "负债按流动性分为流动负债和非流动负债；确认负债还应满足经济利益很可能流出、未来流出金额能可靠计量两个条件。"
+    }
+  ]
+}

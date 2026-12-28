@@ -1,0 +1,168 @@
+{
+  "id": "kp.accounting.basic.reports.notes",
+  "subject": "accounting",
+  "title": "财务报表附注",
+  "chapterId": "bch10-statements",
+  "parentId": null,
+  "order": 50,
+  "summary": "财务报表附注是对资产负债表、利润表、现金流量表和所有者权益变动表中列示项目的文字描述或明细资料，以及对未能在这些报表中列示项目的说明。附注应当披露企业的基本情况、财务报表的编制基础、遵循企业会计准则的声明、重要会计政策和会计估计、报表重要项目的说明等事项。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "财务报表附注是对资产负债表、利润表、现金流量表和所有者权益变动表等报表中列示项目的文字描述或明细资料，以及对未能在这些报表中列示项目的说明等。附注是财务报表的组成部分。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "披露顺序",
+        "内容"
+      ],
+      "rows": [
+        [
+          "（一）",
+          "企业的基本情况"
+        ],
+        [
+          "（二）",
+          "财务报表的编制基础"
+        ],
+        [
+          "（三）",
+          "遵循企业会计准则的声明"
+        ],
+        [
+          "（四）",
+          "重要会计政策和会计估计"
+        ],
+        [
+          "（五）",
+          "会计政策和会计估计变更以及差错更正的说明"
+        ],
+        [
+          "（六）",
+          "报表重要项目的说明"
+        ],
+        [
+          "（七）",
+          "或有事项、资产负债表日后事项、关联方关系及其交易等需要说明的事项"
+        ],
+        [
+          "（八）",
+          "有助于财务报表使用者评价企业资金流动性、偿债能力、盈利能力、抗风险能力等的信息"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "附注与四张报表具有同等重要地位：报表提供数字，附注说明数字是怎么来的、包含哪些会计政策和不确定性。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "企业至少应当按年编制财务报表；财务报表至少应当提供所有列报项目上一可比会计期间的比较数据。附注披露应当遵循充分、真实、相关的要求。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "财务报表附注",
+    "会计信息披露"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表·财务报表附注"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·财务报表附注 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "财务报表附注",
+    "附注",
+    "报表附注",
+    "会计政策披露",
+    "报表说明"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "附注应当披露的内容",
+      "kind": "concept",
+      "prompt": "财务报表附注至少应当披露哪些内容？其披露顺序如何？",
+      "traps": "漏掉「遵循企业会计准则的声明」，或把附注当成可做可不做的补充材料。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "附注在财务报表中的地位",
+      "kind": "judgment",
+      "prompt": "判断：附注是对报表列示项目的说明，属于财务报表的组成部分。",
+      "traps": "认为附注可有可无、不属于财务报表。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "会计政策变更的披露",
+      "kind": "case",
+      "prompt": "企业变更会计政策且影响重大的，应当在附注中披露什么？",
+      "traps": "只在管理层报告中说明，不在附注披露。",
+      "difficulty": 2,
+      "frequency": "low"
+    }
+  ],
+  "examples": [
+    {
+      "title": "会计政策和会计估计的披露",
+      "text": "某上市公司年报「重要会计政策和会计估计」部分披露了存货发出计价方法、固定资产折旧年限、收入确认方法等，帮助使用者理解报表项目的金额是如何确定的。",
+      "sourceId": "src.textbook-basic-accounting"
+    },
+    {
+      "title": "或有事项的披露",
+      "text": "某企业年末存在未决诉讼，在附注「或有事项」中披露了诉讼的基本情况和可能产生的影响，提示使用者关注报表中的不确定性。",
+      "sourceId": "src.textbook-basic-accounting"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.reports.overview",
+      "note": "附注是「四表一注」的组成部分"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.quality",
+      "note": "充分披露体现会计信息的可理解性与相关性"
+    },
+    {
+      "type": "confuse",
+      "target": "kp.accounting.basic.reports.balance",
+      "note": "附注与报表正文同属财务报表，不可只看报表不看附注"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表附注",
+      "text": "财务报表附注是对在资产负债表、利润表、现金流量表和所有者权益变动表等报表中列示项目的文字描述或明细资料。"
+    }
+  ]
+}

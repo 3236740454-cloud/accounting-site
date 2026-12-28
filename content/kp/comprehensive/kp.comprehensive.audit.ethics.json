@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.audit.ethics",
+  "subject": "comprehensive",
+  "title": "职业道德与舞弊应对",
+  "chapterId": "ch03-audit",
+  "parentId": null,
+  "order": 50,
+  "summary": "职业道德基本原则、舞弊风险识别与应对、违反法律法规行为。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "职业道德基本原则包括诚信、客观公正、专业胜任能力和应有的关注、保密、良好职业行为。"
+    },
+    {
+      "kind": "text",
+      "text": "审计人员应当识别和评估由于舞弊导致的重大错报风险，特别关注管理层凌驾于控制之上的风险，并设计应对措施，如测试会计分录、复核会计估计、评价重大异常交易。"
+    },
+    {
+      "kind": "text",
+      "text": "当识别出或怀疑存在违反法律法规行为时，审计人员应当了解相关情况、评价其对财务报表和审计报告的影响，并与适当层级的管理层和治理层沟通。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "职业道德",
+    "舞弊"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第3章 审计综合应用·职业道德与舞弊应对"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第5节 职业道德与舞弊应对"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第3章 职业道德与舞弊应对 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

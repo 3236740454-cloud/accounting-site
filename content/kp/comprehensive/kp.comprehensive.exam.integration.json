@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.exam.integration",
+  "subject": "comprehensive",
+  "title": "跨学科知识整合",
+  "chapterId": "ch01-exam",
+  "parentId": null,
+  "order": 40,
+  "summary": "会计、审计、税法、财管、战略与法律的联动分析。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "综合阶段的典型特征是一笔交易同时涉及会计处理、税务处理、审计程序、法律后果和战略影响。例如企业合并可能同时涉及合并报表处理、企业所得税特殊性税务处理、合并审计关注点以及反垄断或证券监管问题。"
+    },
+    {
+      "kind": "text",
+      "text": "分析和作答时应先厘清交易的经济实质与法律关系，再分别从会计、税务、审计、法律和战略等角度逐一展开，最后形成综合结论。"
+    },
+    {
+      "kind": "text",
+      "text": "跨学科整合要求考生能够识别不同学科规则之间的联系与差异，例如税法规定与会计准则对收入确认时点、资产计税基础的不同处理。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "知识整合",
+    "综合应用"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第1章 综合阶段考试与职业能力·跨学科知识整合"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第4节 跨学科知识整合"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第1章 跨学科知识整合 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

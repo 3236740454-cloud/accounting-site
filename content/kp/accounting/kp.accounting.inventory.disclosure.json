@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.inventory.disclosure",
+  "subject": "accounting",
+  "title": "存货的期末列报与披露",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 100,
+  "summary": "资产负债表「存货」项目的填列口径、附注披露内容，以及存货跌价准备的列示方式。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产负债表中的「存货」项目应当以存货的账面价值（成本减去存货跌价准备后的净额）列示，包括原材料、库存商品、在产品、周转材料、委托加工物资、发出商品等科目的期末余额合计，减去「存货跌价准备」科目期末余额后的金额。"
+    },
+    {
+      "kind": "text",
+      "text": "附注中应披露存货的分类、各类存货的期初和期末账面价值、存货可变现净值的确定依据、存货跌价准备的计提方法及本期计提和转回的金额等。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "存货列报",
+    "报表披露"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·存货的期末列报与披露"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第10节 存货的期末列报与披露"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 存货的期末列报与披露 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

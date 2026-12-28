@@ -1,0 +1,156 @@
+{
+  "id": "kp.accounting.basic.inventorycheck.physical",
+  "subject": "accounting",
+  "title": "实物资产的清查方法",
+  "chapterId": "bch09-inventory-check",
+  "parentId": null,
+  "order": 60,
+  "summary": "实物资产清查主要采用实地盘点法和技术推算法，必要时辅以抽样盘存法；盘点时保管人员必须在场，填制盘存单，再与账簿记录核对编制实存账存对比表，查明盘盈盘亏。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "实物资产包括存货、固定资产等。实物资产的清查主要采用实地盘点法和技术推算法，对于价值小、数量多、整批相同的物资也可以采用抽样盘存法。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "清查方法",
+        "含义",
+        "适用对象"
+      ],
+      "rows": [
+        [
+          "实地盘点法",
+          "逐一清点或用计量器具确定实存数量",
+          "原材料、库存商品、固定资产等大多数实物资产"
+        ],
+        [
+          "技术推算法",
+          "通过量方、计尺等技术方法推算实存数量",
+          "数量多、体积大、不便于逐一清点的物资，如露天堆放的煤炭、砂石"
+        ],
+        [
+          "抽样盘存法",
+          "抽取部分样品推算全部存量",
+          "价值小、数量多、整批相同的物资"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "清查程序：清查时实物保管人员必须在场；盘点后填制「盘存单」（一式三联），由盘点人和保管人签章；根据盘存单和账簿记录编制「实存账存对比表」（盘盈盘亏报告表），据以确定盘盈或盘亏。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "「盘存单」只记录实物盘点结果（实存数），不反映账存数；「实存账存对比表」是将实存数与账存数核对后编制的，是调整账簿记录和查明盘盈盘亏的依据，两者作用不同。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "企业会计准则下，固定资产盘盈作为前期差错处理，按重置成本贷记「以前年度损益调整」；固定资产盘亏的净损失经批准后计入营业外支出。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "实地盘点法",
+    "技术推算法",
+    "盘存单",
+    "实存账存对比表"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 财产清查·实物资产的清查方法"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·实物资产的清查方法 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "实物资产清查",
+    "实地盘点法",
+    "技术推算法",
+    "盘存单",
+    "实存账存对比表"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "不同物资适用的清查方法",
+      "kind": "concept",
+      "prompt": "库存商品与露天堆放的煤炭分别适用哪种清查方法？",
+      "traps": "对大宗散装物资误用实地盘点法，对库存商品误用技术推算法。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "盘存单与实存账存对比表的作用",
+      "kind": "judgment",
+      "prompt": "盘存单记录实存数，实存账存对比表用于查明盘盈盘亏。",
+      "traps": "把盘存单当作账实对比的依据，或把实存账存对比表当作盘点记录。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "实物清查时保管人员在场",
+      "kind": "judgment",
+      "prompt": "实物资产清查时保管人员是否必须在场？",
+      "traps": "误认为可以完全由清查人员自行盘点。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "技术推算法清查煤炭",
+      "text": "某企业露天堆放焦炭，无法逐一清点，通过量方、计尺等技术方法推算其实存数量，属于技术推算法。"
+    },
+    {
+      "title": "盘存单与实存账存对比表",
+      "text": "盘点库存商品后填制盘存单，记录实存数量；再将盘存单与库存商品明细账核对，编制实存账存对比表，确定盘盈盘亏。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.inventorycheck.stock",
+      "note": "盘存制度是实物清查的基础"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.inventorycheck.result",
+      "note": "清查方法 → 清查结果的处理"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.books.types",
+      "note": "实存数与明细账记录核对"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 实物资产的清查",
+      "text": "实物资产的清查主要采用实地盘点法和技术推算法，盘点时实物保管人员必须在场。"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "kp.accounting.basic.elements.equity",
+  "subject": "accounting",
+  "title": "所有者权益",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 30,
+  "summary": "所有者权益是企业资产扣除负债后由所有者享有的剩余权益，又称净资产。其来源包括所有者投入的资本、直接计入所有者权益的利得和损失、留存收益等，具体由实收资本、资本公积、其他综合收益、盈余公积和未分配利润构成。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "所有者权益是指企业资产扣除负债后由所有者享有的剩余权益。公司的所有者权益又称为股东权益。"
+    },
+    {
+      "kind": "text",
+      "text": "所有者权益的来源包括：所有者投入的资本（实收资本或股本、资本公积——资本溢价或股本溢价）、直接计入所有者权益的利得和损失（其他综合收益）、留存收益（盈余公积和未分配利润）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "构成项目",
+        "内容说明"
+      ],
+      "rows": [
+        [
+          "实收资本（或股本）",
+          "所有者按章程或合同、协议约定投入并办理法定手续的资本"
+        ],
+        [
+          "资本公积",
+          "资本溢价（股本溢价）等"
+        ],
+        [
+          "其他综合收益",
+          "直接计入所有者权益的利得和损失"
+        ],
+        [
+          "盈余公积",
+          "按规定从净利润中提取的积累资金"
+        ],
+        [
+          "未分配利润",
+          "企业留待以后年度分配的利润"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "所有者权益是剩余权益，金额等于资产总额减去负债总额，并不等于资产总额；所有者权益增加可能来自所有者投入、经营盈利或直接计入所有者权益的利得，三者来源不同。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计要素",
+    "所有者权益"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·所有者权益"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·所有者权益 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.elements",
+  "aliases": [
+    "所有者权益定义",
+    "净资产",
+    "实收资本",
+    "资本公积",
+    "留存收益",
+    "盈余公积"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "所有者权益构成辨析",
+      "kind": "concept",
+      "prompt": "下列各项中属于所有者权益（或留存收益）的是？",
+      "traps": "把资本公积、其他综合收益误归为留存收益，或把借款误归为所有者权益。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "实收资本与资本公积的区分",
+      "kind": "calc",
+      "prompt": "投资者投入资金超过注册资本份额的部分计入哪个科目？",
+      "traps": "把全部投资款都计入实收资本。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "所有者权益与资产的关系",
+      "kind": "judgment",
+      "prompt": "所有者权益的金额是否等于资产总额？",
+      "traps": "把所有者权益与资产总额混同。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "资本溢价",
+      "text": "某公司接受投资者投入货币资金 100 万元，其中 80 万元作为注册资本份额，其余 20 万元计入资本公积——资本溢价，两者都属于所有者权益。"
+    },
+    {
+      "title": "提取盈余公积",
+      "text": "公司当年实现净利润 100 万元，按规定提取法定盈余公积 10 万元，剩余 90 万元为未分配利润，二者共同构成留存收益。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.liabilities",
+      "note": "所有者权益 = 资产 − 负债，是剩余权益"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.profit",
+      "note": "留存收益来自利润的积累"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.elements",
+      "note": "综合全集保留 CPA 会计「会计要素」的说法"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第二十六条 所有者权益",
+      "text": "所有者权益是指企业资产扣除负债后由所有者享有的剩余权益。公司的所有者权益又称为股东权益。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 所有者权益的来源",
+      "text": "所有者权益的来源包括所有者投入的资本、直接计入所有者权益的利得和损失、留存收益等。"
+    }
+  ]
+}

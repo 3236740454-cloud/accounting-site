@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.leases.saleleaseback",
+  "subject": "accounting",
+  "title": "售后租回交易",
+  "chapterId": "ch12-leases-debt",
+  "parentId": null,
+  "order": 70,
+  "summary": "售后租回中资产转让是否属于销售的判断；属于销售与不属于销售两种情形的会计处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "售后租回交易中的资产转让属于销售的，承租人（卖方）应当按原资产账面价值中与租回获得的使用权有关的部分计量使用权资产，并仅就转让至出租人的权利确认相关利得或损失。买方兼出租人应当按照租赁准则对资产出租进行会计处理。"
+    },
+    {
+      "kind": "text",
+      "text": "售后租回交易中的资产转让不属于销售的，承租人应当继续确认被转让资产，同时确认一项与转让收入等额的金融负债；出租人不确认被转让资产，而是确认一项与转让收入等额的金融资产。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "售后租回",
+    "使用权资产",
+    "金融负债"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第12章 租赁与债务重组·售后租回交易"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第12章 第7节 售后租回交易"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第12章 售后租回交易 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

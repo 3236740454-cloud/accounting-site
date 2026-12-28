@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internalcontrol.cash",
+  "subject": "strategy-risk",
+  "title": "货币资金内部控制",
+  "chapterId": "ch07-internalcontrol",
+  "parentId": null,
+  "order": 30,
+  "summary": "货币资金岗位分工、收支管理、印章票据管理与银行对账。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "货币资金内部控制要求企业建立严格的职责分工和授权审批制度。出纳人员不得兼任稽核、会计档案保管和收入、支出、费用、债权债务账目的登记工作。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当加强货币资金收支管理，遵守现金库存限额规定，超过库存限额的现金应及时存入银行；货币资金的收支应当有合法的原始凭证，并及时登记入账。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当加强印章和票据的管理，财务专用章与法定代表人名章应当分管，不得由一人保管支付款项所需的全部印章；空白支票、票据应当妥善保管并建立领用登记制度。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当指定专人定期核对银行账户，每月至少核对一次，编制银行存款余额调节表，使银行存款账面余额与银行对账单调节相符。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "货币资金",
+    "内部控制",
+    "出纳"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第7章 内部控制·货币资金内部控制"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第7章 第3节 货币资金内部控制"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第7章 货币资金内部控制 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

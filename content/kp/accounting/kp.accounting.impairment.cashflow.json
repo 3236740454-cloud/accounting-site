@@ -1,0 +1,47 @@
+{
+  "id": "kp.accounting.impairment.cashflow",
+  "subject": "accounting",
+  "title": "预计未来现金流量的估计",
+  "chapterId": "ch08-asset-impairment",
+  "parentId": null,
+  "order": 30,
+  "summary": "预计未来现金流量的内容：以资产当前状况为基础，不包括筹资活动和所得税收付产生的现金流量。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "预计资产未来现金流量时，应当以资产的当前状况为基础，不应当包括与将来可能会发生的、尚未作出承诺的重组事项或者与资产改良有关的预计未来现金流量。预计资产未来现金流量不应当包括筹资活动和所得税收付产生的现金流量。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "未来现金流量",
+    "预计"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第8章 资产减值·预计未来现金流量的估计"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第3节 预计未来现金流量的估计"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第8章 预计未来现金流量的估计 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

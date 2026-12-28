@@ -1,0 +1,166 @@
+{
+  "id": "kp.accounting.basic.vouchers.journalreview",
+  "subject": "accounting",
+  "title": "记账凭证的填制与审核",
+  "chapterId": "bch06-vouchers",
+  "parentId": null,
+  "order": 40,
+  "summary": "记账凭证的填制应以审核无误的原始凭证为依据，做到内容完整、会计科目运用正确、摘要简明、编号连续、金额与原始凭证一致并注明附件张数。审核内容包括是否附有审核无误的原始凭证、会计分录是否正确、项目是否齐全、金额是否一致、书写是否规范等。填制错误尚未入账的应重新填制，已登记入账的按错账更正方法处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "记账凭证的填制要求：以审核无误的原始凭证为依据；各项内容完整；会计科目运用正确；记账凭证连续编号；摘要简明扼要；金额与原始凭证一致；注明所附原始凭证张数；字迹清晰、规范，不得涂改。"
+    },
+    {
+      "kind": "text",
+      "text": "记账凭证的编号可以按收款、付款、转账三类分别编号，也可以统一编号；一笔经济业务需要填制两张以上记账凭证的，可采用分数编号法。"
+    },
+    {
+      "kind": "text",
+      "text": "附件处理：一张原始凭证涉及几张记账凭证的，原始凭证附在一张主要的记账凭证后面，在其他记账凭证上注明原始凭证张数及所在记账凭证号；原始凭证汇总表作为附件的，以汇总表张数计。除结账和更正错误的记账凭证可以不附原始凭证外，其他记账凭证必须附有原始凭证。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "记账凭证填制错误且尚未登记入账的，应当重新填制；已登记入账的，不得重新抄写，应当采用红字更正法、补充登记法等错账更正方法处理。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "记账凭证审核时，要审核是否附有审核无误的原始凭证，以及所附原始凭证与记账凭证的内容、金额是否一致。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "审核内容",
+        "审核要点"
+      ],
+      "rows": [
+        [
+          "原始凭证",
+          "是否附有原始凭证，原始凭证是否经过审核"
+        ],
+        [
+          "会计分录",
+          "会计科目、借贷方向、金额是否正确"
+        ],
+        [
+          "项目",
+          "凭证编号、日期、摘要、附件张数、签章是否齐全"
+        ],
+        [
+          "书写",
+          "字迹是否清晰规范，有无涂改"
+        ]
+      ]
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "记账凭证填制",
+    "记账凭证审核"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 会计凭证·记账凭证的填制与审核"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·记账凭证的填制与审核 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "记账凭证审核",
+    "记账凭证填制",
+    "分数编号法",
+    "凭证附件"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "记账凭证的附件与编号",
+      "kind": "concept",
+      "prompt": "一笔业务填两张凭证、一张原始凭证涉及几张记账凭证时如何处理？",
+      "traps": "把分数编号法与附件张数的处理混用。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "填制错误尚未入账的处理",
+      "kind": "judgment",
+      "prompt": "记账凭证填错但尚未登记入账，应重新填制还是用更正法？",
+      "traps": "把已入账与未入账的处理方式混淆。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "记账凭证的审核内容",
+      "kind": "concept",
+      "prompt": "哪些属于记账凭证的审核内容？",
+      "traps": "把原始凭证审核内容与记账凭证审核内容混同。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "分数编号法",
+      "text": "某笔业务需要填制两张记账凭证，假定为第 8 号，可分别编为第 8 1/2 号、第 8 2/2 号，以表明同一业务的凭证张数及顺序。"
+    },
+    {
+      "title": "原始凭证附件的处理",
+      "text": "一张原始凭证涉及几张记账凭证的，可将原始凭证附在一张主要的记账凭证后面，在其他记账凭证上注明“原始凭证××张，附在第××号记账凭证之后”。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.vouchers.journal",
+      "note": "先认识记账凭证，再学习其填制与审核"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.vouchers.originalreview",
+      "note": "原始凭证审核是记账凭证填制的前置环节"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.vouchers.transfer",
+      "note": "记账凭证 → 会计凭证的传递与保管"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.books.correction",
+      "note": "已入账的记账凭证有错误时，采用错账更正方法"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 记账凭证的填制",
+      "text": "记账凭证填制完毕后，如有空行，应当自金额栏最后一笔金额数字下的空行处至合计数上的空行处划线注销。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 记账凭证的填制",
+      "text": "除结账和更正错误的记账凭证可以不附原始凭证外，其他记账凭证必须附有原始凭证。"
+    }
+  ]
+}

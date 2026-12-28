@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.fixedassets.recognition",
+  "subject": "accounting",
+  "title": "固定资产的定义与确认",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 10,
+  "summary": "固定资产的特征（为生产商品、提供劳务、出租或经营管理而持有，使用寿命超过一个会计年度）与确认条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "固定资产是指为生产商品、提供劳务、出租或经营管理而持有的，使用寿命超过一个会计年度的有形资产。符合固定资产定义的资产，同时满足与该资产有关的经济利益很可能流入企业、该资产的成本能够可靠计量的，才能予以确认。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业以经营租赁方式租入的固定资产不属于承租方的固定资产；以融资租赁方式租入的固定资产（使用权资产）按租赁准则处理，不确认为固定资产。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "固定资产",
+    "固定资产确认"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·固定资产的定义与确认"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第1节 固定资产的定义与确认"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 固定资产的定义与确认 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

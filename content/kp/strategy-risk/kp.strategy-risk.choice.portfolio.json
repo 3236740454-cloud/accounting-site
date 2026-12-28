@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.choice.portfolio",
+  "subject": "strategy-risk",
+  "title": "战略选择方法与战略评价",
+  "chapterId": "ch04-choice",
+  "parentId": null,
+  "order": 50,
+  "summary": "SWOT分析、战略可接受性与可行性评价、战略选择的影响因素。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "SWOT分析是对企业的优势（Strengths）、劣势（Weaknesses）、机会（Opportunities）、威胁（Threats）进行综合分析，进而形成SO、WO、ST、WT等战略组合的方法。"
+    },
+    {
+      "kind": "text",
+      "text": "战略选择的影响因素包括：企业过去的战略、管理者对风险的态度、企业文化和内部权势关系、外部环境、战略的时间性要求、竞争对手的反应等。"
+    },
+    {
+      "kind": "text",
+      "text": "战略可接受性评价主要从收益、风险和可行性（包括利益相关者的接受程度）等方面进行；战略可行性评价主要考虑财务可行性、资源可行性和能力可行性。"
+    },
+    {
+      "kind": "text",
+      "text": "企业在评估战略方案时，可采用情景分析、敏感性分析、决策树等方法评估不确定条件下的战略后果。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "SWOT",
+    "战略评价",
+    "战略选择"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第4章 战略选择·战略选择方法与战略评价"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第4章 第5节 战略选择方法与战略评价"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第4章 战略选择方法与战略评价 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

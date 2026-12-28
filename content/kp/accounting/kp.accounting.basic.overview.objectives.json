@@ -1,0 +1,109 @@
+{
+  "id": "kp.accounting.basic.overview.objectives",
+  "subject": "accounting",
+  "title": "会计目标与财务报告使用者",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 50,
+  "summary": "财务报告的目标是向财务报告使用者提供与企业财务状况、经营成果和现金流量等有关的会计信息，反映管理层受托责任履行情况，有助于使用者作出经济决策。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "财务报告的目标是向财务报告使用者提供与企业财务状况、经营成果和现金流量等有关的会计信息，反映企业管理层受托责任履行情况，有助于使用者作出经济决策。"
+    },
+    {
+      "kind": "text",
+      "text": "财务报告使用者包括投资者、债权人、政府及其有关部门、社会公众、企业管理者等。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "财务报告目标有两个方面：一是反映管理层受托责任履行情况（受托责任观），二是提供有助于决策的信息（决策有用观）。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "财务报告目标",
+    "财务报告使用者"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计目标与财务报告使用者"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计目标与财务报告使用者 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.users",
+  "aliases": [
+    "会计目标",
+    "财务报告目标",
+    "财务报告使用者",
+    "受托责任"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "财务报告使用者的范围",
+      "kind": "concept",
+      "prompt": "下列哪些属于财务报告使用者？",
+      "traps": "漏掉监管部门、社会公众等。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "财务报告目标的双重体现",
+      "kind": "judgment",
+      "prompt": "财务报告既要反映受托责任履行情况，又要提供决策有用信息。",
+      "traps": "只答决策有用、忽略受托责任。",
+      "difficulty": 1,
+      "frequency": "high"
+    }
+  ],
+  "examples": [
+    {
+      "title": "投资者看报表",
+      "text": "投资者通过利润表与资产负债表判断公司盈利能力和风险，决定是否继续持有股票——财务报告的决策有用性。"
+    },
+    {
+      "title": "股东评价管理层",
+      "text": "股东大会根据年度财务报告评价管理层是否尽到资产保值增值责任，体现受托责任观。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.quality",
+      "note": "会计目标决定信息质量要求"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.overview.regulation",
+      "note": "目标 → 准则体系"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》财务报告目标",
+      "text": "财务报告的目标是向财务报告使用者提供与企业财务状况、经营成果和现金流量等有关的会计信息，反映企业管理层受托责任履行情况，有助于财务报告使用者作出经济决策。"
+    }
+  ]
+}

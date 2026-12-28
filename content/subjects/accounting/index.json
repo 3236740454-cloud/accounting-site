@@ -1,0 +1,381 @@
+{
+  "subjectId": "accounting",
+  "chapters": [
+    {
+      "id": "ch01-overview",
+      "title": "总论",
+      "order": 1,
+      "kpIds": [
+        "kp.accounting.overview.framework",
+        "kp.accounting.overview.quality",
+        "kp.accounting.overview.elements",
+        "kp.accounting.overview.measurement",
+        "kp.accounting.overview.financialstatements",
+        "kp.accounting.overview.users",
+        "kp.accounting.overview.regulation",
+        "kp.accounting.overview.ethics"
+      ]
+    },
+    {
+      "id": "ch02-inventory",
+      "title": "存货",
+      "order": 2,
+      "kpIds": [
+        "kp.accounting.inventory.definition",
+        "kp.accounting.inventory.initialcost",
+        "kp.accounting.inventory.issuance",
+        "kp.accounting.inventory.periodic",
+        "kp.accounting.inventory.count",
+        "kp.accounting.inventory.nrv",
+        "kp.accounting.inventory.impairment",
+        "kp.accounting.inventory.consigned",
+        "kp.accounting.inventory.lowvalue",
+        "kp.accounting.inventory.disclosure"
+      ]
+    },
+    {
+      "id": "ch03-fixed-assets",
+      "title": "固定资产",
+      "order": 3,
+      "kpIds": [
+        "kp.accounting.fixedassets.recognition",
+        "kp.accounting.fixedassets.initialcost",
+        "kp.accounting.fixedassets.selfbuilt",
+        "kp.accounting.fixedassets.othersources",
+        "kp.accounting.fixedassets.depreciation",
+        "kp.accounting.fixedassets.subsequent",
+        "kp.accounting.fixedassets.disposal",
+        "kp.accounting.fixedassets.impairment",
+        "kp.accounting.fixedassets.inventory",
+        "kp.accounting.fixedassets.disclosure"
+      ]
+    },
+    {
+      "id": "ch04-intangible",
+      "title": "无形资产",
+      "order": 4,
+      "kpIds": [
+        "kp.accounting.intangible.recognition",
+        "kp.accounting.intangible.initialcost",
+        "kp.accounting.intangible.selfdeveloped",
+        "kp.accounting.intangible.othersources",
+        "kp.accounting.intangible.amortization",
+        "kp.accounting.intangible.subsequent",
+        "kp.accounting.intangible.disposal",
+        "kp.accounting.intangible.impairment"
+      ]
+    },
+    {
+      "id": "ch05-investment-property",
+      "title": "投资性房地产",
+      "order": 5,
+      "kpIds": [
+        "kp.accounting.investmentproperty.scope",
+        "kp.accounting.investmentproperty.initialcost",
+        "kp.accounting.investmentproperty.costmodel",
+        "kp.accounting.investmentproperty.fairvalue",
+        "kp.accounting.investmentproperty.conversion",
+        "kp.accounting.investmentproperty.disposal"
+      ]
+    },
+    {
+      "id": "ch06-financial-assets",
+      "title": "金融资产",
+      "order": 6,
+      "kpIds": [
+        "kp.accounting.financialassets.classification",
+        "kp.accounting.financialassets.fvtpl",
+        "kp.accounting.financialassets.receivables",
+        "kp.accounting.financialassets.otherreceivables",
+        "kp.accounting.financialassets.creditloss",
+        "kp.accounting.financialassets.fvocidebt",
+        "kp.accounting.financialassets.amortizedcost",
+        "kp.accounting.financialassets.fvociequity",
+        "kp.accounting.financialassets.reclassification",
+        "kp.accounting.financialassets.transfer",
+        "kp.accounting.financialassets.hedge",
+        "kp.accounting.financialassets.disclosure"
+      ]
+    },
+    {
+      "id": "ch07-long-term-equity",
+      "title": "长期股权投资",
+      "order": 7,
+      "kpIds": [
+        "kp.accounting.longtermequity.scope",
+        "kp.accounting.longtermequity.initialbusinesscombination",
+        "kp.accounting.longtermequity.initialother",
+        "kp.accounting.longtermequity.costmethod",
+        "kp.accounting.longtermequity.equityadj",
+        "kp.accounting.longtermequity.equitypnl",
+        "kp.accounting.longtermequity.equityother",
+        "kp.accounting.longtermequity.disposal",
+        "kp.accounting.longtermequity.impairment",
+        "kp.accounting.longtermequity.joint"
+      ]
+    },
+    {
+      "id": "ch08-asset-impairment",
+      "title": "资产减值",
+      "order": 8,
+      "kpIds": [
+        "kp.accounting.impairment.scope",
+        "kp.accounting.impairment.indicators",
+        "kp.accounting.impairment.cashflow",
+        "kp.accounting.impairment.discount",
+        "kp.accounting.impairment.cgu",
+        "kp.accounting.impairment.accounting"
+      ]
+    },
+    {
+      "id": "ch09-liabilities",
+      "title": "负债",
+      "order": 9,
+      "kpIds": [
+        "kp.accounting.liabilities.shortterm",
+        "kp.accounting.liabilities.payables",
+        "kp.accounting.liabilities.employee",
+        "kp.accounting.liabilities.tax",
+        "kp.accounting.liabilities.bonds",
+        "kp.accounting.liabilities.convertible",
+        "kp.accounting.liabilities.other",
+        "kp.accounting.liabilities.provisions",
+        "kp.accounting.liabilities.borrowingcosts",
+        "kp.accounting.liabilities.deferredincome"
+      ]
+    },
+    {
+      "id": "ch10-revenue",
+      "title": "收入",
+      "order": 10,
+      "kpIds": [
+        "kp.accounting.revenue.model",
+        "kp.accounting.revenue.sale",
+        "kp.accounting.revenue.contractcost",
+        "kp.accounting.revenue.contractliability",
+        "kp.accounting.revenue.installment",
+        "kp.accounting.revenue.entrust",
+        "kp.accounting.revenue.salereturn",
+        "kp.accounting.revenue.warranty",
+        "kp.accounting.revenue.agent",
+        "kp.accounting.revenue.contractchange",
+        "kp.accounting.revenue.performance",
+        "kp.accounting.revenue.other"
+      ]
+    },
+    {
+      "id": "ch11-income-tax",
+      "title": "所得税",
+      "order": 11,
+      "kpIds": [
+        "kp.accounting.incometax.taxbasis",
+        "kp.accounting.incometax.temporary",
+        "kp.accounting.incometax.deferredliability",
+        "kp.accounting.incometax.deferredasset",
+        "kp.accounting.incometax.incomeexpense",
+        "kp.accounting.incometax.presentation"
+      ]
+    },
+    {
+      "id": "ch12-leases-debt",
+      "title": "租赁与债务重组",
+      "order": 12,
+      "kpIds": [
+        "kp.accounting.leases.identification",
+        "kp.accounting.leases.lesseeinitial",
+        "kp.accounting.leases.lesseesubsequent",
+        "kp.accounting.leases.shorttermlowvalue",
+        "kp.accounting.leases.lessorfinance",
+        "kp.accounting.leases.lessoroperating",
+        "kp.accounting.leases.saleleaseback",
+        "kp.accounting.debtrestructuring"
+      ]
+    },
+    {
+      "id": "ch13-financial-statements",
+      "title": "财务报表",
+      "order": 13,
+      "kpIds": [
+        "kp.accounting.fs.balancesheet",
+        "kp.accounting.fs.incomestatement",
+        "kp.accounting.fs.cashflowbasics",
+        "kp.accounting.fs.cashflowoperating",
+        "kp.accounting.fs.cashflowinvestingfinancing",
+        "kp.accounting.fs.eps",
+        "kp.accounting.fs.oci",
+        "kp.accounting.fs.changesequity",
+        "kp.accounting.fs.consolidationscope",
+        "kp.accounting.fs.consolidationadjust"
+      ]
+    },
+    {
+      "id": "ch14-other",
+      "title": "会计政策、日后事项及其他",
+      "order": 14,
+      "kpIds": [
+        "kp.accounting.oth.accountingpolicy",
+        "kp.accounting.oth.estimate",
+        "kp.accounting.oth.errors",
+        "kp.accounting.oth.events",
+        "kp.accounting.oth.grants",
+        "kp.accounting.oth.foreigncurrency",
+        "kp.accounting.oth.sharepayment",
+        "kp.accounting.oth.heldforsale",
+        "kp.accounting.oth.joint",
+        "kp.accounting.oth.fairvalue"
+      ]
+    },
+    {
+      "id": "bch01-overview",
+      "title": "会计概述",
+      "order": 1,
+      "kpIds": [
+        "kp.accounting.basic.overview.concept",
+        "kp.accounting.basic.overview.assumptions",
+        "kp.accounting.basic.overview.basis",
+        "kp.accounting.basic.overview.quality",
+        "kp.accounting.basic.overview.objectives",
+        "kp.accounting.basic.overview.regulation",
+        "kp.accounting.basic.overview.methods",
+        "kp.accounting.basic.overview.ethics"
+      ],
+      "track": "basic",
+      "mergeInto": "ch01-overview"
+    },
+    {
+      "id": "bch02-elements",
+      "title": "会计要素与会计等式",
+      "order": 2,
+      "kpIds": [
+        "kp.accounting.basic.elements.assets",
+        "kp.accounting.basic.elements.liabilities",
+        "kp.accounting.basic.elements.equity",
+        "kp.accounting.basic.elements.revenue",
+        "kp.accounting.basic.elements.expenses",
+        "kp.accounting.basic.elements.profit",
+        "kp.accounting.basic.elements.equation",
+        "kp.accounting.basic.elements.transactions"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch03-accounts",
+      "title": "会计科目与账户",
+      "order": 3,
+      "kpIds": [
+        "kp.accounting.basic.accounts.subject",
+        "kp.accounting.basic.accounts.setting",
+        "kp.accounting.basic.accounts.account",
+        "kp.accounting.basic.accounts.balance",
+        "kp.accounting.basic.accounts.classification"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch04-bookkeeping",
+      "title": "复式记账",
+      "order": 4,
+      "kpIds": [
+        "kp.accounting.basic.bookkeeping.principle",
+        "kp.accounting.basic.bookkeeping.debit",
+        "kp.accounting.basic.bookkeeping.rules",
+        "kp.accounting.basic.bookkeeping.entry",
+        "kp.accounting.basic.bookkeeping.trial",
+        "kp.accounting.basic.bookkeeping.parallel"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch05-business",
+      "title": "主要经济业务的核算",
+      "order": 5,
+      "kpIds": [
+        "kp.accounting.basic.business.funding",
+        "kp.accounting.basic.business.purchase",
+        "kp.accounting.basic.business.production",
+        "kp.accounting.basic.business.sale",
+        "kp.accounting.basic.business.profit",
+        "kp.accounting.basic.business.adjust"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch06-vouchers",
+      "title": "会计凭证",
+      "order": 6,
+      "kpIds": [
+        "kp.accounting.basic.vouchers.original",
+        "kp.accounting.basic.vouchers.originalreview",
+        "kp.accounting.basic.vouchers.journal",
+        "kp.accounting.basic.vouchers.journalreview",
+        "kp.accounting.basic.vouchers.transfer"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch07-books",
+      "title": "会计账簿",
+      "order": 7,
+      "kpIds": [
+        "kp.accounting.basic.books.concept",
+        "kp.accounting.basic.books.rules",
+        "kp.accounting.basic.books.types",
+        "kp.accounting.basic.books.reconciliation",
+        "kp.accounting.basic.books.correction"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch08-procedures",
+      "title": "账务处理程序",
+      "order": 8,
+      "kpIds": [
+        "kp.accounting.basic.procedures.overview",
+        "kp.accounting.basic.procedures.voucher",
+        "kp.accounting.basic.procedures.summary",
+        "kp.accounting.basic.procedures.column"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch09-inventory-check",
+      "title": "财产清查",
+      "order": 9,
+      "kpIds": [
+        "kp.accounting.basic.inventorycheck.concept",
+        "kp.accounting.basic.inventorycheck.stock",
+        "kp.accounting.basic.inventorycheck.cash",
+        "kp.accounting.basic.inventorycheck.bank",
+        "kp.accounting.basic.inventorycheck.claims",
+        "kp.accounting.basic.inventorycheck.physical",
+        "kp.accounting.basic.inventorycheck.result"
+      ],
+      "track": "basic"
+    },
+    {
+      "id": "bch10-statements",
+      "title": "财务报表",
+      "order": 10,
+      "kpIds": [
+        "kp.accounting.basic.reports.overview",
+        "kp.accounting.basic.reports.balance",
+        "kp.accounting.basic.reports.income",
+        "kp.accounting.basic.reports.cashflow",
+        "kp.accounting.basic.reports.notes"
+      ],
+      "track": "basic",
+      "mergeInto": "ch13-financial-statements"
+    },
+    {
+      "id": "bch11-archives",
+      "title": "会计档案与会计工作组织",
+      "order": 11,
+      "kpIds": [
+        "kp.accounting.basic.archives.records",
+        "kp.accounting.basic.archives.destruction",
+        "kp.accounting.basic.archives.organization"
+      ],
+      "track": "basic"
+    }
+  ]
+}

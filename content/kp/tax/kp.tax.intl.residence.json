@@ -1,0 +1,52 @@
+{
+  "id": "kp.tax.intl.residence",
+  "subject": "tax",
+  "title": "税收管辖权与所得来源地",
+  "chapterId": "ch10-international",
+  "parentId": null,
+  "order": 10,
+  "summary": "居民税收管辖权与来源地税收管辖权、所得来源地的判定规则。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "税收管辖权是一国政府在征税方面的主权，分为居民税收管辖权和地域税收管辖权（来源地管辖权）。居民企业就其全球所得纳税，非居民企业就其来源于境内的所得纳税。"
+    },
+    {
+      "kind": "text",
+      "text": "所得来源地的判定：销售货物所得，按照交易活动发生地确定；提供劳务所得，按照劳务发生地确定；转让财产所得，不动产转让所得按照不动产所在地确定，动产转让所得按照转让动产的企业或者机构、场所所在地确定，权益性投资资产转让所得按照被投资企业所在地确定；股息、红利等权益性投资所得，按照分配所得的企业所在地确定；利息所得、租金所得、特许权使用费所得，按照负担、支付所得的企业或者机构、场所所在地确定，或者按照负担、支付所得的个人的住所地确定。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "国际税收",
+    "税收管辖权",
+    "来源地"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第10章 国际税收·税收管辖权与所得来源地"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第10章 第1节 税收管辖权与所得来源地"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第10章 税收管辖权与所得来源地 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

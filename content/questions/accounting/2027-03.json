@@ -1,0 +1,2647 @@
+[
+  {
+    "id": "q.accounting.202703.0001",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.reports.notes"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "财务报表附注是财务报表的组成部分，与报表本身具有同等重要的地位。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "附注属于「四表一注」的组成部分，报表使用者需将四张报表与附注结合起来阅读，才可能全面了解企业财务状况和经营成果。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.5,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第10章 财务报表·财务报表附注"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·财务报表附注 相关条款 · 例10"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "附注地位"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0002",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.reports.notes"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "企业应当在财务报表附注中披露下一年度的盈利预测数据。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "附注披露的是与已编制报表相关的基本情况、会计政策、重要项目说明及或有事项、日后事项等，盈利预测不是附注必须披露的内容。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.5,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第10章 财务报表·财务报表附注"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·财务报表附注 相关条款 · 例11"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "附注内容"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0003",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "下列各项中，不属于会计档案的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "记账凭证"
+      },
+      {
+        "key": "B",
+        "text": "总账"
+      },
+      {
+        "key": "C",
+        "text": "年度财务会计报告"
+      },
+      {
+        "key": "D",
+        "text": "单位预算方案"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "会计档案包括会计凭证、会计账簿、财务会计报告和其他会计资料；预算、计划、制度等文件材料属于文书档案，不属于会计档案。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例1"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计档案范围"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0004",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "年度财务会计报告的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 年"
+      },
+      {
+        "key": "B",
+        "text": "30 年"
+      },
+      {
+        "key": "C",
+        "text": "永久"
+      },
+      {
+        "key": "D",
+        "text": "5 年"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "年度财务会计报告应当永久保存；月度、季度、半年度财务会计报告保管 10 年，记账凭证、账簿等保管 30 年。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例2"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0005",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计凭证（原始凭证、记账凭证）的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "30 年"
+      },
+      {
+        "key": "B",
+        "text": "15 年"
+      },
+      {
+        "key": "C",
+        "text": "10 年"
+      },
+      {
+        "key": "D",
+        "text": "永久"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "按照现行《会计档案管理办法》的保管期限表，原始凭证、记账凭证保管 30 年；15 年是旧办法的定期档，已被 10 年和 30 年取代。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例3"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0006",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "银行存款余额调节表的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 年"
+      },
+      {
+        "key": "B",
+        "text": "10 年"
+      },
+      {
+        "key": "C",
+        "text": "30 年"
+      },
+      {
+        "key": "D",
+        "text": "永久"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "银行存款余额调节表和银行对账单的保管期限均为 10 年；5 年是固定资产卡片的保管期限，30 年是会计凭证和账簿的保管期限。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例4"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0007",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "固定资产卡片的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 年"
+      },
+      {
+        "key": "B",
+        "text": "30 年"
+      },
+      {
+        "key": "C",
+        "text": "永久"
+      },
+      {
+        "key": "D",
+        "text": "固定资产报废清理后 5 年"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "固定资产卡片的保管期限为固定资产报废清理后保管 5 年；它不是 30 年，也不属于永久保管的会计档案。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例5"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0008",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "月度、季度、半年度财务会计报告的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 年"
+      },
+      {
+        "key": "B",
+        "text": "30 年"
+      },
+      {
+        "key": "C",
+        "text": "永久"
+      },
+      {
+        "key": "D",
+        "text": "5 年"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "月度、季度、半年度财务会计报告保管 10 年，年度财务会计报告才永久保存；30 年是会计凭证、账簿的保管期限。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例6"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0009",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案保管清册、会计档案销毁清册的保管期限为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 年"
+      },
+      {
+        "key": "B",
+        "text": "30 年"
+      },
+      {
+        "key": "C",
+        "text": "永久"
+      },
+      {
+        "key": "D",
+        "text": "5 年"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "会计档案保管清册、会计档案销毁清册和会计档案鉴定意见书均为永久保管；会计档案移交清册保管 30 年，注意二者不要混淆。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例7"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0010",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "按照《会计档案管理办法》，当年形成的会计档案，在会计年度终了后，可由单位会计管理机构临时保管（　），再移交单位档案管理机构保管。",
+    "options": [
+      {
+        "key": "A",
+        "text": "6 个月"
+      },
+      {
+        "key": "B",
+        "text": "1 年"
+      },
+      {
+        "key": "C",
+        "text": "2 年"
+      },
+      {
+        "key": "D",
+        "text": "3 年"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "当年形成的会计档案在会计年度终了后可由会计管理机构临时保管一年；因工作需要确需推迟移交的，经单位档案管理机构同意，最长不超过三年，选项D是推迟移交的最长期限而非一般期限。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例8"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "临时保管"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0011",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "单位会计管理机构临时保管会计档案期间，出纳人员（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不得兼管会计档案"
+      },
+      {
+        "key": "B",
+        "text": "可以兼管会计档案"
+      },
+      {
+        "key": "C",
+        "text": "可以保管总账"
+      },
+      {
+        "key": "D",
+        "text": "可以保管明细账"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计档案管理办法》明确，会计管理机构临时保管会计档案期间，出纳人员不得兼管会计档案；出纳也不得兼任稽核、收入支出费用账目登记等工作。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例9"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "临时保管"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0012",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案的保管期限分为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 年和 10 年两类"
+      },
+      {
+        "key": "B",
+        "text": "10 年和 15 年两类"
+      },
+      {
+        "key": "C",
+        "text": "永久和 15 年两类"
+      },
+      {
+        "key": "D",
+        "text": "永久和定期两类"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "会计档案的保管期限分为永久和定期两类，定期保管期限一般分为 10 年和 30 年；15 年是旧办法的定期档，现行办法已不再采用。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例10"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0013",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案的保管期限，从（　）算起。",
+    "options": [
+      {
+        "key": "A",
+        "text": "会计档案形成当日"
+      },
+      {
+        "key": "B",
+        "text": "会计年度终了后的第一天"
+      },
+      {
+        "key": "C",
+        "text": "会计档案归档当日"
+      },
+      {
+        "key": "D",
+        "text": "会计年度开始的第一天"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "《会计档案管理办法》规定，会计档案的保管期限从会计年度终了后的第一天算起，而不是从档案形成日或归档日起算。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例11"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限起算"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0014",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项中，属于会计档案的有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "原始凭证"
+      },
+      {
+        "key": "B",
+        "text": "总账"
+      },
+      {
+        "key": "C",
+        "text": "年度财务会计报告"
+      },
+      {
+        "key": "D",
+        "text": "银行存款余额调节表"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "会计档案包括会计凭证类（原始凭证、记账凭证）、会计账簿类（总账、明细账等）、财务会计报告类和其他类（银行存款余额调节表、银行对账单等），四项均属于会计档案。",
+    "difficulty": 1,
+    "expectedSeconds": 55,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例12"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计档案范围"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0015",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项会计档案中，保管期限为 30 年的有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "记账凭证"
+      },
+      {
+        "key": "B",
+        "text": "总账"
+      },
+      {
+        "key": "C",
+        "text": "会计档案移交清册"
+      },
+      {
+        "key": "D",
+        "text": "银行存款余额调节表"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "记账凭证、总账和会计档案移交清册的保管期限为 30 年；银行存款余额调节表保管 10 年。",
+    "difficulty": 2,
+    "expectedSeconds": 65,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例13"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0016",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "会计档案的保管期限从会计年度终了后的第一天算起。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计档案管理办法》规定，会计档案的保管期限从会计年度终了后的第一天算起。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例14"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "保管期限起算"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0017",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.records"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "会计档案只包括会计凭证和会计账簿，不包括财务会计报告。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "会计档案包括会计凭证、会计账簿、财务会计报告和其他会计资料，财务会计报告属于会计档案的重要组成部分。",
+    "difficulty": 1,
+    "expectedSeconds": 28,
+    "examWeight": 0.6,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的种类、归档与保管期限"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的种类、归档与保管期限 相关条款 · 例15"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计档案范围"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0018",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "单位应当定期对已到保管期限的会计档案进行鉴定，并形成（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "会计档案移交清册"
+      },
+      {
+        "key": "B",
+        "text": "会计档案销毁清册"
+      },
+      {
+        "key": "C",
+        "text": "会计档案鉴定意见书"
+      },
+      {
+        "key": "D",
+        "text": "会计档案保管清册"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "《会计档案管理办法》规定，单位应当定期对已到保管期限的会计档案进行鉴定，并形成会计档案鉴定意见书；移交清册、销毁清册、保管清册是其他管理环节使用的清册。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例1"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计档案鉴定"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0019",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "下列各项中，不得销毁的会计档案是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "保管期满的记账凭证"
+      },
+      {
+        "key": "B",
+        "text": "保管期满的明细账"
+      },
+      {
+        "key": "C",
+        "text": "保管期满的月度财务会计报告"
+      },
+      {
+        "key": "D",
+        "text": "保管期满但未结清的债权债务原始凭证"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "保管期满但未结清的债权债务会计凭证和涉及其他未了事项的会计凭证不得销毁，应当单独抽出立卷；前三个选项在保管期满且经鉴定确无保存价值后可以按规定程序销毁。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例2"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "不得销毁情形"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0020",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案销毁时，应当由（　）共同派员监销。",
+    "options": [
+      {
+        "key": "A",
+        "text": "会计管理机构和审计机构"
+      },
+      {
+        "key": "B",
+        "text": "档案管理机构和主管部门"
+      },
+      {
+        "key": "C",
+        "text": "单位档案管理机构和会计管理机构"
+      },
+      {
+        "key": "D",
+        "text": "会计管理机构和财政部门"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "《会计档案管理办法》规定，单位档案管理机构负责组织会计档案销毁工作，并与会计管理机构共同派员监销；审计机构、主管部门、财政部门不是共同监销人。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例3"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁监销"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0021",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "电子会计档案的销毁，应当由（　）共同派员监销。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单位档案管理机构、会计管理机构和信息系统管理机构"
+      },
+      {
+        "key": "B",
+        "text": "档案管理机构和会计管理机构"
+      },
+      {
+        "key": "C",
+        "text": "会计管理机构和审计机构"
+      },
+      {
+        "key": "D",
+        "text": "档案管理机构和主管部门"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "电子会计档案的销毁除符合国家有关电子档案的规定外，还应当由单位档案管理机构、会计管理机构和信息系统管理机构共同派员监销，仅由档案与会计机构监销遗漏了信息系统管理机构。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例4"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "电子会计档案"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0022",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案销毁清册应当由（　）签署意见。",
+    "options": [
+      {
+        "key": "A",
+        "text": "只需会计机构负责人"
+      },
+      {
+        "key": "B",
+        "text": "单位负责人、档案管理机构负责人、会计管理机构负责人及档案、会计管理机构的经办人"
+      },
+      {
+        "key": "C",
+        "text": "只需单位负责人"
+      },
+      {
+        "key": "D",
+        "text": "只需档案管理机构经办人"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "销毁清册应当由单位负责人、档案管理机构负责人、会计管理机构负责人以及档案管理机构经办人、会计管理机构经办人签署意见，缺少任何一方都不符合规定。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例5"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁清册"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0023",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计档案销毁后，监销人员应当（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "口头报告即可"
+      },
+      {
+        "key": "B",
+        "text": "无需记录"
+      },
+      {
+        "key": "C",
+        "text": "将销毁清册销毁"
+      },
+      {
+        "key": "D",
+        "text": "在销毁清册上签名或盖章"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "监销人在销毁前按清册所列内容清点核对，销毁后应当在会计档案销毁清册上签名或盖章，销毁清册本身还要永久保存。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例6"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁监销"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0024",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "经鉴定可以销毁的会计档案，监销人在销毁前应当按照会计档案销毁清册所列内容（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接销毁"
+      },
+      {
+        "key": "B",
+        "text": "交由会计机构负责人带走"
+      },
+      {
+        "key": "C",
+        "text": "进行清点核对"
+      },
+      {
+        "key": "D",
+        "text": "公开拍卖"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "监销人在销毁会计档案前，应当按照销毁清册所列内容进行清点核对，确认无误后方可销毁，销毁后再在清册上签名或盖章。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例7"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁监销"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0025",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "对保管期满、确无保存价值的会计档案，经鉴定后（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "必须立即销毁"
+      },
+      {
+        "key": "B",
+        "text": "可以销毁"
+      },
+      {
+        "key": "C",
+        "text": "由会计人员自行销毁"
+      },
+      {
+        "key": "D",
+        "text": "永久保存"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "经鉴定，对保管期满、确无保存价值的会计档案可以销毁，但必须履行编制销毁清册、签署意见、监销等程序；不是「必须」立即销毁，也不能由会计人员自行销毁。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例8"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁条件"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0026",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项中，属于会计档案销毁工作程序的有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "编制会计档案销毁清册"
+      },
+      {
+        "key": "B",
+        "text": "单位负责人在销毁清册上签署意见"
+      },
+      {
+        "key": "C",
+        "text": "销毁前清点核对所要销毁的会计档案"
+      },
+      {
+        "key": "D",
+        "text": "销毁后在销毁清册上签名或盖章"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "会计档案销毁应当依次经编制销毁清册、相关负责人和经办人签署意见、销毁前清点核对、监销后签名或盖章等环节，四项均属于法定程序。",
+    "difficulty": 2,
+    "expectedSeconds": 65,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例9"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁程序"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0027",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项中，关于会计档案销毁的说法正确的有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "保管期满但未结清的债权债务会计凭证不得销毁"
+      },
+      {
+        "key": "B",
+        "text": "保管期满但涉及其他未了事项的会计凭证不得销毁"
+      },
+      {
+        "key": "C",
+        "text": "单独抽出立卷的会计档案应当在会计档案鉴定意见书、销毁清册和保管清册中列明"
+      },
+      {
+        "key": "D",
+        "text": "电子会计档案销毁只需会计管理机构派员监销"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "未结清债权债务或涉及未了事项的会计凭证不得销毁，单独抽出立卷或转存的应在鉴定意见书、销毁清册和保管清册中列明；电子会计档案销毁须由档案管理机构、会计管理机构和信息系统管理机构共同派员监销，故第四项错误。",
+    "difficulty": 2,
+    "expectedSeconds": 65,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例10"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁规则"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0028",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "经鉴定仍需继续保存的会计档案，应当重新划定保管期限。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计档案管理办法》规定，经鉴定仍需继续保存的会计档案，应当重新划定保管期限。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例11"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计档案鉴定"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0029",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "会计档案保管期限届满后，即可由会计管理机构直接销毁。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "保管期限届满的会计档案必须先经鉴定并形成鉴定意见书，编制销毁清册、签署意见，由档案管理机构与会计管理机构共同监销，不能由会计管理机构直接销毁。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例12"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "销毁程序"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0030",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.destruction"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "保管期满但未结清的债权债务会计凭证应当单独抽出立卷，保管到未结清债权债务完结时为止。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "该规定见于《会计档案管理办法》：保管期满但未结清的债权债务会计凭证不得销毁，纸质会计档案应当单独抽出立卷，保管到未结清债权债务完结时为止。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计档案的鉴定与销毁"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计档案的鉴定与销毁 相关条款 · 例13"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "不得销毁情形"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0031",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "国有的和国有资产占控股地位或者主导地位的大、中型企业（　）设置总会计师。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以"
+      },
+      {
+        "key": "B",
+        "text": "必须"
+      },
+      {
+        "key": "C",
+        "text": "由企业自行决定"
+      },
+      {
+        "key": "D",
+        "text": "可以不"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "《会计法》规定，国有的和国有资产占控股地位或者主导地位的大、中型企业必须设置总会计师；其他单位可以根据需要自行决定是否设置。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例1"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "总会计师"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0032",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "一般会计人员办理交接手续，由（　）监交。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单位负责人"
+      },
+      {
+        "key": "B",
+        "text": "总会计师"
+      },
+      {
+        "key": "C",
+        "text": "会计机构负责人（会计主管人员）"
+      },
+      {
+        "key": "D",
+        "text": "主管部门"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "一般会计人员办理交接手续，由会计机构负责人（会计主管人员）监交；会计机构负责人办理交接手续，才由单位负责人监交，必要时主管单位派人会同监交。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例2"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计交接"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0033",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "会计机构负责人（会计主管人员）办理交接手续，由（　）监交。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单位负责人"
+      },
+      {
+        "key": "B",
+        "text": "会计机构负责人"
+      },
+      {
+        "key": "C",
+        "text": "主管部门"
+      },
+      {
+        "key": "D",
+        "text": "财政部门"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "会计机构负责人（会计主管人员）办理交接手续，由单位负责人监交，必要时主管单位可以派人会同监交；一般会计人员交接由会计机构负责人监交。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例3"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计交接"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0034",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "下列各项工作，出纳人员可以兼任的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "稽核"
+      },
+      {
+        "key": "B",
+        "text": "会计档案保管"
+      },
+      {
+        "key": "C",
+        "text": "收入、费用账目的登记"
+      },
+      {
+        "key": "D",
+        "text": "现金日记账的登记"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "出纳人员不得兼任稽核、会计档案保管和收入、支出、费用、债权债务账目的登记工作；登记现金日记账是出纳的本职工作，可以办理。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例4"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "出纳职责"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0035",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "担任单位会计机构负责人（会计主管人员）的，应当具备（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "会计师以上专业技术职务资格或者从事会计工作三年以上经历"
+      },
+      {
+        "key": "B",
+        "text": "注册会计师资格"
+      },
+      {
+        "key": "C",
+        "text": "大专以上学历"
+      },
+      {
+        "key": "D",
+        "text": "高级会计师资格"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计法》规定，担任单位会计机构负责人（会计主管人员）的，应当具备会计师以上专业技术职务资格或者从事会计工作三年以上经历；注册会计师资格、学历、高级会计师资格均不是法定条件。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例5"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计人员任职条件"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0036",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "不具备设置会计机构和会计人员条件的单位，应当（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不进行会计核算"
+      },
+      {
+        "key": "B",
+        "text": "由出纳一人办理"
+      },
+      {
+        "key": "C",
+        "text": "由单位负责人自行记账"
+      },
+      {
+        "key": "D",
+        "text": "委托经批准设立从事会计代理记账业务的中介机构代理记账"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "不具备设置会计机构和会计人员条件的单位，应当委托经批准设立从事会计代理记账业务的中介机构代理记账，而不是不核算或由出纳、单位负责人自行处理。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例6"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "代理记账"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0037",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "各单位应当根据（　）设置会计机构，或者在有关机构中设置会计人员并指定会计主管人员。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单位规模"
+      },
+      {
+        "key": "B",
+        "text": "会计业务的需要"
+      },
+      {
+        "key": "C",
+        "text": "上级主管部门要求"
+      },
+      {
+        "key": "D",
+        "text": "行业惯例"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "《会计法》规定，各单位应当根据会计业务的需要设置会计机构，或者在有关机构中设置会计人员并指定会计主管人员；规模、上级要求、行业惯例均不是法定依据。",
+    "difficulty": 1,
+    "expectedSeconds": 42,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例7"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计机构设置"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0038",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "single",
+    "stem": "总会计师是单位行政领导成员，协助单位主要行政领导人工作，直接对（　）负责。",
+    "options": [
+      {
+        "key": "A",
+        "text": "董事会"
+      },
+      {
+        "key": "B",
+        "text": "股东大会"
+      },
+      {
+        "key": "C",
+        "text": "单位主要行政领导人"
+      },
+      {
+        "key": "D",
+        "text": "主管部门"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "总会计师是单位行政领导成员，协助单位主要行政领导人工作，直接对单位主要行政领导人负责；他不直接对董事会、股东大会或主管部门负责。",
+    "difficulty": 2,
+    "expectedSeconds": 54,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例8"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "总会计师"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0039",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项中，出纳人员不得兼任的工作有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "稽核"
+      },
+      {
+        "key": "B",
+        "text": "会计档案保管"
+      },
+      {
+        "key": "C",
+        "text": "收入、支出账目的登记"
+      },
+      {
+        "key": "D",
+        "text": "债权债务账目的登记"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "出纳人员不得兼任稽核、会计档案保管和收入、支出、费用、债权债务账目的登记工作，四项均属于禁止兼任的岗位或工作。",
+    "difficulty": 2,
+    "expectedSeconds": 65,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例9"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "出纳职责"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0040",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "multiple",
+    "stem": "下列各项中，属于会计人员办理交接手续应当做好的有（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "编制移交清册"
+      },
+      {
+        "key": "B",
+        "text": "按移交清册逐项移交"
+      },
+      {
+        "key": "C",
+        "text": "对未了事项写出书面材料"
+      },
+      {
+        "key": "D",
+        "text": "交接双方和监交人在移交清册上签名或盖章"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "会计人员交接应当编制移交清册、按清册逐项移交、对未了事项写出书面材料，并由交接双方和监交人在移交清册上签名或盖章，四项都是法定要求。",
+    "difficulty": 2,
+    "expectedSeconds": 65,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例10"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计交接"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0041",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "设置总会计师的单位，可以另行设置与总会计师职权重叠的副职。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "设置总会计师的单位，不设与总会计师职权重叠的副职，以免出现职责交叉、指挥不统一。",
+    "difficulty": 2,
+    "expectedSeconds": 36,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例11"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "总会计师"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0042",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "会计机构内部应当建立稽核制度。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计法》规定，会计机构内部应当建立稽核制度；出纳人员不得兼任稽核工作。",
+    "difficulty": 1,
+    "expectedSeconds": 28,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例12"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "内部控制"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  },
+  {
+    "id": "q.accounting.202703.0043",
+    "subject": "accounting",
+    "kpIds": [
+      "kp.accounting.basic.archives.organization"
+    ],
+    "track": "basic",
+    "type": "judge",
+    "stem": "会计人员调动工作或者离职，必须与接管人员办清交接手续。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "《会计法》规定，会计人员调动工作或者离职，必须与接管人员办清交接手续，并有监交人监交。",
+    "difficulty": 1,
+    "expectedSeconds": 28,
+    "examWeight": 0.55,
+    "examRefs": [],
+    "sources": [
+      {
+        "sourceId": "src.textbook-basic-accounting",
+        "locator": "《基础会计学》第11章 会计档案与会计工作组织·会计工作组织与会计人员"
+      },
+      {
+        "sourceId": "src.mof-2026-accounting-standards",
+        "locator": "《企业会计准则——基本准则》·会计工作组织与会计人员 相关条款 · 例13"
+      }
+    ],
+    "confidence": {
+      "score": 0.66,
+      "dims": {
+        "sourceLevel": 1,
+        "examCorroboration": 0,
+        "timeliness": 0.85,
+        "crossSource": 0.7
+      },
+      "level": "review",
+      "computedAt": "2026-12-28T10:00:00+08:00"
+    },
+    "status": "published",
+    "tags": [
+      "会计交接"
+    ],
+    "createdAt": "2027-03-20T10:00:00+08:00",
+    "updatedAt": "2027-03-20T10:00:00+08:00"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": "kp.accounting.revenue.contractchange",
+  "subject": "accounting",
+  "title": "合同变更",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 100,
+  "summary": "合同变更的三种情形及会计处理：作为单独合同、原合同终止并新合同订立、作为原合同组成部分。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合同变更是指经合同各方批准对原合同范围或价格作出的变更。合同变更同时满足下列条件的，应当作为单独的合同进行会计处理：（一）该合同变更增加了可明确区分的商品及合同价款；（二）新增合同价款反映了新增商品单独售价的。"
+    },
+    {
+      "kind": "text",
+      "text": "合同变更不属于上述情形的，且在合同变更日已转让商品与未转让商品之间可明确区分的，应当将该合同变更作为原合同终止及新合同订立进行会计处理；在合同变更日已转让商品与未转让商品之间不可明确区分的，应当将该合同变更作为原合同的组成部分进行会计处理。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "合同变更"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·合同变更"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第10节 合同变更"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 合同变更 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

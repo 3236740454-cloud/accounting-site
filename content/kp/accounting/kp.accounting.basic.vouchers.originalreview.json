@@ -1,0 +1,153 @@
+{
+  "id": "kp.accounting.basic.vouchers.originalreview",
+  "subject": "accounting",
+  "title": "原始凭证的填制与审核",
+  "chapterId": "bch06-vouchers",
+  "parentId": null,
+  "order": 20,
+  "summary": "原始凭证的填制应做到真实可靠、内容完整、手续完备、书写清楚规范、填制及时、编号连续。审核内容包括真实性、合法性、合理性、完整性和正确性。审核后：真实合法且填写正确的据以填制记账凭证；不真实、不合法的拒绝接受并向单位负责人报告；记载不准确、不完整的退回，要求经办人员更正或补充。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "原始凭证填制的基本要求：真实可靠，以实际发生的经济业务为依据；内容完整，各项要素齐全；手续完备，经办人员签章齐全；书写清楚规范，字迹工整；填制及时，业务发生时即填制；编号连续，便于查考。"
+    },
+    {
+      "kind": "text",
+      "text": "原始凭证审核的内容包括：真实性（是否真实发生）、合法性（是否符合法律法规和制度）、合理性（是否符合计划、预算和节约原则）、完整性（要素是否齐全、手续是否完备）、正确性（数字、金额、大小写是否一致）和及时性。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "审核结果",
+        "处理方式"
+      ],
+      "rows": [
+        [
+          "真实、合法、审核无误",
+          "据以填制记账凭证"
+        ],
+        [
+          "不真实、不合法",
+          "不予接受，并向单位负责人报告"
+        ],
+        [
+          "记载不准确、不完整",
+          "予以退回，要求经办人员更正、补充"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "原始凭证有错误的，应当由出具单位重开或者更正，更正处应当加盖出具单位印章；但金额有错误的，只能由出具单位重开，不得在原始凭证上更正。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "原始凭证不得涂改、挖补；书写应使用蓝黑墨水或碳素墨水，不得使用铅笔或圆珠笔。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "审核时还要注意大小写金额是否一致、大写金额书写是否规范，以及凭证编号是否连续。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "原始凭证填制",
+    "原始凭证审核"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 会计凭证·原始凭证的填制与审核"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·原始凭证的填制与审核 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "原始凭证审核",
+    "原始凭证填制",
+    "原始凭证更正",
+    "凭证审核"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "原始凭证金额错误的更正",
+      "kind": "judgment",
+      "prompt": "原始凭证金额写错，能否由出具单位更正并盖章？",
+      "traps": "把金额错误与其他记载错误的更正规则混同。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "审核结果的处理",
+      "kind": "case",
+      "prompt": "审核发现不真实、不合法的凭证应如何处理？",
+      "traps": "把“退回更正”与“不予接受并报告”用错对象。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "原始凭证填制要求",
+      "kind": "concept",
+      "prompt": "原始凭证填制与书写应满足哪些要求？",
+      "traps": "认为金额可用铅笔或圆珠笔填写。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "金额错误必须重开",
+      "text": "采购发票上的金额写错，不能由经办人涂改，也不能只由出具单位改正后盖章，必须由出具单位重新开具发票。"
+    },
+    {
+      "title": "退回补充",
+      "text": "报销单上没有部门负责人签字、附件不齐，会计人员应将凭证退回经办人员补签、补齐后再办理。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.vouchers.original",
+      "note": "先认识原始凭证，再学习其填制与审核"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.vouchers.journal",
+      "note": "审核无误的原始凭证是填制记账凭证的依据"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 原始凭证的填制与审核",
+      "text": "原始凭证的填制应当做到真实可靠、内容完整、手续完备、书写清楚规范、填制及时。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 原始凭证的审核",
+      "text": "原始凭证金额有错误的，应当由出具单位重开，不得在原始凭证上更正。"
+    }
+  ]
+}

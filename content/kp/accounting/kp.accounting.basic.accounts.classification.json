@@ -1,0 +1,171 @@
+{
+  "id": "kp.accounting.basic.accounts.classification",
+  "subject": "accounting",
+  "title": "账户的分类",
+  "chapterId": "bch03-accounts",
+  "parentId": null,
+  "order": 50,
+  "summary": "账户按经济内容分为资产类、负债类、所有者权益类、成本类和损益类；按用途和结构分为盘存账户、资本账户、结算账户、集合分配账户、成本计算账户、跨期摊配账户、损益计算账户、财务成果账户和调整账户等。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "账户按经济内容分为资产类、负债类、所有者权益类、成本类和损益类账户；按提供指标的详细程度分为总分类账户和明细分类账户；按用途和结构分为盘存账户、资本账户、结算账户、集合分配账户、跨期摊配账户、成本计算账户、损益计算账户、财务成果账户和调整账户。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "按用途和结构分类",
+        "账户举例"
+      ],
+      "rows": [
+        [
+          "盘存账户",
+          "库存现金、银行存款、原材料、固定资产"
+        ],
+        [
+          "资本账户",
+          "实收资本、资本公积、盈余公积"
+        ],
+        [
+          "结算账户",
+          "应收账款、预付账款、应付账款、预收账款、短期借款"
+        ],
+        [
+          "集合分配账户",
+          "制造费用"
+        ],
+        [
+          "成本计算账户",
+          "生产成本、材料采购"
+        ],
+        [
+          "跨期摊配账户",
+          "长期待摊费用"
+        ],
+        [
+          "损益计算账户",
+          "主营业务收入、主营业务成本、销售费用、管理费用"
+        ],
+        [
+          "财务成果账户",
+          "本年利润"
+        ],
+        [
+          "调整账户",
+          "累计折旧、坏账准备、累计摊销、材料成本差异"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "调整账户分为备抵账户（如累计折旧、坏账准备）、附加账户和备抵附加账户（如材料成本差异）。备抵账户的余额方向与被调整账户相反，用于抵减被调整账户的余额。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "集合分配账户用于归集和分配某个时期发生的共同性费用，期末应将归集的费用分配出去，一般无余额；财务成果账户用于计算企业当期财务成果，年度终了结转后一般无余额。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "账户",
+    "账户分类",
+    "备抵账户"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目与账户·账户的分类"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·账户的分类 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "账户分类",
+    "盘存账户",
+    "结算账户",
+    "调整账户",
+    "备抵账户",
+    "财务成果账户"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "按用途和结构的账户分类",
+      "kind": "concept",
+      "prompt": "「库存现金」「应付账款」「本年利润」分别属于什么账户？",
+      "traps": "把科目按经济内容的分类与按用途和结构的分类混为一谈。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "调整账户与备抵账户",
+      "kind": "judgment",
+      "prompt": "「累计折旧」与「固定资产」是什么关系？",
+      "traps": "把备抵账户当作资产类盘存账户。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "账户分类标准的区分",
+      "kind": "concept",
+      "prompt": "总分类账户与明细分类账户是按什么标准分类的？",
+      "traps": "误认为这是按用途和结构分类。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "累计折旧——备抵账户",
+      "text": "「累计折旧」账户的贷方余额抵减「固定资产」账户的借方余额，以求得固定资产的账面价值，属于固定资产的备抵账户。"
+    },
+    {
+      "title": "本年利润——财务成果账户",
+      "text": "「本年利润」账户用于归集企业当期全部收入和费用，计算确定当期净利润或净亏损，属于财务成果账户；年度终了结转后该账户一般无余额。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "账户的基本结构是分类的基础"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.bookkeeping.principle",
+      "note": "账户分类 → 复式记账原理"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "会计科目的分类 vs 账户的分类"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 账户的分类",
+      "text": "账户按用途和结构可分为盘存账户、资本账户、结算账户、集合分配账户、跨期摊配账户、成本计算账户、损益计算账户、财务成果账户和调整账户。"
+    }
+  ]
+}

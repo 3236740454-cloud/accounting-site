@@ -1,0 +1,60 @@
+{
+  "id": "kp.law.securities.issuance",
+  "subject": "law",
+  "title": "证券发行",
+  "chapterId": "ch06-securities",
+  "parentId": null,
+  "order": 10,
+  "summary": "公开发行的界定与注册制、公司债券发行条件、募集资金用途。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "公开发行证券，必须符合法律、行政法规规定的条件，并依法报经国务院证券监督管理机构或者国务院授权的部门注册。未经依法注册，任何单位和个人不得公开发行证券。"
+    },
+    {
+      "kind": "text",
+      "text": "有下列情形之一的，为公开发行：（一）向不特定对象发行证券；（二）向特定对象发行证券累计超过二百人，但依法实施员工持股计划的员工人数不计算在内；（三）法律、行政法规规定的其他发行行为。非公开发行证券，不得采用广告、公开劝诱和变相公开方式。"
+    },
+    {
+      "kind": "text",
+      "text": "公开发行公司债券，应当符合下列条件：（一）具备健全且运行良好的组织机构；（二）最近三年平均可分配利润足以支付公司债券一年的利息；（三）国务院规定的其他条件。"
+    },
+    {
+      "kind": "text",
+      "text": "公开发行公司债券筹集的资金，必须按照公司债券募集办法所列资金用途使用；改变资金用途，必须经债券持有人会议作出决议。公开发行公司债券筹集的资金，不得用于弥补亏损和非生产性支出。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "证券法",
+    "证券发行",
+    "注册制"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-law-outline",
+      "locator": "2026年考试大纲·第6章 证券法律制度·证券发行"
+    },
+    {
+      "sourceId": "src.cpa-2026-law-textbook",
+      "locator": "第6章 第1节 证券发行"
+    },
+    {
+      "sourceId": "src.npc-2026-laws",
+      "locator": "第6章 证券发行 相关法律条文"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

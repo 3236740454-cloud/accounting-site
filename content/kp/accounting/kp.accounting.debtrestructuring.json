@@ -1,0 +1,61 @@
+{
+  "id": "kp.accounting.debtrestructuring",
+  "subject": "accounting",
+  "title": "债务重组的会计处理",
+  "chapterId": "ch12-leases-debt",
+  "parentId": null,
+  "order": 80,
+  "summary": "债务重组的方式（资产清偿、债转股、修改其他条款、组合方式）及债权人和债务人的会计处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "债务重组，是指在不改变交易对手方的情况下，经债权人和债务人协定或者法院裁定，就清偿债务的时间、金额或者方式等重新达成协议的交易。"
+    },
+    {
+      "kind": "text",
+      "text": "债务人以非金融资产清偿债务的，所清偿债务账面价值与转让资产账面价值之间的差额计入其他收益（债务重组收益）；债务人以金融资产清偿债务的，所清偿债务账面价值与转让金融资产账面价值之间的差额计入投资收益；债务人将债务转为权益工具的，所清偿债务账面价值与权益工具确认金额之间的差额计入投资收益。"
+    },
+    {
+      "kind": "text",
+      "text": "债权人受让非金融资产的，应当以放弃债权的公允价值为基础，加上可直接归属于该资产的税金、运输费、装卸费、安装费等其他成本，确定受让资产的入账价值；放弃债权的公允价值与账面价值之间的差额计入投资收益。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "修改其他条款未导致债权终止确认的，债权人不终止确认原债权，应当根据重新议定合同现金流量变化情况重新计算债权账面价值；修改后债务条款中涉及的或有应收金额，债权人不予确认，实际发生时计入当期损益。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "债务重组",
+    "其他收益",
+    "投资收益"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第12章 租赁与债务重组·债务重组的会计处理"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第12章 第8节 债务重组的会计处理"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第12章 债务重组的会计处理 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

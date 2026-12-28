@@ -1,0 +1,55 @@
+{
+  "id": "kp.accounting.oth.errors",
+  "subject": "accounting",
+  "title": "前期差错及其更正",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 30,
+  "summary": "前期差错的内容；重要前期差错的追溯重述法与不重要前期差错的更正。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "前期差错，是指由于没有运用或错误运用下列两种信息，而对前期财务报表造成省略或错报：（一）编报前期财务报表时预期能够取得并加以考虑的可靠信息；（二）前期财务报告批准报出时能够取得的可靠信息。前期差错通常包括计算及账户分类错误、应用会计政策错误、疏忽或曲解事实、舞弊产生的影响以及存货、固定资产盘盈等。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当采用追溯重述法更正重要的前期差错，但确定前期差错累积影响数不切实可行的除外。追溯重述法，是指在发现前期差错时，视同该项前期差错从未发生过，从而对财务报表相关项目进行更正的方法。"
+    },
+    {
+      "kind": "text",
+      "text": "企业不重要的前期差错，不调整财务报表相关项目的期初数，但应当调整发现当期与前期相同的相关项目。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "前期差错",
+    "追溯重述法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·前期差错及其更正"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第3节 前期差错及其更正"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 前期差错及其更正 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

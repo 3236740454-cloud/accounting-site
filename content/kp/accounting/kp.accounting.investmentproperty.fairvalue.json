@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.investmentproperty.fairvalue",
+  "subject": "accounting",
+  "title": "公允价值模式下的后续计量",
+  "chapterId": "ch05-investment-property",
+  "parentId": null,
+  "order": 40,
+  "summary": "公允价值模式的适用条件、后续计量（不计提折旧或摊销、公允价值变动计入当期损益）及租金处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "采用公允价值模式计量的投资性房地产，应当同时满足下列条件：（一）投资性房地产所在地有活跃的房地产交易市场；（二）企业能够从活跃的房地产交易市场上取得同类或类似房地产的市场价格及其他相关信息，从而对投资性房地产的公允价值作出合理的估计。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "采用公允价值模式计量的投资性房地产，不计提折旧或摊销，不计提减值准备；期末公允价值与账面价值的差额计入「公允价值变动损益」。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "公允价值模式",
+    "公允价值变动"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第5章 投资性房地产·公允价值模式下的后续计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第5章 第4节 公允价值模式下的后续计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第5章 公允价值模式下的后续计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

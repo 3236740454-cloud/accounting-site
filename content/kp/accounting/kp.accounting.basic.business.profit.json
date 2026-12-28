@@ -1,0 +1,161 @@
+{
+  "id": "kp.accounting.basic.business.profit",
+  "subject": "accounting",
+  "title": "利润形成与分配业务的核算",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 50,
+  "summary": "利润总额 = 营业利润 + 营业外收入 − 营业外支出，净利润 = 利润总额 − 所得税费用。期末将收入、费用结转「本年利润」；净利润提取盈余公积并向投资者分配后，余额转入「利润分配——未分配利润」。",
+  "blocks": [
+    {
+      "kind": "formula",
+      "latex": "营业利润 = 营业收入 − 营业成本 − 税金及附加 − 销售费用 − 管理费用 − 财务费用 + 投资收益（等）",
+      "text": "利润总额 = 营业利润 + 营业外收入 − 营业外支出；净利润 = 利润总额 − 所得税费用"
+    },
+    {
+      "kind": "text",
+      "text": "期末，企业应将收入类账户的贷方余额转入「本年利润」的贷方，将费用类账户的借方余额转入「本年利润」的借方。结转后，「本年利润」账户如为贷方余额，表示本期实现的净利润；如为借方余额，表示本期发生的净亏损。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "利润分配业务",
+        "会计分录"
+      ],
+      "rows": [
+        [
+          "提取法定盈余公积",
+          "借：利润分配——提取法定盈余公积　贷：盈余公积"
+        ],
+        [
+          "提取任意盈余公积",
+          "借：利润分配——提取任意盈余公积　贷：盈余公积"
+        ],
+        [
+          "向投资者分配现金股利",
+          "借：利润分配——应付现金股利或利润　贷：应付股利"
+        ],
+        [
+          "年终将净利润转入未分配利润",
+          "借：本年利润　贷：利润分配——未分配利润"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "法定盈余公积按照净利润的 10% 提取；法定盈余公积累计额达到注册资本的 50% 时可以不再提取。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "营业外收入、营业外支出影响利润总额，但不属于营业利润的组成内容；计算营业利润时不能把营业外收支计入。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "本年利润",
+    "利润分配",
+    "盈余公积"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·利润形成与分配业务的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·利润形成与分配业务的核算 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "利润形成",
+    "利润分配",
+    "本年利润",
+    "盈余公积",
+    "未分配利润"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "营业利润、利润总额、净利润计算",
+      "kind": "calc",
+      "prompt": "根据收入、费用、营业外收支计算利润指标。",
+      "traps": "把营业外收支计入营业利润。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "本年利润的结转分录",
+      "kind": "entry",
+      "prompt": "期末结转收入费用、年终结转未分配利润的会计分录。",
+      "traps": "结转方向写反。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "利润分配的顺序与计算",
+      "kind": "calc",
+      "prompt": "提取法定盈余公积、分配股利后计算未分配利润。",
+      "traps": "提取基数或比例错误。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "利润的计算",
+      "text": "营业收入 500 000 元，营业成本 300 000 元，税金及附加 20 000 元，销售费用 30 000 元，管理费用 40 000 元，财务费用 10 000 元，投资收益 15 000 元，则营业利润 = 500 000 − 300 000 − 20 000 − 30 000 − 40 000 − 10 000 + 15 000 = 115 000 元；再加营业外收入 5 000 元、减营业外支出 8 000 元，利润总额 = 112 000 元。"
+    },
+    {
+      "title": "净利润的分配",
+      "text": "全年净利润 750 000 元，按 10% 提取法定盈余公积 75 000 元、按 5% 提取任意盈余公积 37 500 元、向投资者分配现金股利 300 000 元，未分配利润 = 750 000 − 75 000 − 37 500 − 300 000 = 337 500 元。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.business.sale",
+      "note": "销售业务损益是利润的主要来源"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.profit",
+      "note": "利润要素的定义与构成"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.business.adjust",
+      "note": "利润核算与期末账项调整相衔接"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.incomestatement",
+      "note": "综合全集保留 CPA 会计「利润表」"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 利润形成与分配业务的核算",
+      "text": "年度终了，企业应当将本年实现的净利润，自「本年利润」科目转入「利润分配——未分配利润」科目。"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "kp.accounting.basic.inventorycheck.claims",
+  "subject": "accounting",
+  "title": "往来款项的清查",
+  "chapterId": "bch09-inventory-check",
+  "parentId": null,
+  "order": 50,
+  "summary": "往来款项采用发函询证的方法进行清查，由本单位向对方单位发出询证函核对账目；对内部各部门之间的往来款项可采用内部对账。清查中发现的坏账和确实无法支付的应付款项按规定处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "往来款项是指单位与外部单位或个人之间以及内部各部门之间发生的应收、应付、预收、预付等款项。往来款项的清查一般采用发函询证的方法，即「询证法」。"
+    },
+    {
+      "kind": "text",
+      "text": "清查步骤：核对往来款项明细账；编制对账单或询证函，列明往来款项余额及交易情况；向对方单位发函，请对方核对后签章退回；对不符的款项查明原因，属未达账项的通知对方入账，属记账错误的予以更正，确实无法收回或无法支付的按有关规定处理。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "往来款项",
+        "常见清查处理"
+      ],
+      "rows": [
+        [
+          "应收账款、其他应收款",
+          "确实无法收回的，按准则规定确认坏账损失"
+        ],
+        [
+          "应付账款、其他应付款",
+          "确实无法支付的，经批准后计入营业外收入"
+        ],
+        [
+          "预收账款、预付账款",
+          "与对方核对，属于未达账项的待结算凭证到达后入账"
+        ],
+        [
+          "内部部门往来",
+          "采用内部对账的方法核对"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "询证函由本单位向对方单位发出，不能由对方单位发出；对于内部各部门之间的往来款项，可采用内部对账的方法，无须对外发函。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "对于确实无法支付的应付款项，应查明原因、按程序报经批准后转作营业外收入，不能长期挂账，也不能直接冲减成本费用。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "往来款项清查",
+    "询证函",
+    "发函询证"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 财产清查·往来款项的清查"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·往来款项的清查 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "往来款项清查",
+    "发函询证",
+    "询证函",
+    "债权债务清查"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "往来款项清查方法",
+      "kind": "concept",
+      "prompt": "往来款项采用什么方法清查？询证函由谁发出？",
+      "traps": "误答实地盘点法或认为由对方单位发函。",
+      "difficulty": 1,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "无法支付的应付款项处理",
+      "kind": "entry",
+      "prompt": "确实无法支付的应付账款经批准后应计入什么科目？",
+      "traps": "误计入管理费用、其他业务收入或资本公积。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "坏账核销的账务处理",
+      "kind": "entry",
+      "prompt": "已计提坏账准备的其他应收款确认坏账损失时，应贷记什么科目？",
+      "traps": "误借记管理费用或营业外支出，或贷记坏账准备。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "发函询证应收账款",
+      "text": "企业向客户寄发询证函，列明截至 12 月 31 日应收账款余额 50 000 元，请对方核对后签章退回；若对方回函金额不符，应查明是未达账项还是记账错误。"
+    },
+    {
+      "title": "无法支付的应付款项",
+      "text": "某企业应付甲公司货款 8 000 元，因甲公司已撤销而确实无法支付，经批准后：借：应付账款 8 000，贷：营业外收入 8 000。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.inventorycheck.concept",
+      "note": "往来款项清查是财产清查的组成部分"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.inventorycheck.physical",
+      "note": "往来款项清查 → 实物资产清查"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.business.sale",
+      "note": "应收账款的核算与清查相联系"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 往来款项的清查",
+      "text": "往来款项的清查一般采用发函询证的方法，由本单位向对方单位发出询证函，核对往来账目。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.liabilities.borrowingcosts",
+  "subject": "accounting",
+  "title": "借款费用的资本化",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 90,
+  "summary": "借款费用资本化的条件与期间、暂停资本化、专门借款与一般借款资本化金额的计算。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "借款费用同时满足下列条件的，才能开始资本化：（一）资产支出已经发生；（二）借款费用已经发生；（三）为使资产达到预定可使用或者可销售状态所必要的购建或者生产活动已经开始。"
+    },
+    {
+      "kind": "text",
+      "text": "借款费用资本化的期间为从开始资本化时点到停止资本化时点。符合资本化条件的资产在购建或者生产过程中发生非正常中断，且中断时间连续超过 3 个月的，应当暂停借款费用的资本化。"
+    },
+    {
+      "kind": "text",
+      "text": "专门借款的资本化金额＝当期实际发生的利息费用－尚未动用的借款资金存入银行取得的利息收入或进行暂时性投资取得的投资收益。一般借款的资本化金额＝累计资产支出超过专门借款部分的资产支出加权平均数×所占用一般借款的资本化率。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "借款费用",
+    "资本化",
+    "专门借款",
+    "一般借款"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·借款费用的资本化"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第9节 借款费用的资本化"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 借款费用的资本化 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

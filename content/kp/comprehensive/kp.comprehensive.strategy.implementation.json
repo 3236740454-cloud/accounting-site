@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.strategy.implementation",
+  "subject": "comprehensive",
+  "title": "战略实施综合",
+  "chapterId": "ch06-strategy",
+  "parentId": null,
+  "order": 30,
+  "summary": "组织结构、企业文化、战略控制与变革管理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "战略实施需要组织结构、企业文化、人力资源、资源配置等与企业战略相匹配；\"结构追随战略\"，组织架构应随战略调整而优化。"
+    },
+    {
+      "kind": "text",
+      "text": "战略控制是通过业绩评价、预算控制、战略监控等手段纠正偏差、确保战略目标实现的过程。"
+    },
+    {
+      "kind": "text",
+      "text": "战略变革应当选择合适的时机与方式，妥善处理变革阻力，并加强沟通与利益相关者管理。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "战略实施",
+    "战略控制"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第6章 战略与风险管理综合·战略实施综合"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第3节 战略实施综合"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第6章 战略实施综合 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

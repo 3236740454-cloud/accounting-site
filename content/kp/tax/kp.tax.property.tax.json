@@ -1,0 +1,55 @@
+{
+  "id": "kp.tax.property.tax",
+  "subject": "tax",
+  "title": "房产税与城镇土地使用税",
+  "chapterId": "ch06-small-taxes",
+  "parentId": null,
+  "order": 20,
+  "summary": "房产税从价计征与从租计征、减免税规定；城镇土地使用税的纳税人、计税依据与税率。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "房产税以房产为征税对象，按房产原值一次减除10%–30%后的余值计算缴纳的，税率为1.2%；出租房产的，以房产租金收入为计税依据，税率为12%。个人所有非营业用的房产免征房产税。"
+    },
+    {
+      "kind": "text",
+      "text": "房产税由产权所有人缴纳。产权属于全民所有的，由经营管理的单位缴纳；产权出典的，由承典人缴纳；产权所有人、承典人不在房产所在地的，或者产权未确定及租典纠纷未解决的，由房产代管人或者使用人缴纳。"
+    },
+    {
+      "kind": "text",
+      "text": "在城市、县城、建制镇、工矿区范围内使用土地的单位和个人，为城镇土地使用税的纳税人，以纳税人实际占用的土地面积为计税依据，依照规定税额计算征收。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "房产税",
+    "城镇土地使用税"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第6章 小税种与附加税费·房产税与城镇土地使用税"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第6章 第2节 房产税与城镇土地使用税"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第6章 房产税与城镇土地使用税 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

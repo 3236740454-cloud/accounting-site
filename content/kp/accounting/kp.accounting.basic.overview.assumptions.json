@@ -1,0 +1,148 @@
+{
+  "id": "kp.accounting.basic.overview.assumptions",
+  "subject": "accounting",
+  "title": "会计基本假设",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 20,
+  "summary": "会计主体、持续经营、会计分期、货币计量四项基本假设是会计确认、计量和报告的前提。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计基本假设是企业会计确认、计量和报告的前提，包括会计主体、持续经营、会计分期和货币计量四项。"
+    },
+    {
+      "kind": "text",
+      "text": "会计主体界定会计核算的空间范围；持续经营假定企业在可预见的未来将按当前规模和状态持续经营；会计分期把持续经营期间划分为若干连续的、等长的期间；货币计量假定企业以货币作为统一计量尺度。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "法律主体必然是会计主体，但会计主体不一定是法律主体（如分公司、企业集团、企业年金基金）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "基本假设",
+        "解决的问题"
+      ],
+      "rows": [
+        [
+          "会计主体",
+          "为谁核算（空间范围）"
+        ],
+        [
+          "持续经营",
+          "能否持续经营下去（时间前提）"
+        ],
+        [
+          "会计分期",
+          "按什么期间核算"
+        ],
+        [
+          "货币计量",
+          "用什么尺度核算"
+        ]
+      ]
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "会计基本假设"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计基本假设"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计基本假设 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.framework",
+  "aliases": [
+    "基本假设",
+    "会计主体",
+    "持续经营",
+    "会计分期",
+    "货币计量"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "会计主体与法律主体辨析",
+      "kind": "concept",
+      "prompt": "会计主体是否一定是法律主体？",
+      "traps": "误认为会计主体必须是法律主体。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "会计分期与权责发生制",
+      "kind": "judgment",
+      "prompt": "会计分期是权责发生制的基础。",
+      "traps": "把会计分期与持续经营的作用混淆。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "破产清算下的会计基础",
+      "kind": "concept",
+      "prompt": "企业进入破产清算后应采用的记账基础。",
+      "traps": "仍按持续经营假设选择会计基础。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "分公司的会计主体地位",
+      "text": "某连锁公司下设分公司（非独立法人），分公司单独核算收支并编制报表——分公司是会计主体，但不是法律主体。"
+    },
+    {
+      "title": "按月编报",
+      "text": "企业把 1 月 1 日至 12 月 31 日划分为若干个月度、季度和年度，以便分期核算盈亏，这就是会计分期假设的体现。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.concept",
+      "note": "会计的概念是理解会计假设的前提"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.overview.basis",
+      "note": "会计分期 → 权责发生制"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.framework",
+      "note": "综合全集保留 CPA 会计「会计基本假设与会计基础」"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第二章 会计基本假设",
+      "text": "企业会计确认、计量和报告应当以持续经营为前提，并以会计分期为期间划分基础。"
+    }
+  ]
+}

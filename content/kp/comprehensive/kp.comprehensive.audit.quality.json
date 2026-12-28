@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.audit.quality",
+  "subject": "comprehensive",
+  "title": "会计师事务所质量管理与独立性",
+  "chapterId": "ch03-audit",
+  "parentId": null,
+  "order": 40,
+  "summary": "质量管理八要素、项目质量复核与独立性要求。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计师事务所应当建立质量管理体系，包括风险评估程序以及治理和领导、职业道德和独立性、客户关系和具体业务的接受与保持、业务执行、资源、信息与沟通、监控和整改程序等要素。"
+    },
+    {
+      "kind": "text",
+      "text": "项目质量复核适用于上市实体审计业务等，由项目组以外的适当人员实施，评价项目组作出的重大判断和结论。"
+    },
+    {
+      "kind": "text",
+      "text": "独立性包括实质上的独立和形式上的独立，会计师事务所应识别、评价和应对对独立性产生不利影响的情形。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "质量管理",
+    "独立性"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第3章 审计综合应用·会计师事务所质量管理与独立性"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第4节 会计师事务所质量管理与独立性"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第3章 会计师事务所质量管理与独立性 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.revenue.contractliability",
+  "subject": "accounting",
+  "title": "合同资产与合同负债",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 40,
+  "summary": "合同资产与合同负债的定义、区别；与应收账款、预收账款的关系。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合同资产，是指企业已向客户转让商品而有权收取对价的权利，且该权利取决于时间流逝之外的其他因素。合同负债，是指企业已收或应收客户对价而应向客户转让商品的义务。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "合同资产与应收账款的区别在于：应收账款是企业无条件收取合同对价的权利，仅取决于时间流逝；合同资产还取决于其他条件（如先履行其他履约义务）。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "合同资产",
+    "合同负债",
+    "应收账款"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·合同资产与合同负债"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第4节 合同资产与合同负债"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 合同资产与合同负债 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.liabilities.shortterm",
+  "subject": "accounting",
+  "title": "短期借款与应付票据",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 10,
+  "summary": "短期借款利息的计提与支付；带息应付票据的利息计提；应付票据到期无力支付的处理（转入应付账款或短期借款）。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "短期借款的利息属于筹资费用，应计入财务费用。资产负债表日，企业应按计算确定的短期借款利息费用，借记「财务费用」，贷记「应付利息」（或「银行存款」）。"
+    },
+    {
+      "kind": "text",
+      "text": "应付票据按是否带息分为带息应付票据和不带息应付票据。带息应付票据应当在期末计提利息，借记「财务费用」，贷记「应付票据」。应付票据到期，如企业无力支付票款，商业承兑汇票按票面金额转入「应付账款」；银行承兑汇票按票面金额转入「短期借款」。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "短期借款",
+    "应付票据"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·短期借款与应付票据"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第1节 短期借款与应付票据"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 短期借款与应付票据 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "kp.accounting.oth.foreigncurrency",
+  "subject": "accounting",
+  "title": "外币折算",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 60,
+  "summary": "外币交易的初始确认与期末折算；汇兑差额；外币财务报表折算；记账本位币的确定。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业发生外币交易，应当在初始确认时按照交易发生日的即期汇率将外币金额折算为记账本位币金额，也可以采用按照系统合理的方法确定的、与交易发生日即期汇率近似的汇率折算。"
+    },
+    {
+      "kind": "text",
+      "text": "资产负债表日，外币货币性项目应当采用资产负债表日即期汇率折算。因资产负债表日即期汇率与初始确认时或者前一资产负债表日即期汇率不同而产生的汇兑差额，计入当期损益。"
+    },
+    {
+      "kind": "text",
+      "text": "企业对境外经营的财务报表进行折算时，应当遵循下列规定：资产负债表中的资产和负债项目，采用资产负债表日的即期汇率折算，所有者权益项目除「未分配利润」项目外，其他项目采用发生时的即期汇率折算；利润表中的收入和费用项目，采用交易发生日的即期汇率或即期汇率的近似汇率折算。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "外币财务报表折算差额，在编制合并财务报表时，应当在合并资产负债表中所有者权益项目下单独列示（其他综合收益）。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "外币折算",
+    "即期汇率",
+    "汇兑差额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·外币折算"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第6节 外币折算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 外币折算 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

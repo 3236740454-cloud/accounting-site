@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.fs.balancesheet",
+  "subject": "accounting",
+  "title": "资产负债表的列报",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 10,
+  "summary": "资产负债表的结构、流动与非流动项目的划分、列报的抵销要求。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产负债表是反映企业在某一特定日期财务状况的报表。资产负债表中的资产和负债应当分别按流动资产和非流动资产、流动负债和非流动负债列示。"
+    },
+    {
+      "kind": "text",
+      "text": "流动资产，是指预计在一个正常营业周期中变现、出售或耗用，主要为交易目的而持有，预计在资产负债表日起一年内（含一年）变现，或自资产负债表日起一年内交换其他资产或清偿负债的能力不受限制的现金或现金等价物。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "除会计准则另有规定外，资产项目和负债项目的金额不得相互抵销，所有者权益项目也不得与负债项目相互抵销。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "资产负债表",
+    "列报"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·资产负债表的列报"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第1节 资产负债表的列报"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 资产负债表的列报 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.overview.users",
+  "subject": "accounting",
+  "title": "财务报告使用者与会计目标",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 60,
+  "summary": "投资者、债权人、政府及其有关部门、管理层等使用者的信息需求与财务报告目标。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "财务报告的目标是向财务报告使用者提供与企业财务状况、经营成果和现金流量等有关的会计信息，反映企业管理层受托责任履行情况，有助于财务报告使用者作出经济决策。"
+    },
+    {
+      "kind": "text",
+      "text": "财务报告使用者主要包括投资者、债权人、政府及其有关部门和社会公众等。投资者关注盈利能力与投资回报，债权人关注偿债能力，政府关注税收与宏观调控所需信息。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "财务报告目标",
+    "报告使用者"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·财务报告使用者与会计目标"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第6节 财务报告使用者与会计目标"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 财务报告使用者与会计目标 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

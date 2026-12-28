@@ -1,0 +1,151 @@
+{
+  "id": "kp.accounting.basic.overview.quality",
+  "subject": "accounting",
+  "title": "会计信息质量要求",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 40,
+  "summary": "可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性和及时性八项质量要求。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计信息质量要求包括：可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性和及时性。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "质量要求",
+        "核心含义"
+      ],
+      "rows": [
+        [
+          "可靠性",
+          "以实际发生的交易或事项为依据，真实完整"
+        ],
+        [
+          "相关性",
+          "与财务报告使用者的经济决策需要相关"
+        ],
+        [
+          "可理解性",
+          "清晰明了，便于使用"
+        ],
+        [
+          "可比性",
+          "同一企业不同时期、不同企业相同期间相互可比"
+        ],
+        [
+          "实质重于形式",
+          "按经济实质而非法律形式核算"
+        ],
+        [
+          "重要性",
+          "反映所有重要交易或事项"
+        ],
+        [
+          "谨慎性",
+          "不高估资产或收益、不低估负债或费用"
+        ],
+        [
+          "及时性",
+          "及时确认、计量和报告"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "谨慎性要求「不高估资产或收益、不低估负债或费用」，但不允许故意低估资产或收益、高估负债或费用，否则会损害可靠性与相关性。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "固定资产采用加速折旧法体现谨慎性；对可能发生的资产减值损失计提减值准备也体现谨慎性。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计信息质量要求",
+    "谨慎性"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计信息质量要求"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计信息质量要求 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.quality",
+  "aliases": [
+    "会计信息质量",
+    "谨慎性",
+    "实质重于形式",
+    "重要性"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "质量要求辨析",
+      "kind": "concept",
+      "prompt": "下列各项中体现谨慎性要求的是？",
+      "traps": "把「不低估资产、不夸大收入」与「可以故意少计资产」混淆。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "实质重于形式的应用",
+      "kind": "judgment",
+      "prompt": "租入资产按法律形式还是经济实质判断是否为企业资产？",
+      "traps": "只按所有权形式判断。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "计提坏账准备",
+      "text": "企业预计部分应收账款可能收不回来，按一定比例计提坏账准备，不高估资产，体现谨慎性。"
+    },
+    {
+      "title": "融资租入设备",
+      "text": "企业融资租入设备，法律上尚未取得所有权，但按经济实质企业能够控制其使用并享有利益，应确认为资产，体现实质重于形式。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.overview.assumptions",
+      "note": "质量要求 ≠ 基本假设"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.overview.objectives",
+      "note": "高质量信息才能满足使用者决策"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》会计信息质量要求",
+      "text": "企业提供的会计信息应当符合可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性和及时性的要求。"
+    }
+  ]
+}

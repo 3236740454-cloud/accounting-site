@@ -1,0 +1,55 @@
+{
+  "id": "kp.law.legalfoundation.basics",
+  "subject": "law",
+  "title": "法律渊源与法律部门",
+  "chapterId": "ch01-legalfoundation",
+  "parentId": null,
+  "order": 10,
+  "summary": "我国法律渊源的种类与效力等级、法律部门划分。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "我国的法律渊源包括：宪法；法律（全国人民代表大会及其常务委员会制定）；行政法规（国务院制定）；地方性法规（省级及设区的市人民代表大会及其常务委员会制定）；规章（国务院部门规章和省级、设区的市人民政府规章）；自治条例和单行条例；国际条约等。"
+    },
+    {
+      "kind": "text",
+      "text": "法律效力等级：宪法＞法律＞行政法规＞地方性法规＞本级和下级地方政府规章。部门规章之间、部门规章与地方政府规章之间具有同等效力，在各自的权限范围内施行。"
+    },
+    {
+      "kind": "text",
+      "text": "法律效力的一般原则：上位法优于下位法；特别法优于一般法；新法优于旧法。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "法律基本原理",
+    "法律渊源"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-law-outline",
+      "locator": "2026年考试大纲·第1章 法律基本原理与民事法律制度·法律渊源与法律部门"
+    },
+    {
+      "sourceId": "src.cpa-2026-law-textbook",
+      "locator": "第1章 第1节 法律渊源与法律部门"
+    },
+    {
+      "sourceId": "src.npc-2026-laws",
+      "locator": "第1章 法律渊源与法律部门 相关法律条文"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,101 @@
+{
+  "subjectId": "comprehensive",
+  "chapters": [
+    {
+      "id": "ch01-exam",
+      "title": "综合阶段考试与职业能力",
+      "order": 1,
+      "kpIds": [
+        "kp.comprehensive.exam.overview",
+        "kp.comprehensive.exam.case",
+        "kp.comprehensive.exam.judgement",
+        "kp.comprehensive.exam.integration",
+        "kp.comprehensive.exam.writing"
+      ]
+    },
+    {
+      "id": "ch02-accounting",
+      "title": "会计综合应用",
+      "order": 2,
+      "kpIds": [
+        "kp.comprehensive.accounting.recognition",
+        "kp.comprehensive.accounting.consolidation",
+        "kp.comprehensive.accounting.financialinstruments",
+        "kp.comprehensive.accounting.leases",
+        "kp.comprehensive.accounting.adjustments"
+      ]
+    },
+    {
+      "id": "ch03-audit",
+      "title": "审计综合应用",
+      "order": 3,
+      "kpIds": [
+        "kp.comprehensive.audit.risk",
+        "kp.comprehensive.audit.procedures",
+        "kp.comprehensive.audit.report",
+        "kp.comprehensive.audit.quality",
+        "kp.comprehensive.audit.ethics"
+      ]
+    },
+    {
+      "id": "ch04-tax",
+      "title": "税法综合应用",
+      "order": 4,
+      "kpIds": [
+        "kp.comprehensive.tax.vat",
+        "kp.comprehensive.tax.cit",
+        "kp.comprehensive.tax.iit",
+        "kp.comprehensive.tax.land",
+        "kp.comprehensive.tax.planning"
+      ]
+    },
+    {
+      "id": "ch05-finance",
+      "title": "财务成本管理综合",
+      "order": 5,
+      "kpIds": [
+        "kp.comprehensive.finance.valuation",
+        "kp.comprehensive.finance.capital",
+        "kp.comprehensive.finance.investment",
+        "kp.comprehensive.finance.working",
+        "kp.comprehensive.finance.performance"
+      ]
+    },
+    {
+      "id": "ch06-strategy",
+      "title": "战略与风险管理综合",
+      "order": 6,
+      "kpIds": [
+        "kp.comprehensive.strategy.analysis",
+        "kp.comprehensive.strategy.choice",
+        "kp.comprehensive.strategy.implementation",
+        "kp.comprehensive.strategy.risk",
+        "kp.comprehensive.strategy.internalcontrol"
+      ]
+    },
+    {
+      "id": "ch07-law",
+      "title": "经济法综合应用",
+      "order": 7,
+      "kpIds": [
+        "kp.comprehensive.law.contract",
+        "kp.comprehensive.law.company",
+        "kp.comprehensive.law.bankruptcy",
+        "kp.comprehensive.law.ipo",
+        "kp.comprehensive.law.arbitration"
+      ]
+    },
+    {
+      "id": "ch08-ethics",
+      "title": "职业道德与职业能力",
+      "order": 8,
+      "kpIds": [
+        "kp.comprehensive.ethics.fundamental",
+        "kp.comprehensive.ethics.independence",
+        "kp.comprehensive.ethics.litigation",
+        "kp.comprehensive.ethics.communication",
+        "kp.comprehensive.ethics.quality"
+      ]
+    }
+  ]
+}

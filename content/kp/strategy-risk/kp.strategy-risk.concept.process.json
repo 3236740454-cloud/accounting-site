@@ -1,0 +1,61 @@
+{
+  "id": "kp.strategy-risk.concept.process",
+  "subject": "strategy-risk",
+  "title": "战略管理过程",
+  "chapterId": "ch01-strategyconcept",
+  "parentId": null,
+  "order": 30,
+  "summary": "战略分析、战略选择、战略实施与战略评价控制的内容和逻辑关系。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "战略管理过程包括战略分析、战略选择、战略实施三个核心环节。战略分析是整个战略管理过程的起点，其目的是了解组织所处的环境和相对竞争地位。"
+    },
+    {
+      "kind": "text",
+      "text": "战略分析主要包括外部环境分析和内部环境分析：外部环境分析包括宏观环境、产业环境、竞争环境分析；内部环境分析包括资源与能力、价值链、业务组合、企业文化等分析。"
+    },
+    {
+      "kind": "text",
+      "text": "战略选择阶段的主要工作包括：明确企业使命与目标、制定可供选择的战略方案、评估战略方案、选择战略方案。评估战略方案常用的标准有适宜性、可接受性和可行性。"
+    },
+    {
+      "kind": "text",
+      "text": "战略实施是将战略转化为行动的过程，包括组织结构调整、企业文化重塑、资源配置、领导与激励、战略控制等。战略评价与控制则通过业绩衡量与偏差纠正，保证战略目标的实现。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "战略管理",
+    "战略分析",
+    "战略选择",
+    "战略实施"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第1章 战略与战略管理概述·战略管理过程"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第1章 第3节 战略管理过程"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第1章 战略管理过程 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

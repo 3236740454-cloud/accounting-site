@@ -1,0 +1,146 @@
+{
+  "id": "kp.accounting.basic.elements.revenue",
+  "subject": "accounting",
+  "title": "收入",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 40,
+  "summary": "收入是企业日常活动中形成的、会导致所有者权益增加的、与所有者投入资本无关的经济利益的总流入。收入按性质分为主营业务收入和其他业务收入，企业应当在客户取得相关商品控制权时确认收入。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "收入是指企业在日常活动中形成的、会导致所有者权益增加的、与所有者投入资本无关的经济利益的总流入。"
+    },
+    {
+      "kind": "text",
+      "text": "收入的特征：①在日常活动中形成；②会导致所有者权益增加；③与所有者投入资本无关；④是经济利益的总流入（不扣除相关成本费用）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类",
+        "内容举例"
+      ],
+      "rows": [
+        [
+          "主营业务收入",
+          "销售商品、提供劳务等企业主要经营活动实现的收入"
+        ],
+        [
+          "其他业务收入",
+          "销售原材料、出租固定资产、出租包装物等兼营活动实现的收入"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "非日常活动形成的经济利益流入（如出售固定资产净收益、接受捐赠、罚款收入）属于利得，计入营业外收入或资产处置损益等，不属于收入；所有者投入资本增加所有者权益，但不属于收入。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计要素",
+    "收入"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·收入"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·收入 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.elements",
+  "aliases": [
+    "收入定义",
+    "收入特征",
+    "主营业务收入",
+    "其他业务收入",
+    "收入确认"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "收入与利得的区分",
+      "kind": "concept",
+      "prompt": "出售固定资产、接受捐赠是否属于收入？",
+      "traps": "把所有经济利益流入都当作收入。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "收入确认时点判断",
+      "kind": "judgment",
+      "prompt": "预收货款但尚未交付商品，能否确认收入？",
+      "traps": "按收款时点确认收入。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "收入对会计要素的影响",
+      "kind": "judgment",
+      "prompt": "收入增加是否一定使资产增加？",
+      "traps": "忽略收入实现也可能表现为负债减少。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "销售商品收入",
+      "text": "企业向客户销售产成品并交付，客户取得商品控制权，企业确认主营业务收入 500 000 元，同时结转主营业务成本。"
+    },
+    {
+      "title": "出售设备的净收益",
+      "text": "企业出售一台不需用的生产设备，取得价款扣除账面价值及清理费用后的净收益属于非日常活动形成的利得，计入资产处置损益，不作为收入。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.expenses",
+      "note": "收入与费用配比形成利润"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.basis",
+      "note": "收入确认要遵循权责发生制"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.incomestatement",
+      "note": "收入在利润表中的列报"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第三十条 收入",
+      "text": "收入是指企业在日常活动中形成的、会导致所有者权益增加的、与所有者投入资本无关的经济利益的总流入。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 收入的特征",
+      "text": "收入按企业经营业务的主次分为主营业务收入和其他业务收入。"
+    }
+  ]
+}

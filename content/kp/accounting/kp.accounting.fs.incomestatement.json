@@ -1,0 +1,48 @@
+{
+  "id": "kp.accounting.fs.incomestatement",
+  "subject": "accounting",
+  "title": "利润表的列报",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 20,
+  "summary": "利润表的结构、营业利润的构成、其他综合收益与综合收益总额、每股收益的列示。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "利润表是反映企业在一定会计期间经营成果的报表。利润表至少应当单独列示反映下列信息的项目：营业收入、营业成本、税金及附加、销售费用、管理费用、研发费用、财务费用、投资收益、其他收益、公允价值变动收益、资产减值损失、资产处置收益、营业利润、营业外收入、营业外支出、利润总额、所得税费用、净利润、其他综合收益的税后净额、综合收益总额、每股收益。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "利润表",
+    "营业利润",
+    "综合收益"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·利润表的列报"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第2节 利润表的列报"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 利润表的列报 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

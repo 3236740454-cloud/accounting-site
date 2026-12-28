@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.finance.working",
+  "subject": "comprehensive",
+  "title": "营运资金与股利分配",
+  "chapterId": "ch05-finance",
+  "parentId": null,
+  "order": 40,
+  "summary": "现金、应收账款、存货管理、短期筹资与股利政策。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "最佳现金持有量的确定方法包括成本分析模式、存货模式和随机模式。"
+    },
+    {
+      "kind": "text",
+      "text": "应收账款信用政策决策需比较信用政策变化带来的收益增加与成本增加（包括机会成本、坏账损失、收账费用和现金折扣成本）。"
+    },
+    {
+      "kind": "text",
+      "text": "股利政策理论包括股利无关论与股利相关论；公司应综合考虑盈利能力、投资机会、资本结构、法律规定和股东意愿等因素选择股利政策。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "营运资金",
+    "股利政策"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第5章 财务成本管理综合·营运资金与股利分配"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第5章 第4节 营运资金与股利分配"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第5章 营运资金与股利分配 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

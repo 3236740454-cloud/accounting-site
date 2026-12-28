@@ -1,0 +1,51 @@
+{
+  "id": "kp.tax.taxoverview.system",
+  "subject": "tax",
+  "title": "税法体系与立法权限",
+  "chapterId": "ch01-taxoverview",
+  "parentId": null,
+  "order": 30,
+  "summary": "税收法律、行政法规、部门规章与地方性法规的制定机关和效力层级。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "我国税法体系由税收法律、税收行政法规、税收部门规章、税收地方性法规、税收地方政府规章以及税收规范性文件等构成。税收法律由全国人民代表大会及其常务委员会制定；税收行政法规由国务院制定。"
+    },
+    {
+      "kind": "text",
+      "text": "财政部、国家税务总局、海关总署等部门可以制定税收部门规章；省、自治区、直辖市人民代表大会及其常务委员会可以制定税收地方性法规，但不得与税收法律、行政法规相抵触。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "税法体系",
+    "立法权限"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第1章 税法总论·税法体系与立法权限"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第1章 第3节 税法体系与立法权限"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第1章 税法体系与立法权限 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

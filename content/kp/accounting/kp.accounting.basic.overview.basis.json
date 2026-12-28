@@ -1,0 +1,123 @@
+{
+  "id": "kp.accounting.basic.overview.basis",
+  "subject": "accounting",
+  "title": "会计基础：权责发生制与收付实现制",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 30,
+  "summary": "权责发生制以权利取得或义务发生为标志确认收入费用，收付实现制以款项实际收付为标志；企业会计应当以权责发生制为基础。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "权责发生制（应计制）以权利已经取得或义务已经发生为标志确认收入和费用，不以款项的实际收付为标志。收付实现制（现金制）以款项的实际收付为标志确认收入和费用。"
+    },
+    {
+      "kind": "text",
+      "text": "企业会计应当以权责发生制为基础；行政事业单位的预算会计主要采用收付实现制，财务会计采用权责发生制。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "12 月发出商品、次年 1 月收款：权责发生制下收入计入 12 月；收付实现制下收入计入次年 1 月。"
+    },
+    {
+      "kind": "formula",
+      "latex": "权责发生制利润 = 本期收入（已实现）− 本期费用（已发生）",
+      "text": "收付实现制利润 = 本期收到现金 − 本期支付现金"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "权责发生制",
+    "收付实现制"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计基础：权责发生制与收付实现制"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计基础：权责发生制与收付实现制 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.framework",
+  "aliases": [
+    "权责发生制",
+    "收付实现制",
+    "应计制",
+    "现金制"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "跨期收入费用归属判断",
+      "kind": "judgment",
+      "prompt": "12 月发货、次年 1 月收款，收入归属哪个期间？",
+      "traps": "按收款时点确认收入。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "两制下的费用金额计算",
+      "kind": "calc",
+      "prompt": "计算权责发生制与收付实现制下的利润差异。",
+      "traps": "漏记预付、应计项目。",
+      "difficulty": 3,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "行政事业单位适用基础",
+      "kind": "concept",
+      "prompt": "预算会计一般采用什么记账基础？",
+      "traps": "把企业会计与预算会计的记账基础混用。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "预付房租",
+      "text": "企业在 12 月预付次年上半年的房租 60 000 元。按权责发生制，次年每月分摊 10 000 元；按收付实现制，12 月一次性列支 60 000 元。"
+    },
+    {
+      "title": "水电费的期间归属",
+      "text": "本月的电费下月才缴纳。权责发生制要求本月计提电费，收付实现制则在下月实际支付时列支。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.assumptions",
+      "note": "会计分期是权责发生制的前提"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.overview.quality",
+      "note": "会计基础与信息质量要求不同"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》权责发生制",
+      "text": "企业应当以权责发生制为基础进行会计确认、计量和报告。"
+    }
+  ]
+}

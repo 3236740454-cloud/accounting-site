@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.longtermequity.joint",
+  "subject": "accounting",
+  "title": "合营安排与共同经营",
+  "chapterId": "ch07-long-term-equity",
+  "parentId": null,
+  "order": 100,
+  "summary": "合营安排的概念、分类（共同经营与合营企业）及参与方会计处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合营安排，是指一项由两个或两个以上的参与方共同控制的安排。合营安排分为共同经营和合营企业。共同经营，是指合营方享有该安排相关资产且承担该安排相关负债的合营安排；合营企业，是指合营方仅对该安排的净资产享有权利的合营安排。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "合营方对合营企业的投资采用权益法核算；对共同经营，合营方应当确认其与共同经营中利益份额相关的资产、负债、收入、费用等。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "合营安排",
+    "共同经营"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第7章 长期股权投资·合营安排与共同经营"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第10节 合营安排与共同经营"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第7章 合营安排与共同经营 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

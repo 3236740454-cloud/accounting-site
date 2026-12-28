@@ -1,0 +1,140 @@
+{
+  "id": "kp.accounting.basic.overview.methods",
+  "subject": "accounting",
+  "title": "会计核算方法与会计循环",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 70,
+  "summary": "会计核算方法包括设置账户、复式记账、填制和审核凭证、登记账簿、成本计算、财产清查和编制财务报表；会计循环由确认、计量、记录、报告等环节构成。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计核算的专门方法包括：设置账户、复式记账、填制和审核凭证、登记账簿、成本计算、财产清查和编制财务报表。"
+    },
+    {
+      "kind": "text",
+      "text": "会计循环是从填制凭证、登记账簿到编制财务报表的依次完成、周而复始的核算过程，基本环节包括确认、计量、记录和报告。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "核算方法",
+        "简要说明"
+      ],
+      "rows": [
+        [
+          "设置账户",
+          "对会计要素进行分类核算的工具"
+        ],
+        [
+          "复式记账",
+          "对每笔业务在两个或两个以上账户中以相等金额登记"
+        ],
+        [
+          "填制与审核凭证",
+          "记录经济业务、明确经济责任的书面证明"
+        ],
+        [
+          "登记账簿",
+          "连续、系统地记录经济业务"
+        ],
+        [
+          "成本计算",
+          "归集和分配生产费用，计算产品成本"
+        ],
+        [
+          "财产清查",
+          "盘点核对，保证账实相符"
+        ],
+        [
+          "编制财务报表",
+          "定期汇总反映财务状况和经营成果"
+        ]
+      ]
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "会计核算方法",
+    "会计循环"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计核算方法与会计循环"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计核算方法与会计循环 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "会计核算方法",
+    "会计循环",
+    "会计方法",
+    "成本计算"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "核算方法辨析",
+      "kind": "concept",
+      "prompt": "下列各项中属于会计核算方法的是？",
+      "traps": "把会计监督、会计分析也算作核算方法。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "会计循环环节排序",
+      "kind": "judgment",
+      "prompt": "填制凭证、登记账簿、编制报表的先后顺序。",
+      "traps": "打乱凭证与账簿的顺序。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "一家餐厅的核算流程",
+      "text": "采购食材取得发票（原始凭证）→ 填制记账凭证 → 登记明细账与总账 → 月末成本计算 → 编制利润表，这就是一个会计循环。"
+    },
+    {
+      "title": "财产清查",
+      "text": "月末盘点库存现金与存货，发现账实不符时查明原因并调整账簿，体现财产清查方法。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.concept",
+      "note": "会计概念的延伸"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "第一步：设置账户（会计科目）"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计核算方法",
+      "text": "会计核算方法包括设置账户、复式记账、填制和审核凭证、登记账簿、成本计算、财产清查和编制财务报表。"
+    }
+  ]
+}

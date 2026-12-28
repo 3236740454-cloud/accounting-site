@@ -1,0 +1,178 @@
+{
+  "id": "kp.accounting.basic.reports.income",
+  "subject": "accounting",
+  "title": "利润表的结构与编制",
+  "chapterId": "bch10-statements",
+  "parentId": null,
+  "order": 30,
+  "summary": "利润表是反映企业一定会计期间经营成果的动态报表，我国企业采用多步式结构，依次计算营业利润、利润总额和净利润。各项目按权责发生制反映本期收入、费用和利润，并分「本期金额」「上期金额」两栏列示。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "利润表是反映企业一定会计期间经营成果的动态报表。它以权责发生制为基础，将本期的收入、费用和利润分层次列示；我国企业采用多步式格式，分「本期金额」「上期金额」两栏，并通过三个层次逐步计算出最终利润。"
+    },
+    {
+      "kind": "formula",
+      "latex": "营业利润 = 营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 - 研发费用 - 财务费用 + 其他收益 + 投资收益 + 公允价值变动收益 - 信用减值损失 - 资产减值损失 + 资产处置收益",
+      "text": "多步式利润表第一步：营业利润"
+    },
+    {
+      "kind": "formula",
+      "latex": "利润总额 = 营业利润 + 营业外收入 - 营业外支出",
+      "text": "多步式利润表第二步：利润总额"
+    },
+    {
+      "kind": "formula",
+      "latex": "净利润 = 利润总额 - 所得税费用",
+      "text": "多步式利润表第三步：净利润"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "计算层次",
+        "构成要点"
+      ],
+      "rows": [
+        [
+          "营业利润",
+          "营业收入－营业成本－税金及附加－期间费用（销售费用、管理费用、研发费用、财务费用）＋其他收益＋投资收益＋公允价值变动收益＋资产处置收益－信用减值损失－资产减值损失"
+        ],
+        [
+          "利润总额",
+          "营业利润＋营业外收入－营业外支出"
+        ],
+        [
+          "净利润",
+          "利润总额－所得税费用"
+        ],
+        [
+          "综合收益总额",
+          "净利润＋其他综合收益的税后净额"
+        ],
+        [
+          "每股收益",
+          "基本每股收益、稀释每股收益（上市公司列示）"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "营业外收入、营业外支出影响利润总额，但不构成营业利润；所得税费用在利润总额之后扣除，也不影响营业利润。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "现行利润表格式中「研发费用」单独列示，不再并入管理费用；「其他收益」反映与日常活动相关的政府补助等，属于营业利润的组成部分；「资产处置收益」同样计入营业利润。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "利润表",
+    "多步式利润表",
+    "营业利润"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表·利润表的结构与编制"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·利润表的结构与编制 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.fs.incomestatement",
+  "aliases": [
+    "利润表",
+    "损益表",
+    "多步式利润表",
+    "营业利润计算",
+    "利润表编制"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "多步式利润表的层次结构",
+      "kind": "concept",
+      "prompt": "多步式利润表依次计算哪几个层次的利润？各层次包含哪些项目？",
+      "traps": "把营业利润与利润总额的构成混淆，或把所得税费用计入营业利润。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "营业利润、利润总额与净利润的计算",
+      "kind": "calc",
+      "prompt": "给出营业收入、营业成本、税金及附加、期间费用、投资收益、营业外收支和所得税费用，计算三个层次的利润。",
+      "traps": "把营业外收支计入营业利润，或漏扣研发费用。",
+      "difficulty": 3,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "研发费用与其他收益的列示",
+      "kind": "judgment",
+      "prompt": "判断：研发费用应单独列示，不并入管理费用；营业外收支不影响营业利润。",
+      "traps": "把研发费用并入管理费用，或认为营业外收入是营业利润的组成部分。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "营业利润的计算过程",
+      "text": "某企业本期营业收入1 000 000元，营业成本600 000元，税金及附加20 000元，销售费用50 000元，管理费用80 000元，研发费用30 000元，财务费用10 000元，投资收益40 000元，则营业利润＝1 000 000－600 000－20 000－50 000－80 000－30 000－10 000＋40 000＝250 000（元）。",
+      "sourceId": "src.textbook-basic-accounting"
+    },
+    {
+      "title": "利润总额与净利润的接续计算",
+      "text": "承上：营业外收入15 000元、营业外支出5 000元，利润总额＝250 000＋15 000－5 000＝260 000（元）；所得税费用40 000元，净利润＝260 000－40 000＝220 000（元）。",
+      "sourceId": "src.textbook-basic-accounting"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.reports.balance",
+      "note": "先掌握时点报表，再看反映期间经营成果的利润表"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.reports.cashflow",
+      "note": "利润表之后是现金流量表"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.incomestatement",
+      "note": "CPA 会计「利润表」章节的完整展开"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.reports.balance",
+      "note": "利润表是时期报表，资产负债表是时点报表"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 利润表的结构与编制",
+      "text": "利润表是反映企业在一定会计期间经营成果的报表，我国企业一般采用多步式结构。"
+    }
+  ]
+}

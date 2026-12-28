@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.inventory.definition",
+  "subject": "accounting",
+  "title": "存货的定义与确认范围",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 10,
+  "summary": "存货的定义、特征，以及企业存货包括的具体内容与确认条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "存货是指企业在日常活动中持有以备出售的产成品或商品、处在生产过程中的在产品、在生产过程或提供劳务过程中耗用的材料和物料等。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业为建造固定资产等各项工程而储备的各种材料，虽具有存货的某些特征，但不符合存货定义，应作为工程物资核算，不属于存货。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "存货",
+    "存货确认"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·存货的定义与确认范围"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第1节 存货的定义与确认范围"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 存货的定义与确认范围 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

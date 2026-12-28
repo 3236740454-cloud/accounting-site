@@ -1,0 +1,59 @@
+{
+  "id": "kp.strategy-risk.external.competitor",
+  "subject": "strategy-risk",
+  "title": "竞争对手分析",
+  "chapterId": "ch02-external",
+  "parentId": null,
+  "order": 30,
+  "summary": "竞争对手分析的四要素、战略群组分析与竞争对手反应预测。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "波特提出竞争对手分析的四个要素：未来目标、现行战略、假设、能力。未来目标分析竞争对手追求的目标及其对当前地位的满意度；现行战略分析其业务战略与职能战略；假设分析竞争对手对自身和产业的认知；能力分析其优势与劣势。"
+    },
+    {
+      "kind": "text",
+      "text": "战略群组是指一个产业中在某一战略维度上具有相同或相似地位的企业群体。战略群组分析有助于企业了解群组内竞争、群组间竞争、移动壁垒，以及产业中的竞争机会。"
+    },
+    {
+      "kind": "text",
+      "text": "移动壁垒是阻碍企业在战略群组之间移动的因素，可能来源于企业资源能力、品牌、组织结构、管理方式等。"
+    },
+    {
+      "kind": "text",
+      "text": "竞争对手反应预测应关注竞争对手的目标、假设、能力以及其对产业变化的敏感程度，判断其可能采取的报复行动及强度。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "竞争对手分析",
+    "战略群组"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第2章 外部环境分析·竞争对手分析"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第2章 第3节 竞争对手分析"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第2章 竞争对手分析 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internalcontrol.activities",
+  "subject": "strategy-risk",
+  "title": "控制活动与不相容职务分离",
+  "chapterId": "ch07-internalcontrol",
+  "parentId": null,
+  "order": 20,
+  "summary": "不相容职务分离控制、授权审批控制、会计系统控制、财产保护控制、预算控制、运营分析控制与绩效考评控制。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "控制活动是企业根据风险评估结果，采用相应的控制措施，将风险控制在可承受度之内。控制活动主要包括不相容职务分离控制、授权审批控制、会计系统控制、财产保护控制、预算控制、运营分析控制和绩效考评控制等。"
+    },
+    {
+      "kind": "text",
+      "text": "不相容职务分离控制要求企业全面系统地分析、梳理业务流程中所涉及的不相容职务，实施相应的分离措施，形成各司其职、各负其责、相互制约的工作机制。常见的不相容职务包括：授权审批与业务执行、业务执行与会计记录、会计记录与财产保管、财产保管与财产清查、业务执行与稽核检查等。"
+    },
+    {
+      "kind": "text",
+      "text": "授权审批控制要求企业根据常规授权和特别授权的规定，明确各岗位办理业务和事项的权限范围、审批程序和相应责任。企业应当编制常规授权的权限指引，规范特别授权的范围、权限、程序和责任，严格控制特别授权。"
+    },
+    {
+      "kind": "text",
+      "text": "财产保护控制要求企业建立财产日常管理制度和定期清查制度，采取财产记录、实物保管、定期盘点、账实核对等措施，确保财产安全。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "控制活动",
+    "不相容职务",
+    "授权审批"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第7章 内部控制·控制活动与不相容职务分离"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第7章 第2节 控制活动与不相容职务分离"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第7章 控制活动与不相容职务分离 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

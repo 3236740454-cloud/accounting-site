@@ -1,0 +1,115 @@
+{
+  "subjectId": "law",
+  "chapters": [
+    {
+      "id": "ch01-legalfoundation",
+      "title": "法律基本原理与民事法律制度",
+      "order": 1,
+      "kpIds": [
+        "kp.law.legalfoundation.basics",
+        "kp.law.legalfoundation.civil",
+        "kp.law.legalfoundation.agency"
+      ]
+    },
+    {
+      "id": "ch02-property",
+      "title": "物权法律制度",
+      "order": 2,
+      "kpIds": [
+        "kp.law.property.general",
+        "kp.law.property.ownership",
+        "kp.law.property.possession",
+        "kp.law.property.usufruct",
+        "kp.law.property.security"
+      ]
+    },
+    {
+      "id": "ch03-contract",
+      "title": "合同法律制度",
+      "order": 3,
+      "kpIds": [
+        "kp.law.contract.formation",
+        "kp.law.contract.validity",
+        "kp.law.contract.performance",
+        "kp.law.contract.guarantee",
+        "kp.law.contract.breach",
+        "kp.law.contract.types"
+      ]
+    },
+    {
+      "id": "ch04-partnership",
+      "title": "合伙企业法律制度",
+      "order": 4,
+      "kpIds": [
+        "kp.law.partnership.general",
+        "kp.law.partnership.limited",
+        "kp.law.partnership.dissolve"
+      ]
+    },
+    {
+      "id": "ch05-company",
+      "title": "公司法律制度",
+      "order": 5,
+      "kpIds": [
+        "kp.law.company.establishment",
+        "kp.law.company.governance",
+        "kp.law.company.equity",
+        "kp.law.company.directors",
+        "kp.law.company.capital"
+      ]
+    },
+    {
+      "id": "ch06-securities",
+      "title": "证券法律制度",
+      "order": 6,
+      "kpIds": [
+        "kp.law.securities.issuance",
+        "kp.law.securities.trading",
+        "kp.law.securities.acquisition",
+        "kp.law.securities.liability"
+      ]
+    },
+    {
+      "id": "ch07-bankruptcy",
+      "title": "企业破产法律制度",
+      "order": 7,
+      "kpIds": [
+        "kp.law.bankruptcy.filing",
+        "kp.law.bankruptcy.claims",
+        "kp.law.bankruptcy.reorganization",
+        "kp.law.bankruptcy.liquidation"
+      ]
+    },
+    {
+      "id": "ch08-instruments",
+      "title": "票据与支付结算法律制度",
+      "order": 8,
+      "kpIds": [
+        "kp.law.instruments.bill",
+        "kp.law.instruments.payment",
+        "kp.law.instruments.cheque",
+        "kp.law.instruments.settlement"
+      ]
+    },
+    {
+      "id": "ch09-antitrust",
+      "title": "反垄断法律制度",
+      "order": 9,
+      "kpIds": [
+        "kp.law.antitrust.agreements",
+        "kp.law.antitrust.abuse",
+        "kp.law.antitrust.concentration"
+      ]
+    },
+    {
+      "id": "ch10-foreign",
+      "title": "外商投资、对外贸易与国有资产法律制度",
+      "order": 10,
+      "kpIds": [
+        "kp.law.foreign.investment",
+        "kp.law.foreign.trade",
+        "kp.law.foreign.stateassets"
+      ]
+    }
+  ]
+}

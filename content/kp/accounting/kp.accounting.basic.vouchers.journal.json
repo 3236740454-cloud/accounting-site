@@ -1,0 +1,173 @@
+{
+  "id": "kp.accounting.basic.vouchers.journal",
+  "subject": "accounting",
+  "title": "记账凭证的概念、种类与内容",
+  "chapterId": "bch06-vouchers",
+  "parentId": null,
+  "order": 30,
+  "summary": "记账凭证是会计人员根据审核无误的原始凭证，按照经济业务内容加以归类并确定会计分录而填制的、作为登记账簿直接依据的凭证。按用途分为收款凭证、付款凭证和转账凭证；按记账方式分为复式记账凭证与单式记账凭证；按是否汇总分为汇总记账凭证与非汇总记账凭证。基本内容包括填制日期、编号、摘要、会计科目、借贷方向、金额、附件张数及签章等。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "记账凭证是会计人员根据审核无误的原始凭证，按照经济业务的内容加以归类，并据以确定会计分录而填制的、作为登记账簿直接依据的凭证。"
+    },
+    {
+      "kind": "text",
+      "text": "记账凭证按用途分为收款凭证、付款凭证和转账凭证；按记账方式分为复式记账凭证和单式记账凭证；按是否汇总分为汇总记账凭证和非汇总记账凭证。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "类别",
+        "适用范围",
+        "样式要点"
+      ],
+      "rows": [
+        [
+          "收款凭证",
+          "库存现金、银行存款收款业务",
+          "左上角填列借方科目"
+        ],
+        [
+          "付款凭证",
+          "库存现金、银行存款付款业务",
+          "左上角填列贷方科目"
+        ],
+        [
+          "转账凭证",
+          "不涉及库存现金、银行存款的业务",
+          "借贷科目均填在凭证内"
+        ],
+        [
+          "单式记账凭证",
+          "一笔业务的分录分散在几张凭证上",
+          "一张凭证只填一个会计科目"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "涉及库存现金与银行存款之间相互划转的业务（如从银行提取现金、将现金存入银行），为避免重复记账，一般只填制付款凭证，不填制收款凭证。"
+    },
+    {
+      "kind": "text",
+      "text": "记账凭证的基本内容包括：填制日期；记账凭证编号；经济业务摘要；会计科目（总账科目和明细科目）；记账方向（借或贷）；金额；所附原始凭证张数；填制、审核、记账、会计主管等人员签章；已登记账簿的，应有记账标记。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "记账凭证是登记账簿的直接依据；原始凭证经审核无误后，才能据以填制记账凭证。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "记账凭证",
+    "收付转凭证"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 会计凭证·记账凭证的概念、种类与内容"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·记账凭证的概念、种类与内容 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "记账凭证",
+    "收款凭证",
+    "付款凭证",
+    "转账凭证",
+    "单式记账凭证",
+    "汇总记账凭证"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "收付转凭证的适用范围",
+      "kind": "concept",
+      "prompt": "收款凭证、付款凭证、转账凭证分别适用于哪些经济业务？",
+      "traps": "把现金与银行存款之间划转的业务拆成两张凭证。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "记账凭证的凭证地位",
+      "kind": "judgment",
+      "prompt": "记账凭证与原始凭证：谁是登记账簿的直接依据？",
+      "traps": "把原始凭证与记账凭证的地位颠倒。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "记账凭证的基本内容",
+      "kind": "concept",
+      "prompt": "记账凭证应当具备哪些内容？",
+      "traps": "漏掉所附原始凭证张数，或把接受凭证单位名称误作记账凭证内容。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "提现只填付款凭证",
+      "text": "企业从银行提取现金 5 000 元备用。该业务涉及“银行存款”与“库存现金”之间的划转，为避免重复记账，只填制银行存款付款凭证：借：库存现金 5 000，贷：银行存款 5 000。"
+    },
+    {
+      "title": "赊购材料的转账凭证",
+      "text": "企业赊购原材料一批，价款 20 000 元，材料已验收入库，款项尚未支付。该业务不涉及库存现金和银行存款，填制转账凭证：借：原材料 20 000，贷：应付账款 20 000。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.vouchers.original",
+      "note": "原始凭证是记账凭证的填制依据"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.vouchers.originalreview",
+      "note": "据以填制记账凭证的原始凭证必须审核无误"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.vouchers.journalreview",
+      "note": "记账凭证 → 记账凭证的填制与审核"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.procedures.voucher",
+      "note": "记账凭证账务处理程序以记账凭证逐笔登记总账"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 记账凭证的概念",
+      "text": "记账凭证是会计人员根据审核无误的原始凭证，按照经济业务的内容加以归类，并据以确定会计分录而填制的、作为登记账簿直接依据的凭证。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第6章 记账凭证的种类",
+      "text": "记账凭证按用途分为收款凭证、付款凭证和转账凭证。"
+    }
+  ]
+}

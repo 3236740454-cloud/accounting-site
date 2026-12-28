@@ -1,0 +1,59 @@
+{
+  "id": "kp.strategy-risk.external.macro",
+  "subject": "strategy-risk",
+  "title": "宏观环境分析（PEST）",
+  "chapterId": "ch02-external",
+  "parentId": null,
+  "order": 10,
+  "summary": "政治法律、经济、社会文化、技术四类宏观环境因素。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "宏观环境分析通常采用PEST模型，即政治和法律环境（Political）、经济环境（Economic）、社会和文化环境（Social）、技术环境（Technological）。"
+    },
+    {
+      "kind": "text",
+      "text": "政治和法律环境包括政治制度、政府政策、法律法规、税收政策、产业政策、进出口限制等。经济环境包括经济发展水平、宏观经济形势、利率、汇率、通货膨胀、居民收入水平、消费结构等。"
+    },
+    {
+      "kind": "text",
+      "text": "社会和文化环境包括人口规模与结构、社会流动性、消费心理、生活方式变化、文化传统、价值观念、宗教等。技术环境包括技术政策、技术发展水平、技术变革速度、专利与知识产权保护等。"
+    },
+    {
+      "kind": "text",
+      "text": "PEST分析旨在识别宏观环境中对企业战略产生重大影响的关键因素及其变化趋势，为战略选择提供依据。各种因素之间相互关联，企业应关注其综合影响。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "PEST分析",
+    "宏观环境"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第2章 外部环境分析·宏观环境分析（PEST）"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第2章 第1节 宏观环境分析（PEST）"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第2章 宏观环境分析（PEST） 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

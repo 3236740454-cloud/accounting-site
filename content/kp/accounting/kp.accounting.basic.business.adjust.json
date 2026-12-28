@@ -1,0 +1,165 @@
+{
+  "id": "kp.accounting.basic.business.adjust",
+  "subject": "accounting",
+  "title": "期末账项调整",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 60,
+  "summary": "期末账项调整以权责发生制为基础，包括应计费用、应计收入、预付费用摊销和预收收入确认等，目的是把应归属本期的收入和费用计入本期，正确计算本期损益。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "期末账项调整是依据权责发生制，在会计期末对跨期业务中应归属于本期的收入和费用进行调整，以正确计算本期损益。期末账项调整一般包括：应计费用（如计提借款利息、计提租金）、应计收入（如确认尚未收到的租金收入）、预付费用的摊销（如预付租金分期计入费用）、预收收入的确认（如将已收取的租金按月确认为收入）等。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "调整类型",
+        "示例",
+        "会计分录"
+      ],
+      "rows": [
+        [
+          "应计费用",
+          "月末计提短期借款利息",
+          "借：财务费用　贷：应付利息"
+        ],
+        [
+          "应计收入",
+          "月末确认尚未收到的设备租金",
+          "借：其他应收款　贷：其他业务收入"
+        ],
+        [
+          "预付费用摊销",
+          "摊销已预付的仓库租金",
+          "借：管理费用　贷：预付账款"
+        ],
+        [
+          "预收收入确认",
+          "将已预收的租金按月确认收入",
+          "借：预收账款　贷：其他业务收入"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "每月应计（摊销）金额 = 总金额 ÷ 受益月数",
+      "text": "每月借款利息 = 借款本金 × 年利率 ÷ 12"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "预付下年度的租金或保险费时，支付当期不能全额计入费用，应先记「预付账款」等账户，再按受益期间分月摊销；收到预收租金时也不能在收款当期全额确认收入。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "期末账项调整的依据是权责发生制，而不是收付实现制；调整的目的是使收入和费用的归属期间正确，从而正确计算本期利润。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "权责发生制",
+    "期末账项调整",
+    "预提利息"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·期末账项调整"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·期末账项调整 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "账项调整",
+    "应计费用",
+    "应计收入",
+    "预付费用摊销"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "计提借款利息",
+      "kind": "entry",
+      "prompt": "月末计提短期借款利息的会计分录。",
+      "traps": "计提时误记「短期借款」。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "预付费用的摊销计算",
+      "kind": "calc",
+      "prompt": "计算每月应摊销金额并说明账务处理。",
+      "traps": "支付时全额计入费用。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "调整的依据",
+      "kind": "judgment",
+      "prompt": "期末账项调整依据什么会计基础？",
+      "traps": "误以为以收付实现制为基础。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "计提短期借款利息",
+      "text": "12 月 1 日向银行借入期限 3 个月的借款 120 000 元，年利率 6%，利息按月计提。12 月末应计提利息 = 120 000 × 6% ÷ 12 = 600 元：借「财务费用」600，贷「应付利息」600。"
+    },
+    {
+      "title": "预付租金的摊销",
+      "text": "12 月预付下年度仓库租金 24 000 元：支付时借「预付账款」24 000，贷「银行存款」24 000；下年度每月摊销 2 000 元：借「管理费用」2 000，贷「预付账款」2 000。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.basis",
+      "note": "权责发生制是期末账项调整的依据"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.business.profit",
+      "note": "调整后正确计算本期损益"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.overview.basis",
+      "note": "收付实现制下不需要期末账项调整"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.reports.overview",
+      "note": "期末调整后编制财务报表"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 期末账项调整",
+      "text": "期末账项调整以权责发生制为基础，对属于本期但尚未入账的收入和费用进行调整。"
+    }
+  ]
+}

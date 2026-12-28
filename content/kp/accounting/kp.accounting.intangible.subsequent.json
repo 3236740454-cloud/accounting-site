@@ -1,0 +1,46 @@
+{
+  "id": "kp.accounting.intangible.subsequent",
+  "subject": "accounting",
+  "title": "无形资产的后续支出",
+  "chapterId": "ch04-intangible",
+  "parentId": null,
+  "order": 60,
+  "summary": "无形资产后续支出的处理原则：一般费用化，只有符合确认条件的才资本化。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "无形资产在取得后发生的后续支出，通常不满足无形资产确认条件（不能证明其经济利益很可能流入企业或成本能够可靠计量），应当在发生时计入当期损益；只有同时满足无形资产确认条件的后续支出，才能计入无形资产成本。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "后续支出"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第4章 无形资产·无形资产的后续支出"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第4章 第6节 无形资产的后续支出"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第4章 无形资产的后续支出 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.law.contract",
+  "subject": "comprehensive",
+  "title": "合同与担保",
+  "chapterId": "ch07-law",
+  "parentId": null,
+  "order": 10,
+  "summary": "合同订立与效力、违约责任、保证与抵押。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合同是民事主体之间设立、变更、终止民事法律关系的协议。依法成立的合同，受法律保护。"
+    },
+    {
+      "kind": "text",
+      "text": "当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。"
+    },
+    {
+      "kind": "text",
+      "text": "担保方式包括保证、抵押、质押、留置和定金；保证分为一般保证和连带责任保证，当事人对保证方式没有约定或者约定不明确的，按照一般保证承担保证责任。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "合同",
+    "担保"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第7章 经济法综合应用·合同与担保"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第1节 合同与担保"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第7章 合同与担保 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

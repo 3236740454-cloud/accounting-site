@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.financialassets.amortizedcost",
+  "subject": "accounting",
+  "title": "以摊余成本计量的债权投资",
+  "chapterId": "ch06-financial-assets",
+  "parentId": null,
+  "order": 70,
+  "summary": "债权投资的初始计量、实际利率法与摊余成本的计算、分期付息与到期一次还本付息的核算、减值。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "以摊余成本计量的金融资产，应按公允价值加上相关交易费用作为初始入账金额。资产负债表日，按实际利率法确认利息收入：利息收入＝期初摊余成本×实际利率；期末摊余成本＝期初摊余成本＋本期实际利息收入－本期收到的现金利息－本期偿还的本金－已计提的减值准备。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "「债权投资」科目下设「成本」「应计利息」「利息调整」明细科目；到期一次还本付息的债券，按票面利率计算的利息计入「债权投资——应计利息」。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "债权投资",
+    "摊余成本",
+    "实际利率法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第6章 金融资产·以摊余成本计量的债权投资"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第7节 以摊余成本计量的债权投资"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第6章 以摊余成本计量的债权投资 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "kp.accounting.basic.accounts.setting",
+  "subject": "accounting",
+  "title": "会计科目的设置原则",
+  "chapterId": "bch03-accounts",
+  "parentId": null,
+  "order": 20,
+  "summary": "设置会计科目应当遵循合法性原则、相关性原则和实用性原则：符合国家统一的会计制度规定，满足对外报告和内部管理对会计信息的需要，适应企业自身的特点和实际情况。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "设置会计科目应当遵循三项原则：合法性原则、相关性原则和实用性原则。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "原则",
+        "含义要点"
+      ],
+      "rows": [
+        [
+          "合法性原则",
+          "会计科目的设置应当符合国家统一的会计制度规定，保证会计信息口径一致、相互可比"
+        ],
+        [
+          "相关性原则",
+          "会计科目的设置应当满足对外报告和内部管理对会计信息的需要"
+        ],
+        [
+          "实用性原则",
+          "会计科目的设置应当适应企业自身的业务特点、规模和管理要求，在不影响对外提供统一会计信息的前提下可适当增设、减少或合并"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "合法性是前提，相关性是导向，实用性是落脚点；三原则相互联系，不能只强调灵活性而违反国家统一会计制度。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "会计信息质量要求（可靠性、相关性、谨慎性、重要性等）规范的是会计信息的质量；会计科目的设置原则（合法性、相关性、实用性）规范的是会计科目的设置行为，两者不要混淆。"
+    }
+  ],
+  "examWeight": 0.45,
+  "tags": [
+    "会计科目",
+    "会计科目设置原则"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目与账户·会计科目的设置原则"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计科目的设置原则 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "会计科目设置原则",
+    "合法性原则",
+    "相关性原则",
+    "实用性原则"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "会计科目设置三原则辨析",
+      "kind": "concept",
+      "prompt": "下列各项中属于会计科目设置原则的是？",
+      "traps": "把会计信息质量要求（谨慎性、重要性等）当作会计科目的设置原则。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "设置原则的应用判断",
+      "kind": "judgment",
+      "prompt": "企业统一执行国家统一会计制度并允许下属单位增设明细科目，体现了哪些原则？",
+      "traps": "只看到灵活性而忽视合法性、相关性。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "会计科目设置的依据",
+      "kind": "concept",
+      "prompt": "企业设置会计科目的直接依据是什么？",
+      "traps": "误以为企业可以完全自主决定会计科目。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "设置「合同负债」科目",
+      "text": "企业按现行企业会计准则规定设置「合同负债」科目核算已收客户对价而应向客户转让商品的义务，体现合法性原则。"
+    },
+    {
+      "title": "增设明细科目",
+      "text": "某制造企业为加强成本管理，在「生产成本」总分类科目下按产品品种、成本项目设置明细科目，体现相关性原则和实用性原则。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "先理解会计科目是什么"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "会计科目设置 → 账户设置"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.overview.quality",
+      "note": "会计科目的设置原则 ≠ 会计信息质量要求"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目的设置原则",
+      "text": "设置会计科目应当遵循合法性原则、相关性原则和实用性原则。"
+    }
+  ]
+}

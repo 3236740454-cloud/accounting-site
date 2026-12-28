@@ -1,0 +1,56 @@
+{
+  "id": "kp.strategy-risk.infosystem.data",
+  "subject": "strategy-risk",
+  "title": "数据管理与大数据",
+  "chapterId": "ch08-informationsystem",
+  "parentId": null,
+  "order": 20,
+  "summary": "数据治理、数据质量、大数据特征与应用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "数据治理是对数据资产管理行使权力和控制的活动集合，包括数据标准、数据质量、元数据、数据安全、数据生命周期等方面的管理。"
+    },
+    {
+      "kind": "text",
+      "text": "数据质量通常从完整性、准确性、一致性、及时性、唯一性等维度衡量。高质量的数据是管理决策和信息系统发挥作用的前提。"
+    },
+    {
+      "kind": "text",
+      "text": "大数据具有数据量大（Volume）、类型多样（Variety）、速度快（Velocity）、价值密度低但总体价值高（Value）等特征，为企业精细化管理与决策提供支持。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "数据治理",
+    "大数据",
+    "数据质量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第8章 管理信息系统·数据管理与大数据"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第8章 第2节 数据管理与大数据"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第8章 数据管理与大数据 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

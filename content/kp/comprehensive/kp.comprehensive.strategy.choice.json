@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.strategy.choice",
+  "subject": "comprehensive",
+  "title": "战略选择综合",
+  "chapterId": "ch06-strategy",
+  "parentId": null,
+  "order": 20,
+  "summary": "总体战略、业务单位战略、国际化战略与战略评价。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "总体战略包括发展战略（一体化、密集型、多元化）、稳定战略和收缩战略，企业应结合内外部环境选择并适时调整。"
+    },
+    {
+      "kind": "text",
+      "text": "业务单位战略包括成本领先战略、差异化战略和集中化战略，企业需根据自身资源能力与竞争环境选择适合的竞争战略。"
+    },
+    {
+      "kind": "text",
+      "text": "战略评价与选择应考虑可接受性、适宜性和可行性等标准，并运用战略分析工具进行系统比较。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "战略选择",
+    "竞争战略"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第6章 战略与风险管理综合·战略选择综合"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第2节 战略选择综合"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第6章 战略选择综合 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

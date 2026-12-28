@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.implement.structure",
+  "subject": "strategy-risk",
+  "title": "组织结构与战略",
+  "chapterId": "ch05-implementation",
+  "parentId": null,
+  "order": 10,
+  "summary": "组织结构类型、结构与战略的匹配、集权与分权、协调机制。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "组织结构是组织内部各构成要素及其相互关系的总体安排。常见组织结构类型包括直线制、职能制、直线职能制、事业部制、矩阵制、网络型组织等。"
+    },
+    {
+      "kind": "text",
+      "text": "直线制结构简单、命令统一、决策迅速，但要求管理者具备多方面能力，适用于规模较小、业务简单的企业；职能制专业化程度高，但易出现多头指挥；直线职能制以直线指挥为主、职能部门提供支持，是我国企业中常见的结构形式。"
+    },
+    {
+      "kind": "text",
+      "text": "事业部制是在公司总部统一领导下，按产品、地区或客户划分为若干事业部，各事业部独立核算、自主经营。事业部制有利于调动各业务单位的积极性，但可能产生机构重叠、部门本位主义等问题。"
+    },
+    {
+      "kind": "text",
+      "text": "矩阵制结构在纵向职能系统与横向项目系统之间的人员双重隶属关系下运作，有利于资源共享和项目协调，但存在双重领导、权责不清的挑战。钱德勒提出\"结构追随战略\"，即组织结构应根据战略需要调整。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "组织结构",
+    "事业部制",
+    "矩阵制"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第5章 战略实施·组织结构与战略"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第5章 第1节 组织结构与战略"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第5章 组织结构与战略 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

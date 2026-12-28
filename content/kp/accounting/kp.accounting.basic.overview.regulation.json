@@ -1,0 +1,130 @@
+{
+  "id": "kp.accounting.basic.overview.regulation",
+  "subject": "accounting",
+  "title": "会计准则体系",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 60,
+  "summary": "我国企业会计准则体系由基本准则、具体准则、应用指南和解释等构成；基本准则是制定具体准则的基础。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "我国企业会计准则体系由基本准则、具体准则、应用指南和准则解释等构成。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "层次",
+        "作用"
+      ],
+      "rows": [
+        [
+          "基本准则",
+          "规范会计确认、计量和报告的基本原则，统驭具体准则的制定"
+        ],
+        [
+          "具体准则",
+          "规范存货、固定资产等具体交易或事项的会计处理"
+        ],
+        [
+          "应用指南",
+          "对具体准则的解释，提供会计科目和主要账务处理"
+        ],
+        [
+          "准则解释",
+          "对实务中准则执行问题的补充规定"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "基本准则是「准则的准则」，具有统驭地位；应用指南和解释是准则体系的重要组成部分。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "会计准则",
+    "基本准则"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计准则体系"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计准则体系 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.regulation",
+  "aliases": [
+    "企业会计准则",
+    "基本准则",
+    "具体准则",
+    "应用指南"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "准则体系层次",
+      "kind": "concept",
+      "prompt": "基本准则与具体准则的关系是什么？",
+      "traps": "把应用指南当成最高层次。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "基本准则的地位",
+      "kind": "judgment",
+      "prompt": "基本准则统驭具体准则的制定。",
+      "traps": "忽视基本准则的统驭作用。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "准则与指南的配合",
+      "text": "财政部发布基本准则后，又发布存货、固定资产等具体准则，并以应用指南规范科目与账务处理，形成完整体系。"
+    },
+    {
+      "title": "准则解释",
+      "text": "针对实务中准则执行的疑难问题，财政部发布解释公告，形成准则体系的组成部分。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.overview.methods",
+      "note": "准则体系 → 核算方法"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.regulation",
+      "note": "综合全集保留 CPA 会计「企业会计准则体系」"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第一章 总则",
+      "text": "企业会计准则包括基本准则和具体准则，基本准则统驭具体准则的制定。"
+    }
+  ]
+}

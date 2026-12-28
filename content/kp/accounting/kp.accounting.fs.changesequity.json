@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.fs.changesequity",
+  "subject": "accounting",
+  "title": "所有者权益变动表",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 80,
+  "summary": "所有者权益变动表的结构与列报内容；综合收益总额与所有者投入分配的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "所有者权益变动表是反映构成所有者权益各组成部分当期增减变动情况的报表。所有者权益变动表应当全面反映一定时期所有者权益变动的情况，不仅包括所有者权益总量的增减变动，还包括所有者权益增减变动的重要结构性信息。"
+    },
+    {
+      "kind": "text",
+      "text": "所有者权益变动表至少应当单独列示反映下列信息的项目：综合收益总额；会计政策变更和前期差错更正的累积影响金额；所有者投入资本和向所有者分配利润等；提取的盈余公积；所有者权益各组成部分的期初和期末余额及其调节情况。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "所有者权益变动表",
+    "综合收益总额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·所有者权益变动表"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第8节 所有者权益变动表"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 所有者权益变动表 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

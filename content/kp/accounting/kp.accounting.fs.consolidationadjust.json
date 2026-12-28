@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.fs.consolidationadjust",
+  "subject": "accounting",
+  "title": "合并财务报表的抵销处理",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 100,
+  "summary": "内部股权投资的抵销、内部债权债务的抵销、内部交易的抵销、合并现金流量的抵销。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合并财务报表应当以母公司和其子公司的财务报表为基础，根据其他有关资料，按照权益法调整对子公司的长期股权投资后，由母公司编制。"
+    },
+    {
+      "kind": "text",
+      "text": "编制合并财务报表需要抵销的项目主要包括：母公司对子公司的长期股权投资与母公司在子公司所有者权益中所享有的份额；母公司与子公司、子公司相互之间的债权与债务项目；母公司与子公司、子公司相互之间发生的内部交易（如内部销售收入、内部固定资产交易等）对合并财务报表的影响；以及合并现金流量中母公司与子公司、子公司相互之间发生的现金流量。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "抵销",
+    "内部交易",
+    "合并报表"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·合并财务报表的抵销处理"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第10节 合并财务报表的抵销处理"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 合并财务报表的抵销处理 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

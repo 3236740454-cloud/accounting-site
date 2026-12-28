@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.longtermequity.equityother",
+  "subject": "accounting",
+  "title": "权益法：其他综合收益、其他权益变动与现金股利",
+  "chapterId": "ch07-long-term-equity",
+  "parentId": null,
+  "order": 70,
+  "summary": "权益法下被投资单位其他综合收益变动、其他所有者权益变动、宣告分派现金股利的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "采用权益法核算的长期股权投资，被投资单位其他综合收益发生变动的，投资方应当按照归属于本企业的部分，相应调整长期股权投资的账面价值，同时增加或减少其他综合收益；被投资单位除净损益、其他综合收益和利润分配以外所有者权益的其他变动，投资方按持股比例计算应享有的份额，调整长期股权投资的账面价值并计入资本公积（其他资本公积）。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "权益法下，被投资单位宣告分派现金股利或利润时，投资方按应享有的份额，借记「应收股利」，贷记「长期股权投资——损益调整」，不确认投资收益。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "权益法",
+    "其他综合收益",
+    "其他权益变动"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第7章 长期股权投资·权益法：其他综合收益、其他权益变动与现金股利"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第7节 权益法：其他综合收益、其他权益变动与现金股利"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第7章 权益法：其他综合收益、其他权益变动与现金股利 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internal.portfolio",
+  "subject": "strategy-risk",
+  "title": "业务组合分析",
+  "chapterId": "ch03-internal",
+  "parentId": null,
+  "order": 30,
+  "summary": "波士顿矩阵、通用电气矩阵及业务组合战略选择。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "波士顿矩阵以市场增长率和相对市场份额两个维度将企业业务划分为四类：明星业务（高增长、高份额）、现金牛业务（低增长、高份额）、问题业务（高增长、低份额）、瘦狗业务（低增长、低份额）。"
+    },
+    {
+      "kind": "text",
+      "text": "对明星业务应继续投入以保持市场地位；对现金牛业务应控制投资、榨取现金流；对问题业务应有选择地投入，培育为明星业务或退出；对瘦狗业务一般采取收缩或退出策略。"
+    },
+    {
+      "kind": "text",
+      "text": "通用电气矩阵（GE矩阵）以行业吸引力和企业竞争地位两个维度，每个维度分为高、中、低三档，形成九宫格，不同格子的业务分别采取优先投资、选择投资、收获或退出的战略。"
+    },
+    {
+      "kind": "text",
+      "text": "业务组合分析有助于企业合理配置资源、平衡不同业务的现金流和发展前景，但应考虑业务间的相关性、协同效应和动态变化。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "波士顿矩阵",
+    "GE矩阵",
+    "业务组合"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第3章 内部环境分析·业务组合分析"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第3章 第3节 业务组合分析"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第3章 业务组合分析 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

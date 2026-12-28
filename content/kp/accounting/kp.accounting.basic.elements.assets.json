@@ -1,0 +1,151 @@
+{
+  "id": "kp.accounting.basic.elements.assets",
+  "subject": "accounting",
+  "title": "资产",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 10,
+  "summary": "资产是企业过去的交易或事项形成的、由企业拥有或控制的、预期会给企业带来经济利益的资源；按流动性分为流动资产与非流动资产，确认还须满足经济利益很可能流入、成本或价值能可靠计量两个条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产是指企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。"
+    },
+    {
+      "kind": "text",
+      "text": "资产具有三个基本特征：①由企业过去的交易或者事项形成；②由企业拥有或者控制；③预期会给企业带来经济利益。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "将一项资源确认为资产，除符合资产定义外，还应同时满足两个条件：与该资源有关的经济利益很可能流入企业；该资源的成本或者价值能够可靠地计量。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类",
+        "常见内容"
+      ],
+      "rows": [
+        [
+          "流动资产",
+          "货币资金、交易性金融资产、应收票据、应收账款、预付款项、存货、合同资产等"
+        ],
+        [
+          "非流动资产",
+          "长期股权投资、固定资产、在建工程、无形资产、投资性房地产、长期待摊费用等"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "待处理财产损溢属于过渡性科目，不是资产；已过期且无使用价值和转让价值的存货，预期不能带来经济利益，不应再确认为资产。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "会计要素",
+    "资产"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·资产"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·资产 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.elements",
+  "aliases": [
+    "资产定义",
+    "资产特征",
+    "流动资产",
+    "非流动资产",
+    "资产确认条件"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "资产特征与确认条件判断",
+      "kind": "concept",
+      "prompt": "判断某项资源是否属于企业资产。",
+      "traps": "忽略「过去的交易或事项形成」「拥有或控制」「预期带来经济利益」三要素，把计划中的采购或经营租入资产确认为资产。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "流动资产与非流动资产辨析",
+      "kind": "concept",
+      "prompt": "下列各项中属于流动资产（或非流动资产）的是？",
+      "traps": "把长期待摊费用、无形资产误归为流动资产。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "资产终止确认判断",
+      "kind": "judgment",
+      "prompt": "预期不能带来经济利益的资产应如何处理？",
+      "traps": "认为已无使用价值的存货仍然可以挂账列为资产。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "融资租入的生产设备",
+      "text": "企业以融资租赁方式租入一条生产线，租期内能够控制该设备的使用并享有其带来的经济利益。虽然法律上尚未取得所有权，但符合「拥有或控制」的条件，应确认为企业的固定资产。"
+    },
+    {
+      "title": "待处理财产损溢",
+      "text": "企业盘点存货发现盘亏，先通过「待处理财产损溢」科目过渡，报经批准后再按原因转销。该科目只是过渡性科目，本身不是资产。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.liabilities",
+      "note": "资产与负债是会计等式两边的基本要素"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.equation",
+      "note": "资产的确认要服从会计等式"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.elements",
+      "note": "综合全集保留 CPA 会计「会计要素」的说法"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第二十条 资产",
+      "text": "资产是指企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 资产的特征与确认",
+      "text": "资产按流动性分为流动资产和非流动资产；确认资产还应满足经济利益很可能流入、成本或价值能可靠计量两个条件。"
+    }
+  ]
+}

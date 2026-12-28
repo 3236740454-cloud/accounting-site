@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.inventory.count",
+  "subject": "accounting",
+  "title": "存货盘盈盘亏的处理",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 50,
+  "summary": "存货盘盈、盘亏及毁损的原因分析与净损益的会计处理（管理费用、营业外支出、其他应收款）。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "存货盘盈时，按重置成本调整入账，报经批准后冲减管理费用。存货盘亏或毁损，扣除残料价值、可以收回的保险赔偿和过失人赔偿后，属于计量收发差错和管理不善等原因造成的净损失计入管理费用；属于自然灾害等非常原因造成的净损失计入营业外支出。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "因管理不善造成存货被盗、丢失、霉烂变质而发生的非正常损失，其进项税额不得抵扣，应作进项税额转出；自然灾害造成的损失，进项税额可以抵扣，无需转出。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "存货清查",
+    "盘盈盘亏"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·存货盘盈盘亏的处理"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第5节 存货盘盈盘亏的处理"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 存货盘盈盘亏的处理 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

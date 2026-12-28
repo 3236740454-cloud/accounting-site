@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.liabilities.bonds",
+  "subject": "accounting",
+  "title": "应付债券",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 50,
+  "summary": "债券的发行价格（面值、溢价、折价）；实际利率法下利息调整的摊销；利息费用的计算。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业发行的债券按面值在「应付债券——面值」核算，发行价格与面值的差额在「应付债券——利息调整」核算。债券发行价格取决于票面利率与市场利率的关系：票面利率等于市场利率时按面值发行；票面利率高于市场利率时溢价发行；票面利率低于市场利率时折价发行。"
+    },
+    {
+      "kind": "text",
+      "text": "采用实际利率法，每期利息费用＝期初摊余成本×实际利率；应付利息＝面值×票面利率；两者差额为利息调整摊销额。应付债券的摊余成本＝面值＋利息调整余额（溢价为加，折价为减）。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "应付债券",
+    "实际利率法",
+    "利息调整"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·应付债券"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第5节 应付债券"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 应付债券 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

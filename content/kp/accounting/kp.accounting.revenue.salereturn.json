@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.revenue.salereturn",
+  "subject": "accounting",
+  "title": "附有销售退回条款的销售",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 70,
+  "summary": "附有销售退回条款销售的收入确认、退款负债与应收退货成本的确认。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "对于附有销售退回条款的销售，企业应当在客户取得相关商品控制权时，按照因向客户转让商品而预期有权收取的对价金额（即不包含预期因销售退回将退还的金额）确认收入，按照预期因销售退回将退还的金额确认负债；同时，按照所转让商品转让时的账面价值，扣除上述负债的相关成本（包括退回商品的价值减损）后的余额，确认为一项资产。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "每一资产负债表日，企业应当重新估计未来销售退回情况，如有变化，应当作为会计估计变更进行会计处理。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "销售退回",
+    "退款负债",
+    "应收退货成本"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·附有销售退回条款的销售"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第7节 附有销售退回条款的销售"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 附有销售退回条款的销售 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

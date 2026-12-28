@@ -1,0 +1,150 @@
+{
+  "id": "kp.accounting.basic.elements.expenses",
+  "subject": "accounting",
+  "title": "费用",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 50,
+  "summary": "费用是企业日常活动中发生的、会导致所有者权益减少的、与向所有者分配利润无关的经济利益的总流出。费用包括营业成本、税金及附加和期间费用（销售费用、管理费用、财务费用）等。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "费用是指企业在日常活动中发生的、会导致所有者权益减少的、与向所有者分配利润无关的经济利益的总流出。"
+    },
+    {
+      "kind": "text",
+      "text": "费用的特征：①在日常活动中发生；②会导致所有者权益减少；③与向所有者分配利润无关；④是经济利益的总流出（不扣除相关收入）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "构成",
+        "内容举例"
+      ],
+      "rows": [
+        [
+          "营业成本",
+          "主营业务成本、其他业务成本"
+        ],
+        [
+          "税金及附加",
+          "消费税、城市维护建设税、教育费附加等"
+        ],
+        [
+          "期间费用",
+          "销售费用、管理费用、财务费用"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "营业外支出是非日常活动产生的损失，不属于费用；向所有者分配利润虽减少所有者权益，但与向所有者分配利润有关，不属于费用。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计要素",
+    "费用"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·费用"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·费用 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.elements",
+  "aliases": [
+    "费用定义",
+    "费用特征",
+    "期间费用",
+    "营业成本",
+    "管理费用"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "费用与损失的区分",
+      "kind": "concept",
+      "prompt": "营业外支出、向所有者分配利润是否属于费用？",
+      "traps": "把非日常活动的损失和利润分配都当作费用。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "期间费用的构成",
+      "kind": "concept",
+      "prompt": "下列各项中属于期间费用的是？",
+      "traps": "把主营业务成本、制造费用混入期间费用。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "费用对所有者权益的影响",
+      "kind": "judgment",
+      "prompt": "费用发生为什么会导致所有者权益减少？",
+      "traps": "忽略费用可能表现为资产减少或负债增加。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "广告费的归属",
+      "text": "企业为销售产品支付广告费 30 000 元，属于日常销售活动发生的经济利益流出，计入销售费用（期间费用）。"
+    },
+    {
+      "title": "对外捐赠的归类",
+      "text": "企业向灾区捐赠 10 000 元，属于非日常活动产生的损失，计入营业外支出，不作为费用要素的内容。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.elements.revenue",
+      "note": "收入导致所有者权益增加，费用导致其减少"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.profit",
+      "note": "收入 − 费用 = 利润"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.incomestatement",
+      "note": "费用在利润表中的列报"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第三十三条 费用",
+      "text": "费用是指企业在日常活动中发生的、会导致所有者权益减少的、与向所有者分配利润无关的经济利益的总流出。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 费用的分类",
+      "text": "费用按经济内容分为营业成本、税金及附加和期间费用，期间费用包括销售费用、管理费用和财务费用。"
+    }
+  ]
+}

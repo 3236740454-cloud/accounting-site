@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.impairment.indicators",
+  "subject": "accounting",
+  "title": "减值迹象与可收回金额",
+  "chapterId": "ch08-asset-impairment",
+  "parentId": null,
+  "order": 20,
+  "summary": "减值迹象的判断；可收回金额为公允价值减去处置费用后的净额与预计未来现金流量现值两者之中的较高者。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业应当在资产负债表日判断资产是否存在可能发生减值的迹象。存在减值迹象的，应当进行减值测试，估计资产的可收回金额。可收回金额应当根据资产的公允价值减去处置费用后的净额与资产预计未来现金流量的现值两者之间较高者确定。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "只要资产的公允价值减去处置费用后的净额和预计未来现金流量的现值中有一项超过了资产的账面价值，就表明资产没有发生减值。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "减值迹象",
+    "可收回金额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第8章 资产减值·减值迹象与可收回金额"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第2节 减值迹象与可收回金额"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第8章 减值迹象与可收回金额 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.revenue.installment",
+  "subject": "accounting",
+  "title": "分期收款销售商品",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 50,
+  "summary": "具有融资性质的分期收款销售：按应收合同价款的公允价值（现值）确认收入，差额按实际利率法摊销。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业销售商品，有时会采取分期收款的方式。如果分期收款具有融资性质，即在合同中规定的收款期限较长（通常超过 3 年），实质上具有融资性质的，应当按照应收的合同或协议价款的公允价值（通常为合同或协议价款的现值）确定销售商品收入金额。"
+    },
+    {
+      "kind": "text",
+      "text": "应收的合同或协议价款与其公允价值之间的差额，应当在合同或协议期间内采用实际利率法进行摊销，冲减财务费用。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "分期收款",
+    "融资性质",
+    "实际利率法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·分期收款销售商品"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第5节 分期收款销售商品"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 分期收款销售商品 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

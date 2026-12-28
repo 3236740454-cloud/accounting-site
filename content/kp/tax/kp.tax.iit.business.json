@@ -1,0 +1,61 @@
+{
+  "id": "kp.tax.iit.business",
+  "subject": "tax",
+  "title": "经营所得、财产租赁与财产转让所得",
+  "chapterId": "ch05-iit",
+  "parentId": null,
+  "order": 30,
+  "summary": "经营所得应纳税所得额、财产租赁所得的费用扣除、财产转让所得与原值扣除。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "经营所得，以每一纳税年度的收入总额减除成本、费用以及损失后的余额，为应纳税所得额。个体工商户业主、个人独资企业投资者、合伙企业个人合伙人的生产经营所得，比照经营所得征收个人所得税。"
+    },
+    {
+      "kind": "text",
+      "text": "财产租赁所得，每次收入不超过4000元的，减除费用800元；4000元以上的，减除20%的费用，其余额为应纳税所得额。"
+    },
+    {
+      "kind": "text",
+      "text": "财产转让所得，以转让财产的收入额减除财产原值和合理费用后的余额，为应纳税所得额。"
+    },
+    {
+      "kind": "text",
+      "text": "利息、股息、红利所得和偶然所得，以每次收入额为应纳税所得额。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "个人所得税",
+    "经营所得",
+    "财产转让所得",
+    "财产租赁所得"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第5章 个人所得税法·经营所得、财产租赁与财产转让所得"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第5章 第3节 经营所得、财产租赁与财产转让所得"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第5章 经营所得、财产租赁与财产转让所得 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

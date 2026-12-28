@@ -1,0 +1,50 @@
+{
+  "id": "kp.accounting.overview.regulation",
+  "subject": "accounting",
+  "title": "企业会计准则体系",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 70,
+  "summary": "基本准则、具体准则、应用指南和解释公告构成的企业会计准则体系及各自定位。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "我国企业会计准则体系由基本准则、具体准则、应用指南和解释公告等组成。基本准则规范会计确认、计量和报告的基本原则，在准则体系中起统驭作用。"
+    },
+    {
+      "kind": "text",
+      "text": "具体准则对各项经济业务的会计处理作出规定；应用指南对具体准则的重点、难点问题作出操作性规定；解释公告对准则实施中的新问题作出补充规定，由财政部发布。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "会计准则体系"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·企业会计准则体系"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第7节 企业会计准则体系"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 企业会计准则体系 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

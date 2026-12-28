@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.law.bankruptcy",
+  "subject": "comprehensive",
+  "title": "破产法",
+  "chapterId": "ch07-law",
+  "parentId": null,
+  "order": 30,
+  "summary": "破产申请与受理、管理人、债权申报、重整、和解与清算。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业法人不能清偿到期债务，并且资产不足以清偿全部债务或者明显缺乏清偿能力的，可以依照企业破产法的规定进行重整或者破产清算。"
+    },
+    {
+      "kind": "text",
+      "text": "人民法院受理破产申请后，指定管理人接管债务人的财产、印章和账簿、文书等资料，负责调查债务人财产状况等。"
+    },
+    {
+      "kind": "text",
+      "text": "破产财产在优先清偿破产费用和共益债务后，依照职工债权、社会保险费用和所欠税款、普通破产债权的顺序清偿。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "破产法",
+    "破产清算"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第7章 经济法综合应用·破产法"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第3节 破产法"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第7章 破产法 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

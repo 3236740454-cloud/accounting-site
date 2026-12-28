@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.investmentproperty.costmodel",
+  "subject": "accounting",
+  "title": "成本模式下的后续计量",
+  "chapterId": "ch05-investment-property",
+  "parentId": null,
+  "order": 30,
+  "summary": "成本模式下投资性房地产的折旧（摊销）、减值、租金收入与相关成本的会计处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业通常应当采用成本模式对投资性房地产进行后续计量。成本模式下，企业应当按照固定资产或无形资产的有关规定，对投资性房地产计提折旧或进行摊销；存在减值迹象的，应当计提减值准备，减值损失一经确认不得转回。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "成本模式下，投资性房地产取得的租金收入计入「其他业务收入」，计提的折旧或摊销计入「其他业务成本」。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "成本模式",
+    "后续计量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第5章 投资性房地产·成本模式下的后续计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第5章 第3节 成本模式下的后续计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第5章 成本模式下的后续计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

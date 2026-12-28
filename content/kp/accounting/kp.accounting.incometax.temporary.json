@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.incometax.temporary",
+  "subject": "accounting",
+  "title": "暂时性差异",
+  "chapterId": "ch11-income-tax",
+  "parentId": null,
+  "order": 20,
+  "summary": "应纳税暂时性差异与可抵扣暂时性差异的形成；常见项目（折旧年限差异、资产减值、预计负债、广告费、亏损弥补等）。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "暂时性差异是指资产、负债的账面价值与其计税基础不同产生的差额。根据暂时性差异对未来期间应纳税所得额的影响，分为应纳税暂时性差异和可抵扣暂时性差异。"
+    },
+    {
+      "kind": "text",
+      "text": "应纳税暂时性差异，是指在确定未来收回资产或清偿负债期间的应纳税所得额时，将导致产生应税金额的暂时性差异；可抵扣暂时性差异，是指在确定未来收回资产或清偿负债期间的应纳税所得额时，将导致产生可抵扣金额的暂时性差异。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "暂时性差异",
+    "应纳税",
+    "可抵扣"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第11章 所得税·暂时性差异"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第11章 第2节 暂时性差异"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第11章 暂时性差异 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

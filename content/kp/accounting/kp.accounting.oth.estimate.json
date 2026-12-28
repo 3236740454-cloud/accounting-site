@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.oth.estimate",
+  "subject": "accounting",
+  "title": "会计估计及其变更",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 20,
+  "summary": "会计估计变更的含义与未来适用法；难以区分会计政策变更与会计估计变更时的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计估计，是指企业对结果不确定的交易或者事项以最近可利用的信息为基础所作的判断。会计估计变更，是指由于资产和负债的当前状况及预期经济利益和义务发生了变化，从而对资产或负债的账面价值或者资产的定期消耗金额进行调整。"
+    },
+    {
+      "kind": "text",
+      "text": "企业对会计估计变更应当采用未来适用法处理。会计估计变更仅影响变更当期的，其影响数应当在变更当期予以确认；既影响变更当期又影响未来期间的，其影响数应当在变更当期和未来期间予以确认。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "企业难以对某项变更区分为会计政策变更或会计估计变更的，应当将其作为会计估计变更处理。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "会计估计变更",
+    "未来适用法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·会计估计及其变更"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第2节 会计估计及其变更"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 会计估计及其变更 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

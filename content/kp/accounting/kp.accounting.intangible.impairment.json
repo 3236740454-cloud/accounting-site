@@ -1,0 +1,46 @@
+{
+  "id": "kp.accounting.intangible.impairment",
+  "subject": "accounting",
+  "title": "无形资产减值",
+  "chapterId": "ch04-intangible",
+  "parentId": null,
+  "order": 80,
+  "summary": "无形资产减值的迹象、可收回金额、减值损失不得转回，以及使用寿命不确定无形资产的年度减值测试。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业应当在资产负债表日判断无形资产是否存在可能发生减值的迹象。使用寿命不确定的无形资产，无论是否存在减值迹象，每年都应当进行减值测试。无形资产的可收回金额、减值损失的确认与计量，适用《企业会计准则第 8 号——资产减值》，减值损失一经确认不得转回。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "无形资产减值"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第4章 无形资产·无形资产减值"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第4章 第8节 无形资产减值"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第4章 无形资产减值 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

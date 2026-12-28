@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.choice.corporate",
+  "subject": "strategy-risk",
+  "title": "总体战略",
+  "chapterId": "ch04-choice",
+  "parentId": null,
+  "order": 10,
+  "summary": "发展战略、稳定战略与收缩战略的类型与适用条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "总体战略主要包括发展战略、稳定战略和收缩战略。发展战略强调充分利用外部环境机会、发掘和利用企业内部资源与能力以求得发展；稳定战略适用于环境相对稳定、企业资源有限或风险承受能力较低的情况；收缩战略是企业因经营不善或环境变化而采取的缩减经营范围、退出部分业务的战略。"
+    },
+    {
+      "kind": "text",
+      "text": "发展战略按内容可分为一体化战略、密集型战略和多元化战略。一体化战略包括纵向一体化（前向一体化、后向一体化）和横向一体化；密集型战略包括市场渗透、市场开发和产品开发；多元化战略包括相关多元化和非相关多元化。"
+    },
+    {
+      "kind": "text",
+      "text": "市场渗透战略是企业在现有市场上通过加大营销力度、提高市场份额来扩大现有产品销售；市场开发战略是将现有产品打入新市场；产品开发战略是改进现有产品或开发新产品以满足现有市场的需求。"
+    },
+    {
+      "kind": "text",
+      "text": "收缩战略的方式包括紧缩与集中、转向和放弃。紧缩与集中是减少投入、压缩规模、集中资源于核心业务；转向是对现有经营方向进行调整；放弃是将业务出售或关闭退出。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "总体战略",
+    "发展战略",
+    "收缩战略"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第4章 战略选择·总体战略"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第4章 第1节 总体战略"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第4章 总体战略 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

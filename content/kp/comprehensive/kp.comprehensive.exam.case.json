@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.exam.case",
+  "subject": "comprehensive",
+  "title": "案例分析的基本方法与答题步骤",
+  "chapterId": "ch01-exam",
+  "parentId": null,
+  "order": 20,
+  "summary": "阅读案例、识别问题、依据准则作出判断、组织答案的结构化方法。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "综合案例分析一般应遵循\"阅读资料—识别问题—提出依据—分析论证—得出结论\"的步骤。"
+    },
+    {
+      "kind": "text",
+      "text": "阅读案例时应关注背景信息、交易安排、时间节点、金额数据以及管理层意图，区分已知条件与需要判断的事项。"
+    },
+    {
+      "kind": "text",
+      "text": "答题时应先给出明确结论，再列示所依据的准则或法规条款，最后结合案例事实进行分析；涉及多学科的问题应分学科、分要点作答。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "案例分析",
+    "答题方法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第1章 综合阶段考试与职业能力·案例分析的基本方法与答题步骤"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第2节 案例分析的基本方法与答题步骤"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第1章 案例分析的基本方法与答题步骤 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

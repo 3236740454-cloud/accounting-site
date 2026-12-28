@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.fs.cashflowoperating",
+  "subject": "accounting",
+  "title": "经营活动产生的现金流量",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 40,
+  "summary": "经营活动现金流量的内容；将净利润调节为经营活动现金流量的调整项目。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "经营活动，是指企业投资活动和筹资活动以外的所有交易和事项。经营活动产生的现金流量主要包括销售商品、提供劳务收到的现金，收到的税费返还，购买商品、接受劳务支付的现金，支付给职工以及为职工支付的现金，支付的各项税费等。"
+    },
+    {
+      "kind": "text",
+      "text": "采用间接法将净利润调节为经营活动现金流量时，需要调整的项目包括：资产减值准备、固定资产折旧、无形资产摊销、长期待摊费用摊销、处置固定资产等的损益、财务费用、投资损益、递延所得税资产和负债的变动、存货的增减变动、经营性应收和应付项目的增减变动等。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "经营活动",
+    "间接法",
+    "现金流量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·经营活动产生的现金流量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第4节 经营活动产生的现金流量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 经营活动产生的现金流量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

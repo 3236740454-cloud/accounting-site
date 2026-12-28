@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.liabilities.employee",
+  "subject": "accounting",
+  "title": "应付职工薪酬",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 30,
+  "summary": "职工薪酬的构成（短期薪酬、离职后福利、辞退福利、其他长期职工福利）；非货币性福利的计量；辞退福利的确认。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "职工薪酬包括短期薪酬、离职后福利、辞退福利和其他长期职工福利。短期薪酬包括职工工资、奖金、津贴和补贴，职工福利费，医疗保险费、工伤保险费和生育保险费等社会保险费，住房公积金，工会经费和职工教育经费，短期带薪缺勤，短期利润分享计划，非货币性福利等。"
+    },
+    {
+      "kind": "text",
+      "text": "企业以自产产品作为非货币性福利发放给职工的，应当按该产品的公允价值和相关税费计量应付职工薪酬，并视同销售确认收入、结转成本。企业发生的辞退福利，应当在解除劳动关系时确认为负债，计入当期损益（管理费用）。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "职工薪酬",
+    "非货币性福利",
+    "辞退福利"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·应付职工薪酬"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第3节 应付职工薪酬"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 应付职工薪酬 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

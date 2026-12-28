@@ -1,0 +1,56 @@
+{
+  "id": "kp.strategy-risk.infosystem.security",
+  "subject": "strategy-risk",
+  "title": "信息安全与网络安全",
+  "chapterId": "ch08-informationsystem",
+  "parentId": null,
+  "order": 30,
+  "summary": "信息安全目标、安全控制措施与数据安全合规。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "信息安全的核心目标是保证信息的保密性、完整性和可用性（CIA），同时兼顾真实性、不可否认性等。"
+    },
+    {
+      "kind": "text",
+      "text": "信息安全控制措施包括技术措施与管理措施。技术措施如身份认证、访问控制、加密、防火墙、入侵检测、数据备份等；管理措施如安全策略、人员安全管理、安全培训、安全审计与应急预案等。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应按照有关法律法规要求履行数据安全保护义务，对重要数据实行分类分级保护，并建立数据安全风险评估与应急响应机制。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "信息安全",
+    "网络安全",
+    "数据安全"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第8章 管理信息系统·信息安全与网络安全"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第8章 第3节 信息安全与网络安全"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第8章 信息安全与网络安全 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "kp.tax.surtax",
+  "subject": "tax",
+  "title": "城市维护建设税与教育费附加",
+  "chapterId": "ch06-small-taxes",
+  "parentId": null,
+  "order": 60,
+  "summary": "城建税税率与计税依据、教育费附加和地方教育附加的征收率与计算。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "城市维护建设税的纳税人为缴纳增值税、消费税的单位和个人。纳税人所在地在市区的，税率为7%；在县城、镇的，税率为5%；不在市区、县城或者镇的，税率为1%。"
+    },
+    {
+      "kind": "text",
+      "text": "城市维护建设税以纳税人依法实际缴纳的增值税、消费税税额为计税依据。"
+    },
+    {
+      "kind": "text",
+      "text": "教育费附加征收率为3%，地方教育附加征收率为2%，均以单位和个人实际缴纳的增值税、消费税税额为计征依据。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "城市维护建设税",
+    "教育费附加"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第6章 小税种与附加税费·城市维护建设税与教育费附加"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第6章 第6节 城市维护建设税与教育费附加"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第6章 城市维护建设税与教育费附加 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

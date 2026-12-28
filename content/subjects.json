@@ -1,0 +1,32 @@
+[
+  {
+    "id": "accounting",
+    "title": "会计学",
+    "order": 1,
+    "role": "main"
+  },
+  {
+    "id": "tax",
+    "title": "税法",
+    "order": 2,
+    "role": "branch"
+  },
+  {
+    "id": "law",
+    "title": "经济法",
+    "order": 3,
+    "role": "branch"
+  },
+  {
+    "id": "strategy-risk",
+    "title": "战略与风控",
+    "order": 4,
+    "role": "branch"
+  },
+  {
+    "id": "comprehensive",
+    "title": "综合素质",
+    "order": 5,
+    "role": "system"
+  }
+]

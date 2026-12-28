@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.exam.writing",
+  "subject": "comprehensive",
+  "title": "综合阶段答题规范与时间管理",
+  "chapterId": "ch01-exam",
+  "parentId": null,
+  "order": 50,
+  "summary": "答题格式、要点化表达、分值判断与时间分配。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "综合阶段答题应做到要点清晰、层次分明、结论明确。建议采用\"结论—依据—分析\"的三段式表达，并在每个要点前标明所涉及的学科或事项。"
+    },
+    {
+      "kind": "text",
+      "text": "应根据问题分值合理分配时间，先回答把握较大的要点，避免在单一小问上耗费过多时间；对复杂计算题要写出计算过程和判断依据。"
+    },
+    {
+      "kind": "text",
+      "text": "涉及准则条文时，应准确表述关键条款的含义，例如\"企业应当在履行了合同中的履约义务，即在客户取得相关商品控制权时确认收入\"。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "答题规范",
+    "时间管理"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第1章 综合阶段考试与职业能力·综合阶段答题规范与时间管理"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第5节 综合阶段答题规范与时间管理"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第1章 综合阶段答题规范与时间管理 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

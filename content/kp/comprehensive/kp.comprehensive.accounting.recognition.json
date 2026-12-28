@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.accounting.recognition",
+  "subject": "comprehensive",
+  "title": "收入确认的综合判断",
+  "chapterId": "ch02-accounting",
+  "parentId": null,
+  "order": 10,
+  "summary": "五步法模型、控制权转移、主要责任人与代理人、可变对价与合同变更。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "收入确认采用五步法：识别与客户订立的合同；识别合同中的单项履约义务；确定交易价格；将交易价格分摊至各单项履约义务；履行各单项履约义务时确认收入。"
+    },
+    {
+      "kind": "text",
+      "text": "收入应在客户取得相关商品控制权时确认，判断控制权转移需考虑法定所有权、主要风险和报酬、客户是否接受、款项收取权利等因素。"
+    },
+    {
+      "kind": "text",
+      "text": "综合案例中常见的主要责任人/代理人判断、可变对价估计、附有销售退回条款的销售、合同变更等事项，应结合具体事实逐项分析。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "收入",
+    "五步法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第2章 会计综合应用·收入确认的综合判断"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第1节 收入确认的综合判断"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第2章 收入确认的综合判断 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

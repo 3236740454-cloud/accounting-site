@@ -1,0 +1,143 @@
+{
+  "id": "kp.accounting.basic.elements.equation",
+  "subject": "accounting",
+  "title": "会计等式",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 70,
+  "summary": "会计等式包括：资产 = 负债 + 所有者权益（基本会计等式，反映财务状况）、收入 − 费用 = 利润（动态等式，反映经营成果），以及扩展的等式 资产 = 负债 + 所有者权益 +（收入 − 费用）。它是复式记账、试算平衡和编制资产负债表的理论基础。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "基本会计等式：资产 = 负债 + 所有者权益。它反映企业在某一时点的财务状况，是复式记账法、试算平衡和编制资产负债表的理论基础，也称会计恒等式。"
+    },
+    {
+      "kind": "text",
+      "text": "动态会计等式：收入 − 费用 = 利润。它反映企业在一定期间的经营成果，是编制利润表的理论基础。"
+    },
+    {
+      "kind": "formula",
+      "latex": "资产 = 负债 + 所有者权益",
+      "text": "静态会计等式（反映某一时点的财务状况）"
+    },
+    {
+      "kind": "formula",
+      "latex": "收入 − 费用 = 利润",
+      "text": "动态会计等式（反映一定期间的经营成果）"
+    },
+    {
+      "kind": "formula",
+      "latex": "资产 = 负债 + 所有者权益 +（收入 − 费用）",
+      "text": "扩展的会计等式"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "收入增加时，可能表现为资产增加（如确认应收账款），也可能表现为负债减少（如冲减合同负债）；费用增加时，可能表现为资产减少（如支付费用），也可能表现为负债增加（如计提应付费用）。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计等式",
+    "会计恒等式"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·会计等式"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计等式 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "会计恒等式",
+    "基本会计等式",
+    "动态会计等式",
+    "资产负债等式",
+    "扩展会计等式"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "基本会计等式的内容与意义",
+      "kind": "concept",
+      "prompt": "什么是基本会计等式？它反映什么？",
+      "traps": "把动态等式当作基本会计等式，或把会计等式与会计科目混同。",
+      "difficulty": 1,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "扩展会计等式的运用",
+      "kind": "judgment",
+      "prompt": "收入增加如何影响会计等式两边？",
+      "traps": "认为收入增加必然使资产增加，忽略负债减少的情况。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "利用会计等式推算所有者权益",
+      "kind": "calc",
+      "prompt": "根据期初余额与本期收入、费用计算期末所有者权益。",
+      "traps": "把收入直接计入所有者权益而忘记扣除费用。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "资产负债表的两边",
+      "text": "某企业期末资产 800 万元，负债 300 万元，则所有者权益为 500 万元：左边资产 = 右边负债 300 + 所有者权益 500，等式成立，这正是资产负债表的编制原理。"
+    },
+    {
+      "title": "利润表的等式",
+      "text": "企业本期收入 200 万元、费用 120 万元，利润 = 80 万元；这 80 万元最终增加所有者权益，使静态等式保持平衡。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.assets",
+      "note": "等式左边的资产是基础"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.elements.transactions",
+      "note": "会计等式是分析经济业务的依据"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.balancesheet",
+      "note": "资产负债表按资产 = 负债 + 所有者权益编制"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计等式",
+      "text": "资产 = 负债 + 所有者权益是最基本的会计等式，是复式记账和编制资产负债表的理论基础。"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》第八条 会计要素",
+      "text": "会计要素包括资产、负债、所有者权益、收入、费用和利润。"
+    }
+  ]
+}

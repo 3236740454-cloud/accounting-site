@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.governance.risk",
+  "subject": "strategy-risk",
+  "title": "企业风险及其分类",
+  "chapterId": "ch06-governance",
+  "parentId": null,
+  "order": 20,
+  "summary": "风险的内涵、风险要素、企业风险分类与风险偏好。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "风险是指未来的不确定性对企业实现其目标的影响。风险具有客观性、不确定性、损失性与收益性并存等特征。"
+    },
+    {
+      "kind": "text",
+      "text": "风险由风险因素、风险事故和损失三个要素构成。风险因素是指引起或增加风险事故发生的机会或扩大损失程度的条件；风险事故是造成损失的直接原因；损失是非故意的、非计划的、非预期的经济价值的减少。"
+    },
+    {
+      "kind": "text",
+      "text": "企业风险通常分为战略风险、运营风险、财务风险、市场风险、法律合规风险等。战略风险来自战略制定与实施的不确定性；运营风险涉及业务流程、人员、系统等；财务风险包括筹资风险、投资风险、流动性风险等；市场风险包括价格、利率、汇率波动风险。"
+    },
+    {
+      "kind": "text",
+      "text": "风险偏好是企业在实现战略目标过程中愿意承受的风险数量和类型；风险容忍度是企业在具体目标上可接受的风险波动范围。企业应使风险偏好与战略目标、资本实力和风险承受能力相匹配。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "风险管理",
+    "风险分类",
+    "风险偏好"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第6章 公司治理与风险管理·企业风险及其分类"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第6章 第2节 企业风险及其分类"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第6章 企业风险及其分类 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

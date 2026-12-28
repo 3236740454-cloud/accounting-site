@@ -1,0 +1,64 @@
+{
+  "id": "kp.strategy-risk.concept.levels",
+  "subject": "strategy-risk",
+  "title": "企业战略的层次",
+  "chapterId": "ch01-strategyconcept",
+  "parentId": null,
+  "order": 20,
+  "summary": "总体战略、业务单位战略与职能战略的划分及相互关系。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业战略一般划分为三个层次：总体战略（公司战略）、业务单位战略（竞争战略）和职能战略。"
+    },
+    {
+      "kind": "text",
+      "text": "总体战略是企业最高层次的战略，主要回答企业应当在哪些业务领域经营、如何配置资源、如何管理多个业务组合等问题。总体战略的决策者通常是企业高层管理人员。"
+    },
+    {
+      "kind": "text",
+      "text": "业务单位战略是在总体战略指导下，由各业务单位制定的战略，主要解决在特定业务领域内如何建立和保持竞争优势的问题，重点是在成本领先、差异化、集中化等竞争战略之间进行选择。"
+    },
+    {
+      "kind": "text",
+      "text": "职能战略是为贯彻、实施和支持总体战略与业务单位战略而在企业特定职能管理领域制定的战略，包括市场营销、研发、生产运营、人力资源、财务等战略。职能战略由职能部门管理者制定，其作用在于提高企业资源利用效率，使企业战略得以具体落实。"
+    },
+    {
+      "kind": "text",
+      "text": "三个层次战略相互支撑：总体战略确定方向和业务组合，业务单位战略确定各业务的竞争方式，职能战略为业务竞争提供资源和能力保障。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "战略管理",
+    "战略层次",
+    "职能战略"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第1章 战略与战略管理概述·企业战略的层次"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第1章 第2节 企业战略的层次"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第1章 企业战略的层次 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

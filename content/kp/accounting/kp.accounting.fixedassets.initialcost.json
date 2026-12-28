@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.fixedassets.initialcost",
+  "subject": "accounting",
+  "title": "外购固定资产的初始计量",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 20,
+  "summary": "外购固定资产成本的构成；一笔款项购入多项资产的分配；超过正常信用期付款购入固定资产的现值计量。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "外购固定资产的成本包括购买价款、相关税费（如不可抵扣的增值税、进口关税等）、使固定资产达到预定可使用状态前所发生的可归属于该项资产的运输费、装卸费、安装费和专业人员服务费等。"
+    },
+    {
+      "kind": "text",
+      "text": "企业以一笔款项购入多项没有单独标价的固定资产，应当按照各项固定资产公允价值比例对总成本进行分配，分别确定各项固定资产的成本。购买固定资产的价款超过正常信用条件延期支付，实质上具有融资性质的，固定资产的成本以购买价款的现值为基础确定。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "固定资产成本",
+    "分期付款"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·外购固定资产的初始计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第2节 外购固定资产的初始计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 外购固定资产的初始计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

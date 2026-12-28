@@ -1,0 +1,46 @@
+{
+  "id": "kp.accounting.investmentproperty.initialcost",
+  "subject": "accounting",
+  "title": "投资性房地产的初始计量",
+  "chapterId": "ch05-investment-property",
+  "parentId": null,
+  "order": 20,
+  "summary": "外购、自行建造、其他方式取得的投资性房地产成本的确定。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "外购投资性房地产的成本，包括购买价款、相关税费和可直接归属于该资产的其他支出。自行建造投资性房地产的成本，由建造该项资产达到预定可使用状态前所发生的必要支出构成。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "初始计量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第5章 投资性房地产·投资性房地产的初始计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第5章 第2节 投资性房地产的初始计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第5章 投资性房地产的初始计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

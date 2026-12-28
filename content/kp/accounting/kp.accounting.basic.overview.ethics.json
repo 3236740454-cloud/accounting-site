@@ -1,0 +1,129 @@
+{
+  "id": "kp.accounting.basic.overview.ethics",
+  "subject": "accounting",
+  "title": "会计职业道德",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 80,
+  "summary": "会计职业道德包括爱岗敬业、诚实守信、廉洁自律、客观公正、坚持准则、提高技能、参与管理和强化服务等内容。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计职业道德主要包括：爱岗敬业、诚实守信、廉洁自律、客观公正、坚持准则、提高技能、参与管理、强化服务。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "规范",
+        "核心要求"
+      ],
+      "rows": [
+        [
+          "诚实守信",
+          "实事求是，不弄虚作假"
+        ],
+        [
+          "客观公正",
+          "以事实为依据，不受利益干扰"
+        ],
+        [
+          "坚持准则",
+          "按会计准则和制度办事，敢于抵制违规行为"
+        ],
+        [
+          "廉洁自律",
+          "公私分明，不利用职务之便谋取私利"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "「坚持准则」要求会计人员在会计处理中严格按准则和制度办事，对违法违规事项应当拒绝办理或按职权予以纠正。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "会计职业道德"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计职业道德"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计职业道德 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.overview.ethics",
+  "aliases": [
+    "会计职业道德",
+    "诚实守信",
+    "客观公正",
+    "坚持准则"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "职业道德内容辨析",
+      "kind": "concept",
+      "prompt": "下列各项中属于会计职业道德内容的是？",
+      "traps": "把会计准则条文当作职业道德内容。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "职业道德案例分析",
+      "kind": "case",
+      "prompt": "会计人员拒绝按领导要求虚构收入，体现什么要求？",
+      "traps": "误判为「服从管理」。",
+      "difficulty": 2,
+      "frequency": "high"
+    }
+  ],
+  "examples": [
+    {
+      "title": "拒绝做假账",
+      "text": "公司负责人要求会计把不合格的收入提前入账，会计人员坚持准则、拒绝调整，体现坚持准则、客观公正的职业道德。"
+    },
+    {
+      "title": "保守商业秘密",
+      "text": "会计人员不得向无关人员泄露公司的成本、客户名单等商业秘密，体现诚实守信与保密要求。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.overview.regulation",
+      "note": "会计准则属于技术规范，职业道德属于行为规范"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.objectives",
+      "note": "受托责任与职业道德"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计职业道德",
+      "text": "会计人员应当遵守爱岗敬业、诚实守信、廉洁自律、客观公正、坚持准则、提高技能、参与管理和强化服务等职业道德要求。"
+    }
+  ]
+}

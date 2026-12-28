@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.tax.vat",
+  "subject": "comprehensive",
+  "title": "增值税综合应用",
+  "chapterId": "ch04-tax",
+  "parentId": null,
+  "order": 10,
+  "summary": "一般计税方法、销项税额、进项税额、视同销售与纳税义务发生时间。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "增值税一般计税方法下，应纳税额=当期销项税额−当期进项税额。销项税额=销售额×税率，销售额为纳税人发生应税销售行为收取的全部价款和价外费用，但不包括收取的销项税额。"
+    },
+    {
+      "kind": "text",
+      "text": "进项税额准予从销项税额中抵扣，但用于简易计税方法计税项目、免征增值税项目、集体福利或者个人消费的购进货物、劳务、服务、无形资产和不动产，其进项税额不得抵扣。"
+    },
+    {
+      "kind": "text",
+      "text": "综合案例常结合非货币性资产交换、视同销售、混合销售、兼营等业务考查增值税处理，需要区分业务性质并正确确定销售额。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "增值税",
+    "销项税"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第4章 税法综合应用·增值税综合应用"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第4章 第1节 增值税综合应用"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第4章 增值税综合应用 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

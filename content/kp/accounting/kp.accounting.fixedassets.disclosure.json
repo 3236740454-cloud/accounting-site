@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.fixedassets.disclosure",
+  "subject": "accounting",
+  "title": "固定资产的列报与披露",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 100,
+  "summary": "资产负债表「固定资产」项目的填列（扣除累计折旧与减值准备）、「固定资产清理」的列示，以及附注披露内容。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产负债表中的「固定资产」项目，应当根据「固定资产」科目的期末余额，减去「累计折旧」和「固定资产减值准备」科目期末余额后的金额填列。"
+    },
+    {
+      "kind": "text",
+      "text": "附注中应当披露固定资产的确认条件、分类、计量基础和折旧方法，各类固定资产的使用寿命、预计净残值和折旧率，以及减值准备累计金额等信息。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "固定资产列报",
+    "报表披露"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·固定资产的列报与披露"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第10节 固定资产的列报与披露"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 固定资产的列报与披露 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

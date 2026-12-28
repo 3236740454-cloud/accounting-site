@@ -1,0 +1,65 @@
+{
+  "id": "kp.strategy-risk.choice.business",
+  "subject": "strategy-risk",
+  "title": "业务单位战略与竞争战略",
+  "chapterId": "ch04-choice",
+  "parentId": null,
+  "order": 20,
+  "summary": "成本领先、差异化、集中化战略及战略钟；蓝海战略。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "波特提出三种基本竞争战略：成本领先战略、差异化战略和集中化战略。成本领先战略的核心是以低于竞争对手的成本提供可接受的产品或服务；差异化战略的核心是提供独特的产品或服务以获取溢价；集中化战略聚焦于特定细分市场，可分为集中成本领先和集中差异化。"
+    },
+    {
+      "kind": "text",
+      "text": "成本领先战略适用于市场需求价格弹性较高、产品标准化程度高、差异化途径较少的产业。差异化战略适用于客户需求多样化、产品差异可被客户感知并愿意支付溢价的产业。"
+    },
+    {
+      "kind": "text",
+      "text": "集中化战略适用于资源有限、无法在广泛市场展开竞争的企业，或细分市场具有特殊需求且竞争相对缓和的产业。"
+    },
+    {
+      "kind": "text",
+      "text": "鲍曼的战略钟从\"价格\"与\"感知价值\"两个维度将竞争战略分为：低价低值、低价、混合、差异化、集中差异化等路径；企业应避免陷入既无成本优势又无差异化的\"夹在中间\"状态。"
+    },
+    {
+      "kind": "text",
+      "text": "蓝海战略强调通过价值创新开创无人争夺的新市场空间，同时追求差异化与低成本，通过剔除、减少、增加、创造四步行动框架重塑产业边界。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "竞争战略",
+    "成本领先",
+    "差异化",
+    "集中化"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第4章 战略选择·业务单位战略与竞争战略"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第4章 第2节 业务单位战略与竞争战略"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第4章 业务单位战略与竞争战略 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "kp.accounting.basic.overview.concept",
+  "subject": "accounting",
+  "title": "会计的概念与职能",
+  "chapterId": "bch01-overview",
+  "parentId": null,
+  "order": 10,
+  "summary": "会计以货币为主要计量单位，对单位经济活动进行核算和监督；基本职能是核算与监督，拓展职能包括预测经济前景、参与经济决策、评价经营业绩等。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计是以货币为主要计量单位，运用专门的方法，对单位的经济活动进行全面、连续、系统的核算和监督，并在此基础上参与预测、决策、控制和分析的一种经济管理活动。"
+    },
+    {
+      "kind": "text",
+      "text": "会计的职能包括基本职能和拓展职能。基本职能是核算职能（确认、计量、记录、报告）与监督职能；拓展职能包括预测经济前景、参与经济决策、评价经营业绩等。核算职能是会计最基本的职能。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "核算与监督相辅相成：核算是监督的基础，监督是核算质量的保障。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "职能",
+        "内容要点"
+      ],
+      "rows": [
+        [
+          "核算",
+          "确认、计量、记录和报告；具有全面性、连续性和系统性"
+        ],
+        [
+          "监督",
+          "审查经济活动的真实性、合法性、合理性"
+        ],
+        [
+          "拓展职能",
+          "预测经济前景、参与经济决策、评价经营业绩等"
+        ]
+      ]
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "会计概念",
+    "会计职能"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计概述·会计的概念与职能"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计的概念与职能 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "会计定义",
+    "会计职能",
+    "会计核算",
+    "会计监督"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "会计基本职能辨析",
+      "kind": "concept",
+      "prompt": "会计的最基本职能是什么？",
+      "traps": "把监督职能或拓展职能当成最基本职能。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "会计核算的特点判断",
+      "kind": "judgment",
+      "prompt": "会计核算具有全面性、连续性和系统性。",
+      "traps": "把连续性、系统性与完整性混为一谈。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "会计的计量单位",
+      "kind": "concept",
+      "prompt": "会计以什么为主要的计量单位？",
+      "traps": "误把实物计量、劳动计量当作主要计量单位。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "小店的赊销记录",
+      "text": "小卖部给邻居赊账 500 元，虽然当天没收到现金，但店主记下「应收 500 元」并核对欠款是否真实——记与查，正是会计的核算与监督职能。"
+    },
+    {
+      "title": "企业年度预算",
+      "text": "公司财务在编制下年预算时，根据历史销售数据预测收入与费用，为是否上线新产品提供依据，体现会计的预测与参与决策职能。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.overview.methods",
+      "note": "会计概念 → 会计核算方法"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.assumptions",
+      "note": "学习会计假设前先理解会计是什么"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第1章 会计的概念与职能",
+      "text": "会计是以货币为主要计量单位，对单位的经济活动进行核算和监督的一种经济管理活动。"
+    }
+  ]
+}

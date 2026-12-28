@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internalcontrol.framework",
+  "subject": "strategy-risk",
+  "title": "内部控制框架与要素",
+  "chapterId": "ch07-internalcontrol",
+  "parentId": null,
+  "order": 10,
+  "summary": "内部控制的定义、目标、五大要素与内部控制原则。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "内部控制是由企业董事会、监事会、经理层和全体员工实施的、旨在实现控制目标的过程。内部控制的目标包括合理保证企业经营管理合法合规、资产安全、财务报告及相关信息真实完整，提高经营效率和效果，促进企业实现发展战略。"
+    },
+    {
+      "kind": "text",
+      "text": "COSO内部控制框架将内部控制要素分为五类：内部环境、风险评估、控制活动、信息与沟通、内部监督。内部环境是实施内部控制的基础，包括治理结构、机构设置及权责分配、内部审计、人力资源政策、企业文化等。"
+    },
+    {
+      "kind": "text",
+      "text": "我国《企业内部控制基本规范》同样确立了上述五要素框架。内部控制应当遵循全面性原则、重要性原则、制衡性原则、适应性原则和成本效益原则。"
+    },
+    {
+      "kind": "text",
+      "text": "内部控制只能为控制目标的实现提供合理保证，而非绝对保证。内部控制存在固有局限，如人为错误、串通舞弊、管理层凌驾于内部控制之上以及成本效益考虑等。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "内部控制",
+    "COSO",
+    "控制要素"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第7章 内部控制·内部控制框架与要素"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第7章 第1节 内部控制框架与要素"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第7章 内部控制框架与要素 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

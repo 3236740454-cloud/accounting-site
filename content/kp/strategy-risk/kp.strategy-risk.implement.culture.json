@@ -1,0 +1,56 @@
+{
+  "id": "kp.strategy-risk.implement.culture",
+  "subject": "strategy-risk",
+  "title": "战略实施中的企业文化管理",
+  "chapterId": "ch05-implementation",
+  "parentId": null,
+  "order": 20,
+  "summary": "文化与战略的匹配、文化变革的路径与领导作用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "战略实施需要企业文化的支持。当企业文化与战略相匹配时，文化能够促进战略实施；当文化滞后于战略时，文化可能成为战略实施的阻力。"
+    },
+    {
+      "kind": "text",
+      "text": "文化变革是一个长期过程，需要高层管理者率先垂范、持续沟通、调整制度与激励机制，并通过树立典型和仪式强化新的价值观。"
+    },
+    {
+      "kind": "text",
+      "text": "领导者在战略实施中承担愿景塑造、资源协调、激励员工和推动变革等职责。变革型领导通过激发员工的高层次需求、塑造共同愿景来推动组织变革。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "文化变革",
+    "战略实施",
+    "领导"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第5章 战略实施·战略实施中的企业文化管理"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第5章 第2节 战略实施中的企业文化管理"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第5章 战略实施中的企业文化管理 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

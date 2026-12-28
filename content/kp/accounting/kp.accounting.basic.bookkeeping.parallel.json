@@ -1,0 +1,154 @@
+{
+  "id": "kp.accounting.basic.bookkeeping.parallel",
+  "subject": "accounting",
+  "title": "总分类账户与明细分类账户的平行登记",
+  "chapterId": "bch04-bookkeeping",
+  "parentId": null,
+  "order": 60,
+  "summary": "总分类账户对明细分类账户起统驭作用，明细分类账户对总分类账户起补充说明作用。平行登记要求依据相同、方向相同、期间相同、金额相等，登记后总账余额等于所属明细账余额之和。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "总分类账户是总括核算的账户，明细分类账户是详细核算的账户。总分类账户对其所属明细分类账户起统驭和控制作用，明细分类账户对总分类账户起补充说明作用，两者登记的内容相同、依据相同。"
+    },
+    {
+      "kind": "text",
+      "text": "平行登记是指对所发生的每项经济业务，都要以会计凭证为依据，一方面记入有关总分类账户，另一方面记入该总分类账户所属的有关明细分类账户。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "平行登记要点",
+        "含义"
+      ],
+      "rows": [
+        [
+          "依据相同",
+          "总分类账户与明细分类账户都依据同一会计凭证登记"
+        ],
+        [
+          "方向相同",
+          "总分类账户记借方，所属明细分类账户也记借方；总分类账户记贷方，明细账也记贷方"
+        ],
+        [
+          "期间相同",
+          "在同一会计期间记入总分类账户和明细分类账户，不要求同一天"
+        ],
+        [
+          "金额相等",
+          "记入总分类账户的金额与记入其所属各明细分类账户的金额合计相等"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "总分类账户本期发生额 = 其所属明细分类账户本期发生额合计",
+      "text": "总分类账户期末余额 = 其所属明细分类账户期末余额合计"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "平行登记是「同一会计期间」，不是「同一天」；总账与明细账出现差异时，应查明原因按错账更正方法处理，不得直接涂改。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "平行登记",
+    "总分类账户",
+    "明细分类账户"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账·总分类账户与明细分类账户的平行登记"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·总分类账户与明细分类账户的平行登记 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "平行登记",
+    "总账与明细账",
+    "平行登记要点",
+    "统驭关系"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "平行登记的要点",
+      "kind": "concept",
+      "prompt": "总分类账户与明细分类账户平行登记的要点有哪些？",
+      "traps": "把「同一会计期间」误记为「同一天」。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "总账与明细账的核对",
+      "kind": "calc",
+      "prompt": "根据明细账余额合计与总账余额比较并作出判断。",
+      "traps": "发现差异后直接改总账，而不是查明原因。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "总账与明细账的关系",
+      "kind": "judgment",
+      "prompt": "总分类账户与明细分类账户谁统驭谁？",
+      "traps": "颠倒统驭与补充说明关系。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "原材料总账与明细账",
+      "text": "企业购入甲材料 30 000 元、乙材料 15 000 元，以银行存款支付。登记「原材料」总账借方 45 000 元，同时在「甲材料」「乙材料」明细账借方分别登记 30 000 元和 15 000 元，总账余额等于所属明细账余额之和。"
+    },
+    {
+      "title": "总账与明细账不符",
+      "text": "「原材料」总账期末借方余额 50 000 元，所属明细账「甲材料」30 000 元、「乙材料」15 000 元，合计 45 000 元，差额 5 000 元应按错账更正方法查明纠正，不能直接更改总账。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "总分类账户与明细分类账户的分类"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.bookkeeping.rules",
+      "note": "平行登记同样遵循借贷记账法"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.books.reconciliation",
+      "note": "平行登记的结果是账账核对的基础"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 总分类账户与明细分类账户的平行登记",
+      "text": "平行登记是对每项经济业务，以会计凭证为依据，同时记入总分类账户及其所属明细分类账户。"
+    }
+  ]
+}

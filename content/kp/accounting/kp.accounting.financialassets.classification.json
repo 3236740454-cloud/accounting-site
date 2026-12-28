@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.financialassets.classification",
+  "subject": "accounting",
+  "title": "金融资产的分类",
+  "chapterId": "ch06-financial-assets",
+  "parentId": null,
+  "order": 10,
+  "summary": "基于业务模式和合同现金流量特征的三分类：摊余成本、以公允价值计量且其变动计入其他综合收益、以公允价值计量且其变动计入当期损益。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业应当根据其管理金融资产的业务模式和金融资产的合同现金流量特征，将金融资产划分为以下三类：（一）以摊余成本计量的金融资产；（二）以公允价值计量且其变动计入其他综合收益的金融资产；（三）以公允价值计量且其变动计入当期损益的金融资产。"
+    },
+    {
+      "kind": "text",
+      "text": "业务模式包括以收取合同现金流量为目标、以收取合同现金流量和出售金融资产为目标、其他业务模式。合同现金流量特征要求合同现金流量仅为对本金和以未偿付本金金额为基础的利息的支付（SPPI 特征）。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "权益工具投资通常分类为以公允价值计量且其变动计入当期损益的金融资产；只有非交易性权益工具投资可以不可撤销地指定为以公允价值计量且其变动计入其他综合收益的金融资产。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "金融资产分类",
+    "业务模式",
+    "SPPI"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第6章 金融资产·金融资产的分类"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第1节 金融资产的分类"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第6章 金融资产的分类 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

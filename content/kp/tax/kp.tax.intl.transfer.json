@@ -1,0 +1,60 @@
+{
+  "id": "kp.tax.intl.transfer",
+  "subject": "tax",
+  "title": "转让定价与反避税",
+  "chapterId": "ch10-international",
+  "parentId": null,
+  "order": 30,
+  "summary": "独立交易原则、资本弱化、受控外国企业与预约定价安排。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业与其关联方之间的业务往来，不符合独立交易原则而减少企业或者其关联方应纳税收入或者所得额的，税务机关有权按照合理方法调整。"
+    },
+    {
+      "kind": "text",
+      "text": "资本弱化：企业从其关联方接受的债权性投资与权益性投资的比例超过规定标准（金融企业为5:1，其他企业为2:1）而发生的利息支出，不得在计算应纳税所得额时扣除。"
+    },
+    {
+      "kind": "text",
+      "text": "受控外国企业：由居民企业，或者由居民企业和中国居民控制的设立在实际税负明显低于我国企业所得税税率水平的国家（地区）的企业，并非由于合理的经营需要而对利润不作分配或者减少分配的，上述利润中应归属于该居民企业的部分，应当计入该居民企业的当期收入。"
+    },
+    {
+      "kind": "text",
+      "text": "预约定价安排是企业与税务机关就未来年度关联交易的定价原则和计算方法所达成的协议，包括单边、双边和多边预约定价安排。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "国际税收",
+    "转让定价",
+    "反避税"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第10章 国际税收·转让定价与反避税"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第10章 第3节 转让定价与反避税"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第10章 转让定价与反避税 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "kp.accounting.basic.books.reconciliation",
+  "subject": "accounting",
+  "title": "对账与结账",
+  "chapterId": "bch07-books",
+  "parentId": null,
+  "order": 40,
+  "summary": "对账是核对账簿记录，保证账证相符、账账相符、账实相符。账证核对是账簿记录与会计凭证核对；账账核对包括总账各账户核对、总账与明细账核对、总账与日记账核对等；账实核对包括现金、银行存款、财产物资和往来款项的核对。结账是在期末结出各账户本期发生额和期末余额，月结、季结划单红线，年结划双红线。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "对账就是核对账目，是为了保证账簿记录真实、完整、准确，做到账证相符、账账相符、账实相符。对账包括账证核对、账账核对和账实核对。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "对账类别",
+        "主要内容"
+      ],
+      "rows": [
+        [
+          "账证核对",
+          "账簿记录与会计凭证（记账凭证及所附原始凭证）核对"
+        ],
+        [
+          "账账核对",
+          "总账各账户期末余额试算平衡；总账与所属明细账核对；总账与日记账核对；明细账与备查账簿核对"
+        ],
+        [
+          "账实核对",
+          "库存现金日记账余额与库存现金实存数核对；银行存款日记账与银行对账单核对；财产物资明细账与实物核对；债权债务明细账与对方单位核对"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "结账是在把一定时期内发生的全部经济业务登记入账的基础上，计算并记录本期发生额和期末余额。结账分为月结、季结和年结。结账前应将本期发生的经济业务全部登记入账，进行必要的账项调整和对账，然后结出各账户的本期发生额和期末余额。"
+    },
+    {
+      "kind": "text",
+      "text": "结账的划线规则：需要结出当月发生额的，在摘要栏注明“本月合计”，并在下面通栏划单红线；需要结出本年累计发生额的，在摘要栏注明“本年累计”，并在下面通栏划单红线；12 月末的“本年累计”即全年累计发生额，全年累计发生额下划双红线。年度终了结账时，应结出所有总账账户的全年发生额和年末余额，并结转下年。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "银行存款余额调节表只是核对银行存款账实是否相符的工具，不能作为调整银行存款日记账账簿记录的依据；未达账项应待收到有关凭证后再进行账务处理。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "对账与结账不同：对账是核对账簿记录，结账是结算本期发生额和期末余额。结账前应进行对账，对账是结账的前提之一。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "对账",
+    "结账"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 会计账簿·对账与结账"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·对账与结账 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "对账",
+    "账证核对",
+    "账账核对",
+    "账实核对",
+    "结账"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "对账内容归类",
+      "kind": "concept",
+      "prompt": "账证核对、账账核对、账实核对各自包括哪些内容？",
+      "traps": "把银行存款对账单核对误归为账账核对。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "结账划线规则",
+      "kind": "judgment",
+      "prompt": "月结、季结与年结的划线有什么不同？",
+      "traps": "把月结划双红线或年结划单红线。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "结账前的准备工作",
+      "kind": "case",
+      "prompt": "结账前应完成哪些工作？",
+      "traps": "在结账前就编制下期报表或提前登记下期业务。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "银行存款的账实核对",
+      "text": "月末将银行存款日记账与银行对账单逐笔核对，对未达账项编制银行存款余额调节表，核对相符后，未达账项待收到有关凭证时再入账。"
+    },
+    {
+      "title": "总账与明细账的月结核对",
+      "text": "月末结出总分类账各账户余额，与所属明细分类账余额之和核对，二者相等才说明账账相符。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.books.types",
+      "note": "各类账簿的记录是对账的对象"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.books.correction",
+      "note": "对账发现错账 → 错账更正方法"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.inventorycheck.cash",
+      "note": "库存现金的清查与现金日记账核对"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.inventorycheck.bank",
+      "note": "银行存款的清查与银行存款余额调节表"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 对账",
+      "text": "对账就是核对账目，主要包括账证核对、账账核对和账实核对。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第7章 结账",
+      "text": "结账是在把一定时期内发生的全部经济业务登记入账的基础上，计算并记录本期发生额和期末余额。"
+    }
+  ]
+}

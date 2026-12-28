@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.inventory.initialcost",
+  "subject": "accounting",
+  "title": "存货的初始计量",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 20,
+  "summary": "外购、加工、投资者投入等不同来源存货成本的构成，以及不应计入存货成本的费用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "外购存货的成本包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用。加工取得的存货成本包括采购成本、加工成本和其他成本。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "非正常消耗的直接材料、直接人工和制造费用，以及采购入库后发生的仓储费用（生产过程中为达到下一生产阶段所必需的仓储费用除外），不计入存货成本，应计入当期损益。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "存货成本",
+    "采购成本"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·存货的初始计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第2节 存货的初始计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 存货的初始计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

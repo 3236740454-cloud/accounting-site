@@ -1,0 +1,176 @@
+{
+  "id": "kp.accounting.basic.bookkeeping.debit",
+  "subject": "accounting",
+  "title": "借贷记账法下账户结构",
+  "chapterId": "bch04-bookkeeping",
+  "parentId": null,
+  "order": 20,
+  "summary": "借贷记账法以「借」「贷」为记账符号。资产类、成本类、费用类账户借方登记增加、贷方登记减少；负债类、所有者权益类、收入类账户贷方登记增加、借方登记减少。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "借贷记账法是以「借」「贷」作为记账符号的复式记账方法。所有账户的基本结构都分为借方和贷方两方，哪一方登记增加、哪一方登记减少，取决于账户的性质和经济内容。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "账户类别",
+        "借方",
+        "贷方",
+        "余额方向"
+      ],
+      "rows": [
+        [
+          "资产类",
+          "增加",
+          "减少",
+          "一般在借方"
+        ],
+        [
+          "成本类",
+          "增加",
+          "减少（转出）",
+          "一般在借方"
+        ],
+        [
+          "费用类",
+          "增加",
+          "减少（结转）",
+          "期末结转后一般无余额"
+        ],
+        [
+          "负债类",
+          "减少",
+          "增加",
+          "一般在贷方"
+        ],
+        [
+          "所有者权益类",
+          "减少",
+          "增加",
+          "一般在贷方"
+        ],
+        [
+          "收入类",
+          "减少（结转）",
+          "增加",
+          "期末结转后一般无余额"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "资产类期末借方余额 = 期初借方余额 + 本期借方发生额 − 本期贷方发生额",
+      "text": "负债及所有者权益类期末贷方余额 = 期初贷方余额 + 本期贷方发生额 − 本期借方发生额"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "费用类账户与资产类账户结构相同（借方记增加），收入类账户与负债类账户结构相似（贷方记增加）；损益类账户期末结转至「本年利润」后无余额。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "「借」「贷」只是记账符号，不具有「借出、贷入」的字面含义；借方不一定表示增加，贷方也不一定表示减少。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "借贷记账法",
+    "账户结构"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账·借贷记账法下账户结构"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·借贷记账法下账户结构 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "借贷记账法",
+    "借方",
+    "贷方",
+    "账户结构"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "各类账户借贷方向辨析",
+      "kind": "concept",
+      "prompt": "资产类、负债类账户的借方和贷方分别登记什么？",
+      "traps": "把收入类账户与费用类账户的结构混淆。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "账户期末余额计算",
+      "kind": "calc",
+      "prompt": "根据期初余额和本期借贷方发生额计算期末余额及方向。",
+      "traps": "将贷方登记的减少额误加。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "损益类账户期末结转",
+      "kind": "judgment",
+      "prompt": "收入类、费用类账户期末结转后是否有余额？",
+      "traps": "误认为收入类账户有贷方余额。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "银行存款账户期末余额",
+      "text": "「银行存款」期初借方余额 100 000 元，本期借方发生额 50 000 元、贷方发生额 30 000 元，期末借方余额 = 100 000 + 50 000 − 30 000 = 120 000 元。"
+    },
+    {
+      "title": "应付账款账户期末余额",
+      "text": "「应付账款」期初贷方余额 20 000 元，本期贷方发生额 15 000 元、借方发生额 10 000 元，期末贷方余额 = 20 000 + 15 000 − 10 000 = 25 000 元。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "账户的基本结构是理解借贷方向的前提"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.bookkeeping.principle",
+      "note": "复式记账原理 → 借贷记账法"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.bookkeeping.rules",
+      "note": "账户结构 → 记账规则"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 借贷记账法下账户结构",
+      "text": "借贷记账法以「借」「贷」为记账符号；资产类账户借方登记增加，贷方登记减少，余额一般在借方。"
+    }
+  ]
+}

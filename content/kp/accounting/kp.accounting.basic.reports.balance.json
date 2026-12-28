@@ -1,0 +1,172 @@
+{
+  "id": "kp.accounting.basic.reports.balance",
+  "subject": "accounting",
+  "title": "资产负债表的结构与编制",
+  "chapterId": "bch10-statements",
+  "parentId": null,
+  "order": 20,
+  "summary": "资产负债表是反映企业某一特定日期财务状况的静态报表，我国企业采用账户式结构，左方列示资产、右方列示负债和所有者权益，依据「资产＝负债＋所有者权益」编制。各项目期末余额根据总账科目余额、明细科目余额分析计算填列，并扣除相应备抵科目。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产负债表是反映企业在某一特定日期财务状况的静态报表，依据「资产＝负债＋所有者权益」这一会计等式编制。我国企业采用账户式格式：左方列示资产，右方自上而下列示负债和所有者权益。"
+    },
+    {
+      "kind": "text",
+      "text": "资产按流动性（变现能力）排列，分为流动资产和非流动资产；负债按偿还期限排列，分为流动负债和非流动负债；所有者权益按实收资本（或股本）、其他权益工具、资本公积、其他综合收益、盈余公积、未分配利润等顺序排列。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "填列方法",
+        "适用项目举例"
+      ],
+      "rows": [
+        [
+          "根据总账科目余额直接填列",
+          "短期借款、实收资本、资本公积、盈余公积"
+        ],
+        [
+          "根据几个总账科目余额计算填列",
+          "货币资金＝库存现金＋银行存款＋其他货币资金"
+        ],
+        [
+          "根据明细科目余额分析计算填列",
+          "应收账款＝「应收账款」明细借方余额＋「预收账款」明细借方余额－坏账准备"
+        ],
+        [
+          "根据总账科目和明细科目余额分析计算填列",
+          "长期借款扣除一年内到期的部分，其余额填入「长期借款」项目"
+        ],
+        [
+          "按科目余额减去备抵科目余额后的净额填列",
+          "固定资产＝固定资产原价－累计折旧－固定资产减值准备"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "资产 = 负债 + 所有者权益",
+      "text": "资产负债表的基本平衡关系（会计等式）"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "「应收账款」项目不能直接抄「应收账款」总账余额：应将「应收账款」「预收账款」明细科目的借方余额合计，再减去相应计提的坏账准备。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "资产负债表日，一年内到期的长期借款应当重分类为「一年内到期的非流动负债」，不得继续留在「长期借款」项目列示。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "资产负债表",
+    "账户式报表",
+    "报表项目填列"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表·资产负债表的结构与编制"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·资产负债表的结构与编制 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.fs.balancesheet",
+  "aliases": [
+    "资产负债表",
+    "账户式资产负债表",
+    "财务状况表",
+    "静态报表",
+    "资产负债表编制"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "资产负债表的结构与排列顺序",
+      "kind": "concept",
+      "prompt": "资产负债表采用什么格式？左右两方分别列示什么？资产、负债各按什么顺序排列？",
+      "traps": "把账户式与报告式混淆，或将负债列在左方。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "资产负债表项目的填列计算",
+      "kind": "calc",
+      "prompt": "根据总账、明细账余额计算货币资金、应收账款、存货、固定资产等项目的金额。",
+      "traps": "漏加其他货币资金、未按明细账借贷方调整、未扣除坏账准备与累计折旧等备抵科目。",
+      "difficulty": 3,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "一年内到期的长期借款的重分类",
+      "kind": "judgment",
+      "prompt": "判断：一年内到期的长期借款应重分类为「一年内到期的非流动负债」列示。",
+      "traps": "把一年内到期的长期借款继续留在「长期借款」项目。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "货币资金项目的填列",
+      "text": "某企业期末库存现金2 000元、银行存款380 000元、其他货币资金18 000元，则「货币资金」项目应填列2 000＋380 000＋18 000＝400 000元。应收票据、应收账款等其他项目单独列示，不计入货币资金。",
+      "sourceId": "src.textbook-basic-accounting"
+    },
+    {
+      "title": "一年内到期的长期借款的重分类",
+      "text": "某企业年末「长期借款」科目余额1 000 000元，其中200 000元将于一年内到期，则应在「一年内到期的非流动负债」项目列示200 000元，「长期借款」项目列示800 000元。",
+      "sourceId": "src.textbook-basic-accounting"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.reports.overview",
+      "note": "先了解财务报表体系，再看第一张报表"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.reports.income",
+      "note": "静态报表之后转入动态报表——利润表"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.balancesheet",
+      "note": "CPA 会计「资产负债表」章节的完整展开"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.reports.income",
+      "note": "资产负债表是时点报表，利润表是时期报表"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 资产负债表的结构与编制",
+      "text": "资产负债表是反映企业某一特定日期财务状况的静态报表，我国企业采用账户式结构。"
+    }
+  ]
+}

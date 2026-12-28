@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.fixedassets.disposal",
+  "subject": "accounting",
+  "title": "固定资产的处置",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 70,
+  "summary": "固定资产出售、转让、报废、毁损的会计处理；「固定资产清理」科目的运用；处置损益的归属。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业出售、转让、报废固定资产或发生固定资产毁损，应当将处置收入扣除账面价值和相关税费后的金额计入当期损益。固定资产的账面价值是固定资产成本扣减累计折旧和累计减值准备后的金额。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "出售、转让固定资产产生的利得或损失计入「资产处置损益」；固定资产报废、毁损产生的净损失计入「营业外支出」。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "固定资产处置",
+    "固定资产清理"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·固定资产的处置"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第7节 固定资产的处置"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 固定资产的处置 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

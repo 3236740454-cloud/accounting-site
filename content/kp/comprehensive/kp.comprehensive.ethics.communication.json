@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.ethics.communication",
+  "subject": "comprehensive",
+  "title": "沟通、团队协作与职业能力",
+  "chapterId": "ch08-ethics",
+  "parentId": null,
+  "order": 40,
+  "summary": "与客户、管理层和治理层的沟通，团队协作与职业技能。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "有效的沟通是注册会计师职业能力的重要组成部分，包括与客户、管理层、治理层以及监管机构的沟通。"
+    },
+    {
+      "kind": "text",
+      "text": "在综合案例中，需要根据沟通对象选择恰当的方式，清晰表达专业意见，并对可能存在的问题提出建设性建议。"
+    },
+    {
+      "kind": "text",
+      "text": "团队协作要求明确分工、相互配合、及时沟通；职业能力还包括分析问题、解决问题、职业判断和终身学习的能力。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "沟通",
+    "职业技能"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第8章 职业道德与职业能力·沟通、团队协作与职业能力"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第4节 沟通、团队协作与职业能力"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第8章 沟通、团队协作与职业能力 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

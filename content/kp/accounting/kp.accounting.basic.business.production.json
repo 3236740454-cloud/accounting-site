@@ -1,0 +1,154 @@
+{
+  "id": "kp.accounting.basic.business.production",
+  "subject": "accounting",
+  "title": "生产过程业务的核算",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 30,
+  "summary": "生产过程核算归集生产费用、分配制造费用并计算完工产品成本：直接材料、直接人工计入「生产成本」，车间一般耗用先归集到「制造费用」再分配，完工产品转入「库存商品」。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "生产过程核算的内容是：归集生产产品发生的各项费用，分配制造费用，计算完工产品总成本和单位成本。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "费用内容",
+        "借记账户"
+      ],
+      "rows": [
+        [
+          "生产产品直接耗用的原材料",
+          "生产成本——基本生产成本"
+        ],
+        [
+          "生产工人工资",
+          "生产成本——基本生产成本"
+        ],
+        [
+          "车间管理人员工资、车间一般耗用材料、车间固定资产折旧",
+          "制造费用"
+        ],
+        [
+          "厂部管理人员工资、厂部固定资产折旧、行政管理性支出",
+          "管理费用"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "制造费用分配率 = 制造费用总额 ÷ 分配标准合计（如生产工时合计）",
+      "text": "某产品应负担的制造费用 = 该产品分配标准 × 制造费用分配率"
+    },
+    {
+      "kind": "text",
+      "text": "月末将归集的制造费用按一定标准分配计入各产品生产成本；产品完工验收入库时，按完工产品生产成本借记「库存商品」、贷记「生产成本」。完工产品成本 = 期初在产品成本 + 本期生产费用 − 期末在产品成本（基础会计通常假设期末无在产品时，本期归集的全部生产费用即完工产品总成本）。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "车间管理人员工资、车间设备折旧等车间间接费用先计入「制造费用」，再分配转入「生产成本」；厂部管理部门发生的费用计入「管理费用」，不计入产品成本。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "生产成本",
+    "制造费用",
+    "完工产品"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·生产过程业务的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·生产过程业务的核算 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "生产过程",
+    "生产成本",
+    "制造费用",
+    "完工产品成本"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "生产费用的归集",
+      "kind": "entry",
+      "prompt": "领用材料、计提工资、计提折旧的会计分录。",
+      "traps": "把厂部管理人员工资计入制造费用或生产成本。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "制造费用的分配",
+      "kind": "calc",
+      "prompt": "按生产工时分配制造费用并编制分配及结转分录。",
+      "traps": "分配率计算错误或漏算某产品工时。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "费用归属判断",
+      "kind": "judgment",
+      "prompt": "车间设备折旧、厂部办公费应计入哪个账户？",
+      "traps": "把车间费用全部计入管理费用。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "领用材料",
+      "text": "生产车间领用原材料 55 000 元，其中 A 产品直接耗用 50 000 元、车间一般耗用 5 000 元：借「生产成本」50 000、借「制造费用」5 000，贷「原材料」55 000。"
+    },
+    {
+      "title": "制造费用的分配",
+      "text": "本月归集制造费用 12 000 元，按生产工时比例分配给 A 产品（600 工时）和 B 产品（400 工时）：分配率 = 12 000 ÷ 1 000 = 12 元/工时，A 产品负担 7 200 元，B 产品负担 4 800 元；借「生产成本——A」7 200、借「生产成本——B」4 800，贷「制造费用」12 000。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.business.purchase",
+      "note": "材料采购 → 生产领用"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.business.sale",
+      "note": "完工入库 → 销售结转成本"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.bookkeeping.entry",
+      "note": "运用会计分录的编制方法"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 生产过程业务的核算",
+      "text": "生产成本归集生产产品发生的直接材料、直接人工等；制造费用归集车间为生产产品发生的间接费用。"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "kp.strategy-risk.implement.control",
+  "subject": "strategy-risk",
+  "title": "战略控制与业绩评价",
+  "chapterId": "ch05-implementation",
+  "parentId": null,
+  "order": 30,
+  "summary": "战略控制过程、预算控制、平衡计分卡、EVA与责任中心。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "战略控制是监督战略实施进程、及时纠正偏差、确保战略目标实现的过程。战略控制过程一般包括确定评价标准、衡量实际业绩、将实际业绩与标准比较、采取纠偏措施等步骤。"
+    },
+    {
+      "kind": "text",
+      "text": "平衡计分卡从财务、客户、内部业务流程、学习与成长四个维度衡量企业业绩，强调各维度之间的因果关系，兼顾财务指标与非财务指标、短期目标与长期目标。"
+    },
+    {
+      "kind": "text",
+      "text": "经济增加值（EVA）是税后净营业利润扣除全部资本成本（包括股权资本成本）后的剩余收益，能够反映企业为股东创造的真实价值。"
+    },
+    {
+      "kind": "text",
+      "text": "预算控制是战略控制的重要工具。预算按其编制方法可分为增量预算和零基预算；企业应关注预算松弛。责任中心按其权责范围可分为成本中心、收入中心、利润中心和投资中心。"
+    },
+    {
+      "kind": "text",
+      "text": "战略控制必须关注战略失效：战略失效可能由于战略目标不切实际、环境变化、实施不力、组织协调不畅、资源不足等原因造成。企业应建立战略预警与反馈机制。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "战略控制",
+    "平衡计分卡",
+    "EVA"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第5章 战略实施·战略控制与业绩评价"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第5章 第3节 战略控制与业绩评价"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第5章 战略控制与业绩评价 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

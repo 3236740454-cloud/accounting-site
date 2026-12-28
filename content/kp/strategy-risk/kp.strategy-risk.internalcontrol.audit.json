@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internalcontrol.audit",
+  "subject": "strategy-risk",
+  "title": "内部控制的监督与评价",
+  "chapterId": "ch07-internalcontrol",
+  "parentId": null,
+  "order": 50,
+  "summary": "内部监督、内部审计、内部控制评价与缺陷认定。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "内部监督是企业对内部控制建立与实施情况进行监督检查，评价内部控制的有效性，发现内部控制缺陷并及时加以改进。内部监督分为日常监督和专项监督。"
+    },
+    {
+      "kind": "text",
+      "text": "内部审计是企业内部独立、客观的监督与评价活动。内部审计机构应当保持独立性，直接向董事会或审计委员会报告，对内部控制的有效性进行监督检查。"
+    },
+    {
+      "kind": "text",
+      "text": "内部控制评价应当以风险评估为基础，确定评价范围，重点关注重要业务单位、重大业务事项和高风险领域。内部控制缺陷按成因分为设计缺陷和运行缺陷；按严重程度分为重大缺陷、重要缺陷和一般缺陷。"
+    },
+    {
+      "kind": "text",
+      "text": "企业在评价内部控制有效性时，应综合运用个别访谈、调查问卷、专题讨论、穿行测试、实地查验、抽样和比较分析等方法。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "内部审计",
+    "内控评价",
+    "内部监督"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第7章 内部控制·内部控制的监督与评价"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第7章 第5节 内部控制的监督与评价"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第7章 内部控制的监督与评价 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

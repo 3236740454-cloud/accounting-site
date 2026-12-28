@@ -1,0 +1,148 @@
+{
+  "id": "kp.accounting.basic.bookkeeping.principle",
+  "subject": "accounting",
+  "title": "复式记账原理",
+  "chapterId": "bch04-bookkeeping",
+  "parentId": null,
+  "order": 10,
+  "summary": "复式记账法对每项经济业务以相等金额在两个或两个以上相互联系的账户中登记，以会计等式为理论基础，可通过试算平衡检查账户记录。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "复式记账法是对每发生的每一项经济业务，都以相等的金额在两个或两个以上相互联系的账户中进行登记的一种记账方法。复式记账法以会计等式（资产 = 负债 + 所有者权益）为理论基础。"
+    },
+    {
+      "kind": "text",
+      "text": "复式记账法具有以下特点：一是对每项经济业务都在两个或两个以上相互联系的账户中登记，能完整反映经济业务的来龙去脉；二是对每项经济业务都以相等的金额在有关账户中登记；三是可以对账户记录的结果进行试算平衡，以检查账户记录的正确性。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "记账方法",
+        "登记方式",
+        "能否试算平衡"
+      ],
+      "rows": [
+        [
+          "单式记账法",
+          "一般只对现金、银行存款收付和往来款项作单方面登记",
+          "不能"
+        ],
+        [
+          "复式记账法",
+          "在两个或两个以上相互联系的账户中以相等金额登记",
+          "能"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "复式记账法按记账符号、记账规则和试算平衡方法的不同，分为借贷记账法、增减记账法和收付记账法；我国企业会计准则规定企业采用借贷记账法。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "复式记账法强调「两个或两个以上」相互联系的账户，并非「只能在两个账户」；一笔业务涉及三个及以上账户的复合分录同样属于复式记账。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "复式记账",
+    "单式记账"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账·复式记账原理"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·复式记账原理 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "复式记账法",
+    "单式记账法",
+    "复式记账原理",
+    "增减记账法"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "复式记账法的特点辨析",
+      "kind": "concept",
+      "prompt": "复式记账法与单式记账法相比有哪些特点？",
+      "traps": "误以为复式记账只在两个账户中登记。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "复式记账的理论基础",
+      "kind": "judgment",
+      "prompt": "复式记账法以会计等式为理论基础。",
+      "traps": "把记账规则「有借必有贷」当成理论基础。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "复式记账法的种类",
+      "kind": "concept",
+      "prompt": "复式记账法分为哪几种？",
+      "traps": "把单式记账法误列为复式记账法的一种。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "投资者投入货币资金",
+      "text": "企业收到投资者投入的货币资金 100 000 元存入银行：银行存款增加 100 000 元（资产），实收资本增加 100 000 元（所有者权益），在两个相互联系的账户中以相等金额登记，正是复式记账。"
+    },
+    {
+      "title": "赊购原材料",
+      "text": "企业赊购原材料 30 000 元，原材料（资产）增加、应付账款（负债）增加，各记 30 000 元，体现「资产 = 负债 + 所有者权益」恒等关系下的复式记账。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.equation",
+      "note": "会计等式是复式记账的理论基础"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "复式记账以账户为载体"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.bookkeeping.debit",
+      "note": "复式记账原理 → 借贷记账法下账户结构"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账原理",
+      "text": "复式记账法是对每一项经济业务，都以相等的金额在两个或两个以上相互联系的账户中进行登记的方法。"
+    }
+  ]
+}

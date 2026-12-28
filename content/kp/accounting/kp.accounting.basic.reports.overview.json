@@ -1,0 +1,162 @@
+{
+  "id": "kp.accounting.basic.reports.overview",
+  "subject": "accounting",
+  "title": "财务报表的概念、种类与编制要求",
+  "chapterId": "bch10-statements",
+  "parentId": null,
+  "order": 10,
+  "summary": "财务报表是企业依据企业会计准则编制的、反映某一特定日期财务状况和一定会计期间经营成果、现金流量等信息的书面文件，由资产负债表、利润表、现金流量表、所有者权益变动表和附注组成；按期间分为中期报表和年度报表，按编制主体分为个别报表和合并报表，按反映内容分为静态报表和动态报表。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "财务报表是对企业财务状况、经营成果和现金流量的结构性表述。一套完整的财务报表至少应当包括资产负债表、利润表、现金流量表、所有者权益（或股东权益）变动表和附注，简称「四表一注」。"
+    },
+    {
+      "kind": "text",
+      "text": "分类标准不同，报表种类也不同：按反映期间分为中期财务报表和年度财务报表（中期包括月度、季度、半年度报表）；按编制主体分为个别财务报表和合并财务报表；按反映内容分为静态报表和动态报表；按服务对象分为对外财务报表和对内管理报表。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类标准",
+        "类别"
+      ],
+      "rows": [
+        [
+          "反映内容",
+          "静态报表（资产负债表）；动态报表（利润表、现金流量表、所有者权益变动表）"
+        ],
+        [
+          "编制期间",
+          "中期财务报表（月度、季度、半年度）；年度财务报表"
+        ],
+        [
+          "编制主体",
+          "个别财务报表；合并财务报表"
+        ],
+        [
+          "服务对象",
+          "对外财务报表；对内管理报表"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "编制财务报表应当以持续经营为基础，按照《企业会计准则第30号——财务报表列报》的规定列报；报表项目的列报应当在各会计期间保持一致，不得随意变更；除准则另有规定外，项目金额不得相互抵销。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "对外提供的财务报表应当由单位负责人和主管会计工作的负责人、会计机构负责人（会计主管人员）签名并盖章；设置总会计师的单位，还须由总会计师签名并盖章。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "「四表一注」中的「一注」是附注，附注本身属于财务报表的组成部分；记账凭证、会计账簿、审计报告都不属于财务报表。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "财务报表",
+    "财务报告体系",
+    "报表列报要求"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表·财务报表的概念、种类与编制要求"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·财务报表的概念、种类与编制要求 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "财务报表",
+    "财务报告",
+    "会计报表",
+    "财务报表列报",
+    "四表一注"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "财务报表的构成范围",
+      "kind": "concept",
+      "prompt": "企业对外提供的财务报表至少包括哪些组成部分？附注是否属于财务报表？",
+      "traps": "把附注排除在财务报表之外，或漏掉所有者权益变动表。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "财务报表列报的基本要求",
+      "kind": "judgment",
+      "prompt": "判断：企业编制财务报表应当以持续经营为基础，报表项目的列报在各期应当保持一致，项目金额不得随意抵销。",
+      "traps": "把「不得抵销」绝对化为任何情况下都不得以净额列示。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "中期财务报表与年度财务报表的划分",
+      "kind": "other",
+      "prompt": "月度、季度、半年度报表与年度报表各属于何种报表？中期报表是否等于半年度报表？",
+      "traps": "把半年度报表误当成年度报表，或把中期报表等同于月度报表。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "一套完整年度报表的组成",
+      "text": "某制造企业2026年年度财务报表包括：2026年12月31日的资产负债表，2026年度的利润表、现金流量表、所有者权益变动表，以及财务报表附注，即「四表一注」。",
+      "sourceId": "src.textbook-basic-accounting"
+    },
+    {
+      "title": "中期财务报表的简化列示",
+      "text": "某上市公司披露的半年度报告，包含资产负债表、利润表、现金流量表和附注；部分项目按准则规定可以简化列示，但报告期间与比较数据仍需完整提供。",
+      "sourceId": "src.textbook-basic-accounting"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.methods",
+      "note": "财务报表编制是会计核算方法体系的最终环节"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.reports.balance",
+      "note": "先看反映财务状况的静态报表——资产负债表"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.financialstatements",
+      "note": "综合卷「财务报告与财务报表列报」的总括内容"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表的概念与种类",
+      "text": "财务报表是企业对外提供的反映企业某一特定日期财务状况和某一会计期间经营成果、现金流量等会计信息的文件。"
+    }
+  ]
+}

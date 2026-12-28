@@ -1,0 +1,56 @@
+{
+  "id": "kp.tax.taxoverview.elements",
+  "subject": "tax",
+  "title": "税法构成要素",
+  "chapterId": "ch01-taxoverview",
+  "parentId": null,
+  "order": 20,
+  "summary": "纳税人、征税对象、税率、纳税期限、减免税等税法构成要素。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "税法构成要素一般包括：总则、纳税义务人、征税对象、税目、税率、纳税环节、纳税期限、纳税地点、减税免税、罚则、附则等。"
+    },
+    {
+      "kind": "text",
+      "text": "征税对象是区别不同税种的主要标志；纳税义务人是税法规定直接负有纳税义务的单位和个人；税率是应纳税额与征税对象之间的比例，是税收法律制度的核心要素。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "起征点与免征额不同：起征点是征税对象达到一定数额才开始征税，达不到的不征税；免征额是征税对象总额中免予征税的数额，只对超过免征额的部分征税。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "税法要素",
+    "起征点"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第1章 税法总论·税法构成要素"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第1章 第2节 税法构成要素"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第1章 税法构成要素 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "kp.law.property.possession",
+  "subject": "law",
+  "title": "占有制度",
+  "chapterId": "ch02-property",
+  "parentId": null,
+  "order": 30,
+  "summary": "占有的分类、占有的效力与占有保护请求权。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "占有包括有权占有与无权占有、善意占有与恶意占有、直接占有与间接占有、自主占有与他主占有。"
+    },
+    {
+      "kind": "text",
+      "text": "占有的不动产或者动产被侵占的，占有人有权请求返还原物；对妨害占有的行为，占有人有权请求排除妨害或者消除危险；因侵占或者妨害造成损害的，占有人有权依法请求损害赔偿。占有人返还原物的请求权，自侵占发生之日起1年内未行使的，该请求权消灭。"
+    },
+    {
+      "kind": "text",
+      "text": "不动产或者动产被占有人占有的，权利人可以请求返还原物及其孳息；但是，应当支付善意占有人因维护该不动产或者动产支出的必要费用。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "物权",
+    "占有"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-law-outline",
+      "locator": "2026年考试大纲·第2章 物权法律制度·占有制度"
+    },
+    {
+      "sourceId": "src.cpa-2026-law-textbook",
+      "locator": "第2章 第3节 占有制度"
+    },
+    {
+      "sourceId": "src.npc-2026-laws",
+      "locator": "第2章 占有制度 相关法律条文"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

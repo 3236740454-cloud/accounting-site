@@ -1,0 +1,134 @@
+{
+  "id": "kp.accounting.basic.bookkeeping.trial",
+  "subject": "accounting",
+  "title": "试算平衡",
+  "chapterId": "bch04-bookkeeping",
+  "parentId": null,
+  "order": 50,
+  "summary": "试算平衡包括发生额试算平衡和余额试算平衡：全部账户本期借方发生额合计等于贷方发生额合计，全部账户期末借方余额合计等于贷方余额合计。试算平衡了不一定没有错误。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "试算平衡是根据借贷记账法的记账规则和会计等式，通过对所有账户记录进行汇总计算和比较，以检查账户记录是否正确的一种方法。"
+    },
+    {
+      "kind": "formula",
+      "latex": "全部账户本期借方发生额合计 = 全部账户本期贷方发生额合计",
+      "text": "发生额试算平衡：依据「有借必有贷，借贷必相等」的记账规则"
+    },
+    {
+      "kind": "formula",
+      "latex": "全部账户期末借方余额合计 = 全部账户期末贷方余额合计",
+      "text": "余额试算平衡：依据「资产 = 负债 + 所有者权益」的会计等式"
+    },
+    {
+      "kind": "text",
+      "text": "试算平衡的局限性：试算平衡了，并不能说明账户记录完全正确。漏记或重记整笔经济业务、应借应贷账户记错但方向相反、借贷双方同时多记或少记金额等错误，均不影响借贷平衡，试算平衡不能发现。反之，若试算不平衡，则说明账户记录一定有错误。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "只登记借方未登记贷方、借贷方金额不等等错误会破坏平衡；而漏记或重记整笔业务、账户记错但金额相等这类错误不会破坏平衡，试算平衡无法发现。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "试算平衡",
+    "发生额试算平衡",
+    "余额试算平衡"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账·试算平衡"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·试算平衡 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "试算平衡表",
+    "发生额试算平衡",
+    "余额试算平衡",
+    "借贷试算平衡"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "试算平衡的依据",
+      "kind": "concept",
+      "prompt": "发生额试算平衡和余额试算平衡的直接依据分别是什么？",
+      "traps": "把两者依据弄混。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "试算平衡的计算与判断",
+      "kind": "calc",
+      "prompt": "根据账户资料计算余额合计或判断是否平衡。",
+      "traps": "漏算一个账户或方向记反。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "试算平衡的局限性",
+      "kind": "judgment",
+      "prompt": "试算平衡能否发现漏记、重记整笔业务？",
+      "traps": "误以为试算平衡就一定无误。",
+      "difficulty": 2,
+      "frequency": "high"
+    }
+  ],
+  "examples": [
+    {
+      "title": "余额试算平衡",
+      "text": "某企业期末银行存款 100 000 元、库存现金 5 000 元、原材料 20 000 元、固定资产 200 000 元，均为借方余额，合计 325 000 元；短期借款 30 000 元、应付账款 45 000 元、实收资本 250 000 元均为贷方余额，合计 325 000 元，借贷余额相等。"
+    },
+    {
+      "title": "发现的错误",
+      "text": "某企业以银行存款 10 000 元偿还短期借款，记账时只登记了「短期借款」借方，未登记「银行存款」贷方，则全部账户借方发生额合计大于贷方发生额合计 10 000 元，试算不平衡。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.bookkeeping.rules",
+      "note": "发生额试算平衡的依据是记账规则"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.books.reconciliation",
+      "note": "试算平衡是账账核对的基础"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.bookkeeping.entry",
+      "note": "试算平衡用于检查分录登记结果"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 试算平衡",
+      "text": "发生额试算平衡的直接依据是借贷记账法的记账规则；余额试算平衡的直接依据是会计等式。"
+    }
+  ]
+}

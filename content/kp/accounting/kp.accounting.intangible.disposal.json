@@ -1,0 +1,47 @@
+{
+  "id": "kp.accounting.intangible.disposal",
+  "subject": "accounting",
+  "title": "无形资产的处置与出租",
+  "chapterId": "ch04-intangible",
+  "parentId": null,
+  "order": 70,
+  "summary": "无形资产出售（资产处置损益）、出租（其他业务收入/成本）、报废（营业外支出）的会计处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业出售无形资产，应当将取得的价款与该无形资产账面价值的差额计入当期损益（资产处置损益）。企业出租无形资产取得的租金收入计入其他业务收入，摊销额计入其他业务成本。无形资产预期不能为企业带来经济利益的，应当将该无形资产的账面价值予以转销，计入营业外支出。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "无形资产处置",
+    "无形资产出租"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第4章 无形资产·无形资产的处置与出租"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第4章 第7节 无形资产的处置与出租"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第4章 无形资产的处置与出租 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

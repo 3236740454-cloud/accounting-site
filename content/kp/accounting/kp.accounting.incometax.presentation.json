@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.incometax.presentation",
+  "subject": "accounting",
+  "title": "递延所得税的列报与特殊事项",
+  "chapterId": "ch11-income-tax",
+  "parentId": null,
+  "order": 60,
+  "summary": "递延所得税资产与负债的抵销列报；直接计入所有者权益的交易；税率变动的影响。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "同时满足下列条件的递延所得税资产和递延所得税负债应当以抵销后的净额列示：（一）企业拥有以净额结算当期所得税资产及当期所得税负债的法定权利；（二）递延所得税资产和递延所得税负债是与同一税收征管部门对同一纳税主体征收的所得税相关，或者对不同的纳税主体相关，但在未来每一具有重要性的递延所得税资产和负债转回的期间内，涉及的纳税主体意图以净额结算当期所得税资产及当期所得税负债或是同时取得资产、清偿债务。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "与直接计入所有者权益的交易或事项相关的当期所得税及递延所得税应当计入所有者权益（如其他综合收益）；因税率变动对已确认递延所得税资产和负债余额的调整，除与计入所有者权益的交易相关外，应计入当期所得税费用。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "递延所得税列报",
+    "其他综合收益",
+    "税率变动"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第11章 所得税·递延所得税的列报与特殊事项"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第11章 第6节 递延所得税的列报与特殊事项"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第11章 递延所得税的列报与特殊事项 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

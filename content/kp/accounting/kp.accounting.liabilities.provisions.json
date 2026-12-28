@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.liabilities.provisions",
+  "subject": "accounting",
+  "title": "预计负债与或有事项",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 80,
+  "summary": "或有事项的确认条件、最佳估计数的计量、预期可获得补偿、亏损合同、产品质保与重组义务。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "与或有事项相关的义务同时满足下列条件的，应当确认为预计负债：（一）该义务是企业承担的现时义务；（二）履行该义务很可能导致经济利益流出企业（可能性大于 50% 但小于或等于 95%）；（三）该义务的金额能够可靠地计量。"
+    },
+    {
+      "kind": "text",
+      "text": "预计负债应当按照履行相关现时义务所需支出的最佳估计数进行初始计量。所需支出存在一个连续范围，且该范围内各种结果发生的可能性相同的，最佳估计数应当按照该范围内的中间值确定；涉及单个项目的，按最可能发生金额确定；涉及多个项目的，按各种可能结果及相关概率计算确定。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业清偿预计负债所需支出全部或部分预期由第三方补偿的，补偿金额只有在基本确定（可能性大于 95%）能够收到时才能作为资产单独确认，且确认的补偿金额不应当超过预计负债的账面价值。"
+    }
+  ],
+  "examWeight": 0.9,
+  "tags": [
+    "预计负债",
+    "或有事项",
+    "亏损合同"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·预计负债与或有事项"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第8节 预计负债与或有事项"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 预计负债与或有事项 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

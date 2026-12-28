@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.external.global",
+  "subject": "strategy-risk",
+  "title": "国际化环境与全球化战略",
+  "chapterId": "ch02-external",
+  "parentId": null,
+  "order": 50,
+  "summary": "国际化动因、全球价值链、国家竞争优势钻石模型与国际化战略类型。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业国际化的动因包括：寻求新市场、降低生产成本、获取关键资源、学习先进技术与管理经验、分散经营风险、应对竞争对手的国际化行动等。"
+    },
+    {
+      "kind": "text",
+      "text": "波特的国家竞争优势钻石模型包括四个核心要素：生产要素、需求条件、相关与支持性产业、企业战略、结构与同业竞争；此外还有政府与机会两个辅助因素。"
+    },
+    {
+      "kind": "text",
+      "text": "国际化战略类型包括：国际战略（将母国开发的产品与技术转移到海外市场）、多国本土化战略（根据各国市场需求差异调整产品与经营）、全球化战略（在各国市场提供标准化产品，追求规模经济与成本优势）、跨国战略（兼顾全球效率与本地响应，并实现全球学习）。"
+    },
+    {
+      "kind": "text",
+      "text": "企业进入国际市场的方式主要有出口、许可经营（技术授权、特许经营）、合资经营、独资经营（新建或并购）等，不同方式在控制程度、资源投入和风险方面存在差异。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "国际化",
+    "钻石模型",
+    "全球战略"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第2章 外部环境分析·国际化环境与全球化战略"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第2章 第5节 国际化环境与全球化战略"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第2章 国际化环境与全球化战略 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

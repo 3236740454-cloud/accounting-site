@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.governance.assess",
+  "subject": "strategy-risk",
+  "title": "风险评估方法",
+  "chapterId": "ch06-governance",
+  "parentId": null,
+  "order": 30,
+  "summary": "风险辨识、风险分析与风险评价；定性方法与定量方法。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "风险评估包括风险辨识、风险分析和风险评价三个环节。风险辨识是发现企业面临的风险及其来源；风险分析是对风险发生的可能性和影响程度进行分析；风险评价是将分析结果与风险标准比较，确定风险等级与应对优先顺序。"
+    },
+    {
+      "kind": "text",
+      "text": "风险辨识的常用方法包括头脑风暴法、德尔菲法、流程图分析法、财务报表分析法、现场调查法等。"
+    },
+    {
+      "kind": "text",
+      "text": "风险分析的定性方法包括风险矩阵、专家打分、情景分析等；定量方法包括敏感性分析、决策树分析、蒙特卡洛模拟、在险价值（VaR）等。"
+    },
+    {
+      "kind": "text",
+      "text": "敏感性分析用于分析某一因素变化对目标值的影响程度，识别关键风险因素；情景分析通过设定不同情景评估风险后果；蒙特卡洛模拟通过大量随机抽样模拟不确定因素组合下的结果分布。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "风险评估",
+    "敏感性分析",
+    "情景分析"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第6章 公司治理与风险管理·风险评估方法"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第6章 第3节 风险评估方法"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第6章 风险评估方法 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

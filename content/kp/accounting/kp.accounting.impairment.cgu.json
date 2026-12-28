@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.impairment.cgu",
+  "subject": "accounting",
+  "title": "资产组与总部资产",
+  "chapterId": "ch08-asset-impairment",
+  "parentId": null,
+  "order": 50,
+  "summary": "资产组的认定、资产组账面价值的确定与资产组减值测试；总部资产与商誉的减值测试。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产组是企业可以认定的最小资产组合，其产生的现金流入应当基本上独立于其他资产或者资产组产生的现金流入。资产组一经确定，各个会计期间应当保持一致，不得随意变更。"
+    },
+    {
+      "kind": "text",
+      "text": "企业总部资产包括企业集团或其事业部的办公楼、电子数据处理设备、研发中心等资产。总部资产的显著特征是难以脱离其他资产或者资产组产生独立的现金流入，而且其账面价值难以完全归属于某一资产组。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业合并所形成的商誉，至少应当在每年年度终了进行减值测试。商誉应当结合与其相关的资产组或者资产组组合进行减值测试。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "资产组",
+    "总部资产",
+    "商誉"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第8章 资产减值·资产组与总部资产"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第5节 资产组与总部资产"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第8章 资产组与总部资产 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

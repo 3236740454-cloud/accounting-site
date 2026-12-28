@@ -1,0 +1,56 @@
+{
+  "id": "kp.tax.vat.taxpayer",
+  "subject": "tax",
+  "title": "增值税纳税人与扣缴义务人",
+  "chapterId": "ch02-vat",
+  "parentId": null,
+  "order": 10,
+  "summary": "增值税纳税人的范围、一般纳税人与小规模纳税人的划分、扣缴义务人。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "在中华人民共和国境内销售货物、劳务、服务、无形资产、不动产以及进口货物的单位和个人，为增值税的纳税人。"
+    },
+    {
+      "kind": "text",
+      "text": "增值税纳税人分为一般纳税人和小规模纳税人。年应征增值税销售额超过500万元的纳税人，应当向主管税务机关办理一般纳税人登记；年应税销售额未超过规定标准的纳税人，会计核算健全，能够提供准确税务资料的，可以向主管税务机关办理一般纳税人登记。小规模纳税人实行简易计税方法。"
+    },
+    {
+      "kind": "text",
+      "text": "境外单位或者个人在境内发生应税行为，在境内未设有经营机构的，以购买方为增值税扣缴义务人。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "增值税",
+    "纳税人",
+    "小规模纳税人"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第2章 增值税法·增值税纳税人与扣缴义务人"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第2章 第1节 增值税纳税人与扣缴义务人"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第2章 增值税纳税人与扣缴义务人 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "kp.accounting.oth.accountingpolicy",
+  "subject": "accounting",
+  "title": "会计政策及其变更",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 10,
+  "summary": "会计政策变更的条件与不属于会计政策变更的情形；追溯调整法与累积影响数。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计政策变更，是指企业对相同的交易或事项由原来采用的会计政策改用另一会计政策的行为。满足下列条件之一的，企业可以变更会计政策：（一）法律、行政法规或者国家统一的会计制度等要求变更；（二）会计政策变更能够提供更可靠、更相关的会计信息。"
+    },
+    {
+      "kind": "text",
+      "text": "下列各项不属于会计政策变更：（一）本期发生的交易或者事项与以前相比具有本质差别而采用新的会计政策；（二）对初次发生的或者不重要的交易或者事项采用新的会计政策。"
+    },
+    {
+      "kind": "text",
+      "text": "会计政策变更应当采用追溯调整法处理，但确定该项会计政策变更累积影响数不切实可行的除外。追溯调整法，是指对某项交易或事项变更会计政策，视同该项交易或事项初次发生时即采用变更后的会计政策，并以此对财务报表相关项目进行调整的方法。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "会计政策变更的累积影响数，是以下两个金额之间的差额：（一）在变更会计政策的当年，按变更后的会计政策对以前各期追溯计算，所得到的年初留存收益金额；（二）变更会计政策当年年初的留存收益金额。即列报前期最早期初留存收益应有金额与现有金额之差。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "会计政策变更",
+    "追溯调整法",
+    "累积影响数"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·会计政策及其变更"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第1节 会计政策及其变更"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 会计政策及其变更 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.revenue.model",
+  "subject": "accounting",
+  "title": "收入确认五步法模型",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 10,
+  "summary": "收入确认与计量的五个步骤：识别合同、识别单项履约义务、确定交易价格、分摊交易价格、履行义务时确认收入；合同成立的条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业确认收入应当遵循五步法模型：（一）识别与客户订立的合同；（二）识别合同中的单项履约义务；（三）确定交易价格；（四）将交易价格分摊至各单项履约义务；（五）履行各单项履约义务时确认收入。"
+    },
+    {
+      "kind": "text",
+      "text": "企业与客户之间的合同同时满足下列条件的，企业应当在客户取得相关商品控制权时确认收入：合同各方已批准该合同并承诺将履行各自义务；该合同明确了合同各方与所转让商品或提供劳务相关的权利和义务；该合同有明确的与所转让商品相关的支付条款；该合同具有商业实质；企业因向客户转让商品而有权取得的对价很可能收回。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "五步法",
+    "收入确认",
+    "合同"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·收入确认五步法模型"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第1节 收入确认五步法模型"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 收入确认五步法模型 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

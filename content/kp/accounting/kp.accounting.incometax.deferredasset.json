@@ -1,0 +1,51 @@
+{
+  "id": "kp.accounting.incometax.deferredasset",
+  "subject": "accounting",
+  "title": "递延所得税资产的确认",
+  "chapterId": "ch11-income-tax",
+  "parentId": null,
+  "order": 40,
+  "summary": "可抵扣暂时性差异确认递延所得税资产，以很可能取得的应纳税所得额为限；不确认的情形。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "可抵扣暂时性差异通常应确认为递延所得税资产，但以很可能取得用来抵扣可抵扣暂时性差异的应纳税所得额为限。企业有确凿证据表明未来期间很可能获得足够的应纳税所得额用来抵扣可抵扣暂时性差异的，应当确认以前期间未确认的递延所得税资产。"
+    },
+    {
+      "kind": "text",
+      "text": "对于与子公司、联营企业、合营企业投资相关的可抵扣暂时性差异，同时满足下列条件的，应当确认相应的递延所得税资产：暂时性差异在可预见的未来很可能转回；未来很可能获得用来抵扣可抵扣暂时性差异的应纳税所得额。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "递延所得税资产",
+    "应纳税所得额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第11章 所得税·递延所得税资产的确认"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第11章 第4节 递延所得税资产的确认"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第11章 递延所得税资产的确认 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

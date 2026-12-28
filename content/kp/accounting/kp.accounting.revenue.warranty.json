@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.revenue.warranty",
+  "subject": "accounting",
+  "title": "附有质量保证条款的销售",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 80,
+  "summary": "保证类质量保证与服务类质量保证的区分及处理；不能区分的，作为保证类处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "对于附有质量保证条款的销售，企业应当评估该质量保证是否在向客户保证所销售商品符合既定标准之外提供了一项单独的服务。企业提供额外服务的，应当作为单项履约义务，按照收入准则规定进行会计处理；否则，应当按照或有事项准则的规定进行会计处理。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "在评估质量保证是否在向客户保证所销售商品符合既定标准之外提供了一项单独的服务时，企业应当考虑该质量保证是否为法定要求、质量保证期限以及企业承诺履行任务的性质等因素。客户能够选择单独购买质量保证的，该质量保证构成单项履约义务。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "质量保证",
+    "单项履约义务"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·附有质量保证条款的销售"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第8节 附有质量保证条款的销售"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 附有质量保证条款的销售 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.revenue.entrust",
+  "subject": "accounting",
+  "title": "委托代销商品",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 60,
+  "summary": "视同买断方式与收取手续费方式下，委托方与受托方收入确认时点与计量。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "委托代销有两种方式：视同买断方式和收取手续费方式。视同买断方式下，委托方在发出商品时通常不确认收入，在受托方将商品销售出去时确认收入（若协议规定受托方是否售出均与委托方无关，则发出商品时确认收入）。"
+    },
+    {
+      "kind": "text",
+      "text": "收取手续费方式下，委托方在收到受托方交来的代销清单时确认收入和增值税销项税额，同时按应支付的手续费计入销售费用；受托方按应收取的手续费确认收入（劳务收入）。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "委托代销",
+    "视同买断",
+    "手续费"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·委托代销商品"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第6节 委托代销商品"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 委托代销商品 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

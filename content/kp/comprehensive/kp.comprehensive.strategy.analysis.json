@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.strategy.analysis",
+  "subject": "comprehensive",
+  "title": "战略分析综合",
+  "chapterId": "ch06-strategy",
+  "parentId": null,
+  "order": 10,
+  "summary": "外部环境分析（PEST、五力）、内部环境分析（资源能力、价值链）与SWOT分析。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "宏观环境分析可采用PEST模型，从政治法律、经济、社会文化、技术等方面分析外部环境对企业的影响。"
+    },
+    {
+      "kind": "text",
+      "text": "行业环境分析可采用波特五力模型，分析供应商议价能力、购买者议价能力、潜在进入者威胁、替代品威胁和行业现有竞争者的竞争。"
+    },
+    {
+      "kind": "text",
+      "text": "内部环境分析关注企业资源与能力是否形成核心能力；SWOT分析将内部优势、劣势与外部机会、威胁结合起来，为战略制定提供依据。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "战略分析",
+    "SWOT"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第6章 战略与风险管理综合·战略分析综合"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第1节 战略分析综合"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第6章 战略分析综合 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "kp.accounting.basic.accounts.account",
+  "subject": "accounting",
+  "title": "账户的概念与基本结构",
+  "chapterId": "bch03-accounts",
+  "parentId": null,
+  "order": 30,
+  "summary": "账户是根据会计科目设置的、具有一定格式和结构，用于分类反映会计要素增减变动情况及其结果的载体。账户分为左右两方，在借贷记账法下左方为借方、右方为贷方，哪一方记增加取决于账户性质和记账方法。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "账户是根据会计科目设置的、具有一定格式和结构，用于分类反映会计要素增减变动情况及其结果的载体。"
+    },
+    {
+      "kind": "text",
+      "text": "账户的基本结构包括左右两方：在借贷记账法下，左方称为借方，右方称为贷方。一方登记增加额，另一方登记减少额，哪一方记增加取决于账户的经济性质和所采用的记账方法。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "账户基本内容",
+        "说明"
+      ],
+      "rows": [
+        [
+          "账户名称",
+          "即会计科目"
+        ],
+        [
+          "日期和凭证号数",
+          "记录经济业务发生的日期和依据"
+        ],
+        [
+          "摘要",
+          "经济业务内容的简要说明"
+        ],
+        [
+          "增加金额与减少金额",
+          "分左右两方登记"
+        ],
+        [
+          "余额",
+          "登记增减变动后的结存金额"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "账户是会计科目的具体运用：会计科目是账户的名称，只规定核算内容；账户则有格式和结构，能够记录和反映增减变动及结果。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "不能绝对地说「借方就是增加、贷方就是减少」：对于资产类、成本类、费用类账户，一般借方记增加；对于负债类、所有者权益类、收入类账户，一般贷方记增加。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "账户",
+    "账户结构",
+    "借贷记账法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目与账户·账户的概念与基本结构"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·账户的概念与基本结构 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "账户定义",
+    "T形账户",
+    "丁字账",
+    "借方",
+    "贷方",
+    "账户基本结构"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "账户与会计科目的关系辨析",
+      "kind": "concept",
+      "prompt": "会计科目与账户的联系和区别是什么？",
+      "traps": "把会计科目等同于账户，认为会计科目也有结构。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "账户基本结构要素",
+      "kind": "concept",
+      "prompt": "T 形账户的基本结构包括哪些内容？",
+      "traps": "把借贷方向与增加减少的关系绝对化。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "借贷方向与账户性质",
+      "kind": "judgment",
+      "prompt": "哪一方记增加是由什么决定的？",
+      "traps": "认为借方总是记增加、贷方总是记减少。",
+      "difficulty": 2,
+      "frequency": "high"
+    }
+  ],
+  "examples": [
+    {
+      "title": "银行存款 T 形账户",
+      "text": "「银行存款」账户左方（借方）登记存入银行的款项增加额，右方（贷方）登记支取款项减少额，余额在借方，因此「银行存款」是资产类账户。"
+    },
+    {
+      "title": "丁字账的格式",
+      "text": "会计教学中常把账户简化为「T」字形：横向写明账户名称，竖线两侧分别为借方和贷方，用于登记该账户的增减发生额及余额。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "账户是根据会计科目设置的"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.accounts.balance",
+      "note": "账户基本结构 → 发生额与余额"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "会计科目无结构，账户有结构"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.bookkeeping.debit",
+      "note": "借贷记账法下账户结构的具体运用"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 账户的概念与基本结构",
+      "text": "账户是根据会计科目设置的、具有一定格式和结构，用于分类反映会计要素增减变动情况及其结果的载体。"
+    }
+  ]
+}

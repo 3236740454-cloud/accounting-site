@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.governance.corporate",
+  "subject": "strategy-risk",
+  "title": "公司治理结构与机制",
+  "chapterId": "ch06-governance",
+  "parentId": null,
+  "order": 10,
+  "summary": "股东会、董事会、监事会与管理层；代理问题；独立董事与审计委员会。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "公司治理是协调公司利益相关者之间关系、保证公司决策科学有效的一系列制度安排。其核心是解决所有权与经营权分离产生的代理问题，降低代理成本。"
+    },
+    {
+      "kind": "text",
+      "text": "公司治理结构主要包括股东（大）会、董事会、监事会和经理层。股东（大）会是公司权力机构；董事会对股东（大）会负责，负责公司重大经营决策；监事会依法对公司财务和董事、高级管理人员的行为进行监督；经理层负责公司日常经营管理。"
+    },
+    {
+      "kind": "text",
+      "text": "独立董事应当独立履行职责，不受公司主要股东、实际控制人以及其他与公司存在利害关系的单位或个人的影响。审计委员会负责公司内外部审计的沟通、监督与核查。"
+    },
+    {
+      "kind": "text",
+      "text": "良好的公司治理应遵循权力制衡、权责明确、利益相关者权益保护、信息披露透明等原则，并通过内外部监督机制、激励约束机制和信息公开机制加以保障。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "公司治理",
+    "董事会",
+    "代理理论"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第6章 公司治理与风险管理·公司治理结构与机制"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第6章 第1节 公司治理结构与机制"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第6章 公司治理结构与机制 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

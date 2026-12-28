@@ -1,0 +1,101 @@
+{
+  "subjectId": "strategy-risk",
+  "chapters": [
+    {
+      "id": "ch01-strategyconcept",
+      "title": "战略与战略管理概述",
+      "order": 1,
+      "kpIds": [
+        "kp.strategy-risk.concept.definition",
+        "kp.strategy-risk.concept.levels",
+        "kp.strategy-risk.concept.process",
+        "kp.strategy-risk.concept.change",
+        "kp.strategy-risk.concept.digital"
+      ]
+    },
+    {
+      "id": "ch02-external",
+      "title": "外部环境分析",
+      "order": 2,
+      "kpIds": [
+        "kp.strategy-risk.external.macro",
+        "kp.strategy-risk.external.industry",
+        "kp.strategy-risk.external.competitor",
+        "kp.strategy-risk.external.customer",
+        "kp.strategy-risk.external.global"
+      ]
+    },
+    {
+      "id": "ch03-internal",
+      "title": "内部环境分析",
+      "order": 3,
+      "kpIds": [
+        "kp.strategy-risk.internal.resources",
+        "kp.strategy-risk.internal.valuechain",
+        "kp.strategy-risk.internal.portfolio",
+        "kp.strategy-risk.internal.finance",
+        "kp.strategy-risk.internal.culture"
+      ]
+    },
+    {
+      "id": "ch04-choice",
+      "title": "战略选择",
+      "order": 4,
+      "kpIds": [
+        "kp.strategy-risk.choice.corporate",
+        "kp.strategy-risk.choice.business",
+        "kp.strategy-risk.choice.international",
+        "kp.strategy-risk.choice.innovation",
+        "kp.strategy-risk.choice.portfolio"
+      ]
+    },
+    {
+      "id": "ch05-implementation",
+      "title": "战略实施",
+      "order": 5,
+      "kpIds": [
+        "kp.strategy-risk.implement.structure",
+        "kp.strategy-risk.implement.culture",
+        "kp.strategy-risk.implement.control",
+        "kp.strategy-risk.implement.people",
+        "kp.strategy-risk.implement.change"
+      ]
+    },
+    {
+      "id": "ch06-governance",
+      "title": "公司治理与风险管理",
+      "order": 6,
+      "kpIds": [
+        "kp.strategy-risk.governance.corporate",
+        "kp.strategy-risk.governance.risk",
+        "kp.strategy-risk.governance.assess",
+        "kp.strategy-risk.governance.response",
+        "kp.strategy-risk.governance.compliance"
+      ]
+    },
+    {
+      "id": "ch07-internalcontrol",
+      "title": "内部控制",
+      "order": 7,
+      "kpIds": [
+        "kp.strategy-risk.internalcontrol.framework",
+        "kp.strategy-risk.internalcontrol.activities",
+        "kp.strategy-risk.internalcontrol.cash",
+        "kp.strategy-risk.internalcontrol.it",
+        "kp.strategy-risk.internalcontrol.audit"
+      ]
+    },
+    {
+      "id": "ch08-informationsystem",
+      "title": "管理信息系统",
+      "order": 8,
+      "kpIds": [
+        "kp.strategy-risk.infosystem.erp",
+        "kp.strategy-risk.infosystem.data",
+        "kp.strategy-risk.infosystem.security",
+        "kp.strategy-risk.infosystem.emerging",
+        "kp.strategy-risk.infosystem.governance"
+      ]
+    }
+  ]
+}

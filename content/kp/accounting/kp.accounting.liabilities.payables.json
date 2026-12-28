@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.liabilities.payables",
+  "subject": "accounting",
+  "title": "应付账款、预收款项与合同负债",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 20,
+  "summary": "应付账款的确认与现金折扣；预收款项（合同负债）的核算；应付账款与预付账款的对应关系。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "应付账款是指企业因购买材料、商品或接受劳务供应等经营活动应支付的款项。应付账款一般按应付金额入账。应付账款附有现金折扣的，应按扣除现金折扣前的应付款总额入账，实际获得现金折扣时冲减财务费用。"
+    },
+    {
+      "kind": "text",
+      "text": "企业预收的款项，在履行履约义务前确认为合同负债（如预收货款、预收租金）。企业预收的款项与合同负债的核算原则一致：收到预收款时确认负债，履约时转为收入。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "应付账款",
+    "合同负债",
+    "现金折扣"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·应付账款、预收款项与合同负债"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第2节 应付账款、预收款项与合同负债"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 应付账款、预收款项与合同负债 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

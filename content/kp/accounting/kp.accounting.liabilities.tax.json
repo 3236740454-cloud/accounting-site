@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.liabilities.tax",
+  "subject": "accounting",
+  "title": "应交税费的核算",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 40,
+  "summary": "增值税、消费税、城建税及教育费附加、房产税、印花税等的核算科目；不通过「应交税费」核算的税金。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业需要在「应交税费」科目下按税种设置明细科目进行核算。消费税、城市维护建设税、资源税、教育费附加、房产税、城镇土地使用税、车船税、印花税等计入「税金及附加」。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业交纳的耕地占用税、车辆购置税、契税等不需要通过「应交税费」科目核算：耕地占用税计入相关资产成本（在建工程等）；车辆购置税计入固定资产成本；契税计入无形资产或固定资产成本。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "应交税费",
+    "增值税",
+    "税金及附加"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·应交税费的核算"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第4节 应交税费的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 应交税费的核算 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

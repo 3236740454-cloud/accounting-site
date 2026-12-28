@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.leases.lesseesubsequent",
+  "subject": "accounting",
+  "title": "承租人租赁负债与使用权资产的后续计量",
+  "chapterId": "ch12-leases-debt",
+  "parentId": null,
+  "order": 30,
+  "summary": "使用权资产折旧、租赁负债利息确认、重新计量租赁负债的情形与租赁变更的处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "承租人应当参照固定资产准则有关折旧的规定，对使用权资产计提折旧。能够合理确定租赁期届满时取得租赁资产所有权的，在租赁资产剩余使用寿命内计提折旧；无法合理确定的，在租赁期与租赁资产剩余使用寿命两者孰短的期间内计提折旧。"
+    },
+    {
+      "kind": "text",
+      "text": "承租人应当按照固定的周期性利率计算租赁负债在租赁期内各期间的利息费用，并计入当期损益（符合借款费用资本化条件的计入相关资产成本）。"
+    },
+    {
+      "kind": "text",
+      "text": "租赁变更未作为一项单独租赁进行会计处理的，承租人应当重新计量租赁负债，并相应调整使用权资产的账面价值：租赁负债的重新计量金额与使用权资产账面价值调整金额之间的差额计入当期损益。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "后续计量",
+    "租赁变更",
+    "重新计量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第12章 租赁与债务重组·承租人租赁负债与使用权资产的后续计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第12章 第3节 承租人租赁负债与使用权资产的后续计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第12章 承租人租赁负债与使用权资产的后续计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

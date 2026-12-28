@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.revenue.sale",
+  "subject": "accounting",
+  "title": "一般商品销售的确认与计量",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 20,
+  "summary": "控制权转移时点的判断迹象；商业折扣、现金折扣、销售折让与销售退回的处理；预收款销售。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业应当在客户取得相关商品控制权时点确认收入。判断客户是否已取得商品控制权的迹象包括：企业就该商品享有现时收款权利；企业已将该商品的法定所有权转移给客户；企业已将该商品实物转移给客户；企业已将该商品所有权上的主要风险和报酬转移给客户；客户已接受该商品等。"
+    },
+    {
+      "kind": "text",
+      "text": "商业折扣应按扣除商业折扣后的金额确认收入；现金折扣在实际发生时计入财务费用（或按新收入准则作为可变对价冲减收入，考试通常按总价法处理计入财务费用）；销售折让在实际发生时冲减当期收入；已经确认收入的销售退回，在退回发生时冲减当期收入并冲减当期成本。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "控制权转移",
+    "商业折扣",
+    "现金折扣",
+    "销售折让"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·一般商品销售的确认与计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第2节 一般商品销售的确认与计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 一般商品销售的确认与计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

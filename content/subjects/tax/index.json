@@ -1,0 +1,115 @@
+{
+  "subjectId": "tax",
+  "chapters": [
+    {
+      "id": "ch01-taxoverview",
+      "title": "税法总论",
+      "order": 1,
+      "kpIds": [
+        "kp.tax.taxoverview.foundation",
+        "kp.tax.taxoverview.elements",
+        "kp.tax.taxoverview.system"
+      ]
+    },
+    {
+      "id": "ch02-vat",
+      "title": "增值税法",
+      "order": 2,
+      "kpIds": [
+        "kp.tax.vat.taxpayer",
+        "kp.tax.vat.scope",
+        "kp.tax.vat.rate",
+        "kp.tax.vat.saletax",
+        "kp.tax.vat.input",
+        "kp.tax.vat.misc"
+      ]
+    },
+    {
+      "id": "ch03-consumption-tax",
+      "title": "消费税法",
+      "order": 3,
+      "kpIds": [
+        "kp.tax.ct.scope",
+        "kp.tax.ct.compute",
+        "kp.tax.ct.links"
+      ]
+    },
+    {
+      "id": "ch04-eit",
+      "title": "企业所得税法",
+      "order": 4,
+      "kpIds": [
+        "kp.tax.eit.taxpayer",
+        "kp.tax.eit.income",
+        "kp.tax.eit.deduction",
+        "kp.tax.eit.assets",
+        "kp.tax.eit.incentive",
+        "kp.tax.eit.liquidation"
+      ]
+    },
+    {
+      "id": "ch05-iit",
+      "title": "个人所得税法",
+      "order": 5,
+      "kpIds": [
+        "kp.tax.iit.taxpayer",
+        "kp.tax.iit.comprehensive",
+        "kp.tax.iit.business",
+        "kp.tax.iit.admin"
+      ]
+    },
+    {
+      "id": "ch06-small-taxes",
+      "title": "小税种与附加税费",
+      "order": 6,
+      "kpIds": [
+        "kp.tax.stamp.tax",
+        "kp.tax.property.tax",
+        "kp.tax.land.tax",
+        "kp.tax.resource.tax",
+        "kp.tax.vehicle.tax",
+        "kp.tax.surtax"
+      ]
+    },
+    {
+      "id": "ch07-customs",
+      "title": "关税法",
+      "order": 7,
+      "kpIds": [
+        "kp.tax.customs.duty",
+        "kp.tax.customs.admin"
+      ]
+    },
+    {
+      "id": "ch08-taxadmin",
+      "title": "税收征收管理法",
+      "order": 8,
+      "kpIds": [
+        "kp.tax.admin.registration",
+        "kp.tax.admin.filing",
+        "kp.tax.admin.enforcement",
+        "kp.tax.admin.liability"
+      ]
+    },
+    {
+      "id": "ch09-taxlegal",
+      "title": "税收行政法治",
+      "order": 9,
+      "kpIds": [
+        "kp.tax.taxlaw.penalty",
+        "kp.tax.taxlaw.review",
+        "kp.tax.taxlaw.litigation"
+      ]
+    },
+    {
+      "id": "ch10-international",
+      "title": "国际税收",
+      "order": 10,
+      "kpIds": [
+        "kp.tax.intl.residence",
+        "kp.tax.intl.treaty",
+        "kp.tax.intl.transfer"
+      ]
+    }
+  ]
+}

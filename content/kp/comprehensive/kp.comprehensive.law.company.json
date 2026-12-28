@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.law.company",
+  "subject": "comprehensive",
+  "title": "公司治理与证券",
+  "chapterId": "ch07-law",
+  "parentId": null,
+  "order": 20,
+  "summary": "股东会、董事会、监事会职权、董监高义务与信息披露。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "有限责任公司的股东会由全体股东组成，是公司的权力机构；股份有限公司的股东大会由全体股东组成。董事会对股东会负责，决定公司的经营计划和投资方案等。"
+    },
+    {
+      "kind": "text",
+      "text": "董事、监事、高级管理人员应当遵守法律、行政法规和公司章程，对公司负有忠实义务和勤勉义务，不得利用职权收受贿赂或者其他非法收入，不得侵占公司的财产。"
+    },
+    {
+      "kind": "text",
+      "text": "信息披露义务人应当及时、真实、准确、完整地披露信息，不得有虚假记载、误导性陈述或者重大遗漏。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "公司法",
+    "公司治理"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第7章 经济法综合应用·公司治理与证券"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第2节 公司治理与证券"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第7章 公司治理与证券 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

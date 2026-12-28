@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.governance.response",
+  "subject": "strategy-risk",
+  "title": "风险应对与风险理财",
+  "chapterId": "ch06-governance",
+  "parentId": null,
+  "order": 40,
+  "summary": "风险应对策略、风险理财措施与全面风险管理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "风险应对策略主要包括风险规避、风险降低、风险转移和风险承受。风险规避是退出或避免产生风险的活动；风险降低是采取措施降低风险发生概率或影响程度；风险转移是通过保险、担保、外包等方式将风险转移给第三方；风险承受是企业在风险容忍度内接受风险。"
+    },
+    {
+      "kind": "text",
+      "text": "风险理财是针对财务风险的措施，包括保险、套期保值、风险准备金、担保等，其目的是在风险发生时获得资金支持或降低财务损失。"
+    },
+    {
+      "kind": "text",
+      "text": "全面风险管理强调全员参与、全过程管理、全方位覆盖，将风险管理融入战略制定与日常经营；企业应建立风险管理的组织体系、制度流程、信息系统和报告机制，并培育风险管理文化。"
+    },
+    {
+      "kind": "text",
+      "text": "风险应对措施的选择应综合考虑风险的重要性、成本效益、企业内部条件及外部环境约束。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "风险应对",
+    "风险理财",
+    "全面风险管理"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第6章 公司治理与风险管理·风险应对与风险理财"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第6章 第4节 风险应对与风险理财"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第6章 风险应对与风险理财 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

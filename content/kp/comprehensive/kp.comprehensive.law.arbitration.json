@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.law.arbitration",
+  "subject": "comprehensive",
+  "title": "票据、仲裁与民事诉讼",
+  "chapterId": "ch07-law",
+  "parentId": null,
+  "order": 50,
+  "summary": "票据权利、仲裁与民事诉讼的基本规则。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "票据行为包括出票、背书、承兑、保证。票据的签发、取得和转让，应当遵循诚实信用的原则，具有真实的交易关系和债权债务关系。"
+    },
+    {
+      "kind": "text",
+      "text": "当事人达成仲裁协议，一方向人民法院起诉的，人民法院不予受理，但仲裁协议无效的除外。"
+    },
+    {
+      "kind": "text",
+      "text": "民事诉讼实行两审终审制度；当事人对一审判决不服的，可以在法定期限内向上一级人民法院提起上诉。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "票据",
+    "仲裁"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第7章 经济法综合应用·票据、仲裁与民事诉讼"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第7章 第5节 票据、仲裁与民事诉讼"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第7章 票据、仲裁与民事诉讼 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

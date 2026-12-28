@@ -1,0 +1,150 @@
+{
+  "id": "kp.accounting.basic.inventorycheck.cash",
+  "subject": "accounting",
+  "title": "库存现金的清查",
+  "chapterId": "bch09-inventory-check",
+  "parentId": null,
+  "order": 30,
+  "summary": "库存现金采用实地盘点法清查，出纳人员必须在场，盘点结果填入「现金盘点报告表」并由盘点人和出纳员签章；现金短缺或溢余先记入「待处理财产损溢」，查明原因后按不同情况处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "库存现金的清查采用实地盘点法。清查时出纳人员必须在场，由清查人员监盘；一般采取突击盘点方式，防止盘点前临时补记或挪用现金。"
+    },
+    {
+      "kind": "text",
+      "text": "清查步骤：结出库存现金日记账余额；清点库存现金实有数；将账存数与实存数核对，填制「现金盘点报告表」，列明账存数、实存数和盘盈盘亏金额，由盘点人员和出纳人员签章。现金盘点报告表是调整现金账簿记录的原始凭证。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "情形",
+        "批准前",
+        "批准后"
+      ],
+      "rows": [
+        [
+          "现金短缺",
+          "借：待处理财产损溢　贷：库存现金",
+          "责任人或保险公司赔偿：借：其他应收款　贷：待处理财产损溢；无法查明原因：借：管理费用　贷：待处理财产损溢"
+        ],
+        [
+          "现金溢余",
+          "借：库存现金　贷：待处理财产损溢",
+          "应支付给有关人员或单位：借：待处理财产损溢　贷：其他应付款；无法查明原因：借：待处理财产损溢　贷：营业外收入"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "库存现金清查中发现白条抵库的，应查明原因；白条不能抵充库存现金，应作为现金短缺处理。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "「现金盘点报告表」是原始凭证，是调整库存现金账簿记录的依据；「银行存款余额调节表」只能用于对账，不能作为记账依据，二者不可混淆。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "库存现金清查",
+    "待处理财产损溢",
+    "现金盘点报告表"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 财产清查·库存现金的清查"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·库存现金的清查 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "库存现金清查",
+    "现金盘点",
+    "现金盘点报告表",
+    "现金溢余",
+    "现金短缺"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "现金短缺批准前后的账务处理",
+      "kind": "entry",
+      "prompt": "盘点发现现金短缺，批准前如何调账？批准后按原因如何转销？",
+      "traps": "批准前直接计入管理费用，或把应由责任人赔偿的计入管理费用。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "现金溢余的账务处理",
+      "kind": "entry",
+      "prompt": "发现现金溢余，批准前贷记什么科目？无法查明原因时批准后计入什么科目？",
+      "traps": "把无法查明原因的现金溢余计入其他应付款或管理费用。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "现金清查的方法与原始凭证",
+      "kind": "concept",
+      "prompt": "库存现金清查采用什么方法？应填制什么原始凭证？",
+      "traps": "误答为对账单核对法或银行存款余额调节表。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "现金盘亏 200 元",
+      "text": "某企业盘点库存现金，日记账余额 5 000 元，实存 4 800 元。批准前：借：待处理财产损溢 200，贷：库存现金 200；无法查明原因批准后：借：管理费用 200，贷：待处理财产损溢 200。"
+    },
+    {
+      "title": "现金盘盈 300 元",
+      "text": "某企业盘点发现现金实存比账存多 300 元。批准前：借：库存现金 300，贷：待处理财产损溢 300；无法查明原因批准后：借：待处理财产损溢 300，贷：营业外收入 300。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.inventorycheck.concept",
+      "note": "先理解财产清查的一般概念与分类"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.inventorycheck.bank",
+      "note": "现金清查 → 银行存款的清查"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.vouchers.original",
+      "note": "现金盘点报告表属于原始凭证"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 库存现金的清查",
+      "text": "库存现金清查采用实地盘点法，出纳人员必须在场，盘点结果填制现金盘点报告表，由盘点人员和出纳人员签章。"
+    }
+  ]
+}

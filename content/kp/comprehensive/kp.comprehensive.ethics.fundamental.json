@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.ethics.fundamental",
+  "subject": "comprehensive",
+  "title": "职业道德基本原则",
+  "chapterId": "ch08-ethics",
+  "parentId": null,
+  "order": 10,
+  "summary": "诚信、客观公正、专业胜任能力和应有的关注、保密、良好职业行为。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "诚信是职业道德的基本原则之一，要求会员在所有的职业活动中保持正直、诚实守信。"
+    },
+    {
+      "kind": "text",
+      "text": "客观公正要求会员不因偏见、利益冲突或他人的不当影响而损害自己的职业判断；专业胜任能力和应有的关注要求会员保持专业知识和技能，勤勉尽责。"
+    },
+    {
+      "kind": "text",
+      "text": "保密要求会员对在职业活动中获知的涉密信息予以保密，不得利用涉密信息为自己或第三方谋取不正当利益。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "职业道德",
+    "基本原则"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第8章 职业道德与职业能力·职业道德基本原则"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第1节 职业道德基本原则"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第8章 职业道德基本原则 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

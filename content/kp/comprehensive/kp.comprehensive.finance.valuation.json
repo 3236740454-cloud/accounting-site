@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.finance.valuation",
+  "subject": "comprehensive",
+  "title": "企业价值评估",
+  "chapterId": "ch05-finance",
+  "parentId": null,
+  "order": 10,
+  "summary": "现金流量折现模型、相对价值模型与价值评估的综合运用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业价值评估的现金流量折现模型下，实体价值=预测期实体现金流量现值+后续期价值现值，折现率通常采用加权平均资本成本。"
+    },
+    {
+      "kind": "text",
+      "text": "实体现金流量=税后经营净利润+折旧与摊销−经营营运资本增加−资本支出；股权现金流量=实体现金流量−税后利息费用+净负债增加。"
+    },
+    {
+      "kind": "text",
+      "text": "相对价值模型包括市盈率模型、市净率模型和市销率模型，使用时需注意可比公司的可比性以及比率驱动因素的差异。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "企业价值评估",
+    "现金流量折现"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第5章 财务成本管理综合·企业价值评估"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第5章 第1节 企业价值评估"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第5章 企业价值评估 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

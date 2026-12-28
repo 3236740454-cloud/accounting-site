@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.inventory.nrv",
+  "subject": "accounting",
+  "title": "可变现净值的确定",
+  "chapterId": "ch02-inventory",
+  "parentId": null,
+  "order": 60,
+  "summary": "可变现净值的基本公式、不同持有目的存货的可变现净值，以及材料存货期末计量的特殊情况。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "可变现净值是指在日常活动中，存货的估计售价减去至完工时估计将要发生的成本、估计的销售费用以及相关税费后的金额。直接用于出售的存货，以估计售价减去估计销售费用和相关税费确定；需要经过加工的存货，还需扣除至完工时估计将要发生的成本。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "用于生产产品的材料存货，如果所生产的产成品的可变现净值高于成本，材料仍按成本计量；只有产成品可变现净值低于成本时，材料才按可变现净值计量。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "可变现净值",
+    "存货期末计量"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第2章 存货·可变现净值的确定"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第6节 可变现净值的确定"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第2章 可变现净值的确定 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

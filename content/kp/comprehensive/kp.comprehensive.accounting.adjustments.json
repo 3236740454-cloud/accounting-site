@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.accounting.adjustments",
+  "subject": "comprehensive",
+  "title": "差错更正与资产负债表日后事项",
+  "chapterId": "ch02-accounting",
+  "parentId": null,
+  "order": 50,
+  "summary": "会计差错更正的追溯调整、日后调整事项与非调整事项的区分。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "前期重大会计差错应采用追溯重述法更正，调整发现当期期初留存收益及相关项目；不重要的前期差错可在发现当期直接调整。"
+    },
+    {
+      "kind": "text",
+      "text": "资产负债表日后事项分为调整事项和非调整事项。调整事项是指对资产负债表日已经存在的情况提供了新的或进一步证据的事项，应调整资产负债表日编制的财务报表。"
+    },
+    {
+      "kind": "text",
+      "text": "常见的调整事项包括日后诉讼案件结案、日后取得确凿证据表明资产在资产负债表日已发生减值、日后发现财务报表舞弊或差错等。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "差错更正",
+    "日后事项"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第2章 会计综合应用·差错更正与资产负债表日后事项"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第5节 差错更正与资产负债表日后事项"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第2章 差错更正与资产负债表日后事项 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

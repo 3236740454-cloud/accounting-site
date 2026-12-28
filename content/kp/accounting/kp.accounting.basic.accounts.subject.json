@@ -1,0 +1,173 @@
+{
+  "id": "kp.accounting.basic.accounts.subject",
+  "subject": "accounting",
+  "title": "会计科目的概念与分类",
+  "chapterId": "bch03-accounts",
+  "parentId": null,
+  "order": 10,
+  "summary": "会计科目是对会计要素的具体内容进行分类核算的项目。按反映的经济内容分为资产类、负债类、所有者权益类、成本类和损益类；按提供信息的详细程度及其统驭关系分为总分类科目和明细分类科目。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计科目是对会计要素的具体内容进行分类核算的项目。每一个会计科目都应当明确反映一定的经济内容，并应具有一定的结构和格式要求（由账户实现）。"
+    },
+    {
+      "kind": "text",
+      "text": "按反映的经济内容（所属会计要素），会计科目分为资产类、负债类、所有者权益类、成本类和损益类科目；按提供信息的详细程度及其统驭关系，分为总分类科目（一级科目、总账科目）和明细分类科目（子目、细目）。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类标准",
+        "类别",
+        "举例"
+      ],
+      "rows": [
+        [
+          "按经济内容",
+          "资产类",
+          "库存现金、银行存款、应收账款、原材料、固定资产"
+        ],
+        [
+          "按经济内容",
+          "负债类",
+          "短期借款、应付账款、应付职工薪酬、应交税费"
+        ],
+        [
+          "按经济内容",
+          "所有者权益类",
+          "实收资本、资本公积、盈余公积、本年利润"
+        ],
+        [
+          "按经济内容",
+          "成本类",
+          "生产成本、制造费用"
+        ],
+        [
+          "按经济内容",
+          "损益类",
+          "主营业务收入、主营业务成本、销售费用、管理费用"
+        ],
+        [
+          "按详细程度及统驭关系",
+          "总分类科目 / 明细分类科目",
+          "原材料 / 原材料——甲材料"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "总分类科目提供总括核算指标，明细分类科目提供详细核算指标；明细分类科目是对总分类科目的进一步分类，二者反映的经济内容相同，只是详细程度不同。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "会计科目只是分类核算的项目名称，本身没有结构；账户是根据会计科目设置的、具有一定格式和结构的载体，会计核算通过账户进行。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "会计科目",
+    "会计科目分类"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目与账户·会计科目的概念与分类"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·会计科目的概念与分类 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "会计科目定义",
+    "总分类科目",
+    "明细分类科目",
+    "会计科目分类",
+    "一级科目"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "会计科目与账户的关系",
+      "kind": "concept",
+      "prompt": "会计科目与账户有什么区别和联系？",
+      "traps": "认为会计科目就是账户，或认为会计科目也有结构。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "会计科目按经济内容的分类",
+      "kind": "concept",
+      "prompt": "下列各项中属于资产类（负债类、所有者权益类）科目的是？",
+      "traps": "把「本年利润」误归为损益类，或把成本类科目混入资产类。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "总分类科目与明细分类科目的区分",
+      "kind": "judgment",
+      "prompt": "「应收账款」与「应收账款——甲公司」分别属于哪一类科目？",
+      "traps": "把明细科目当作总分类科目。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "原材料科目的分层设置",
+      "text": "企业设置「原材料」总分类科目，其下按材料品种设置「原材料——甲材料」「原材料——乙材料」等明细分类科目，总括与详细核算相结合。"
+    },
+    {
+      "title": "本年利润的归属",
+      "text": "「本年利润」科目用于核算企业当期实现的净利润（或发生的净亏损），属于所有者权益类科目，不列入损益类科目。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.equation",
+      "note": "会计科目是对会计要素的进一步分类"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.accounts.setting",
+      "note": "会计科目的概念 → 会计科目的设置原则"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "会计科目是名称，账户是载体并具有结构"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目的概念",
+      "text": "会计科目是对会计要素的具体内容进行分类核算的项目。"
+    },
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目的分类",
+      "text": "会计科目按反映的经济内容分为资产类、负债类、所有者权益类、成本类和损益类科目。"
+    }
+  ]
+}

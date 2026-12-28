@@ -1,0 +1,55 @@
+{
+  "id": "kp.accounting.oth.fairvalue",
+  "subject": "accounting",
+  "title": "公允价值计量",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 100,
+  "summary": "公允价值的定义；主要市场与最有利市场；输入值的三层次；估值技术。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "公允价值，是指市场参与者在计量日发生的有序交易中，出售一项资产所能收到或者转移一项负债所需支付的价格。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当将公允价值计量所使用的输入值划分为三个层次：第一层次输入值是在计量日能够取得的相同资产或负债在活跃市场上未经调整的报价；第二层次输入值是除第一层次输入值外相关资产或负债直接或间接可观察的输入值；第三层次输入值是相关资产或负债的不可观察输入值。企业应当优先使用第一层次输入值，其次使用第二层次输入值，最后使用第三层次输入值。"
+    },
+    {
+      "kind": "text",
+      "text": "企业以公允价值计量相关资产或负债，应当假定出售资产或者转移负债的有序交易在相关资产或负债的主要市场进行；不存在主要市场的，应当假定该交易在相关资产或负债的最有利市场进行。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "公允价值",
+    "输入值层次"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·公允价值计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第10节 公允价值计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 公允价值计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

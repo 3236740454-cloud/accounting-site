@@ -1,0 +1,56 @@
+{
+  "id": "kp.tax.customs.admin",
+  "subject": "tax",
+  "title": "关税的缴纳、减免与监管",
+  "chapterId": "ch07-customs",
+  "parentId": null,
+  "order": 20,
+  "summary": "关税缴款期限、滞纳金、减免税货物监管。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "纳税人应当自海关填发税款缴款书之日起15日内缴纳税款；逾期缴纳的，由海关征收滞纳金，滞纳金按日加收滞纳税款的万分之五。"
+    },
+    {
+      "kind": "text",
+      "text": "经海关核准暂时进境或者暂时出境并在6个月内复运出境或者复运进境的货样、展览品、施工机械等，在货物收发货人向海关缴纳相当于税款的保证金或者提供担保后，准予暂时免纳关税。"
+    },
+    {
+      "kind": "text",
+      "text": "特定减免税货物在海关监管年限内，未经海关许可，不得擅自转让、抵押、质押、移作他用或者进行其他处置。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "关税",
+    "缴纳",
+    "监管"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第7章 关税法·关税的缴纳、减免与监管"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第7章 第2节 关税的缴纳、减免与监管"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第7章 关税的缴纳、减免与监管 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

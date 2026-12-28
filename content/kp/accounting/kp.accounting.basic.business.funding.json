@@ -1,0 +1,164 @@
+{
+  "id": "kp.accounting.basic.business.funding",
+  "subject": "accounting",
+  "title": "资金筹集业务的核算",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 10,
+  "summary": "资金筹集包括所有者投入资本和向债权人借入资金。投入资本通过「实收资本（股本）」「资本公积」核算，借入资金通过「短期借款」「长期借款」核算，短期借款利息计入财务费用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业筹集资金的渠道主要有两条：一是所有者投入资本，形成所有者权益；二是向债权人借入资金，形成负债。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "业务",
+        "会计分录"
+      ],
+      "rows": [
+        [
+          "收到投资者投入货币资金",
+          "借：银行存款　贷：实收资本（股本）"
+        ],
+        [
+          "接受投资者投入设备等非货币财产",
+          "借：固定资产（按约定价值）　贷：实收资本（股本）　贷：资本公积（差额）"
+        ],
+        [
+          "向银行借入短期借款",
+          "借：银行存款　贷：短期借款"
+        ],
+        [
+          "向银行借入长期借款",
+          "借：银行存款　贷：长期借款"
+        ],
+        [
+          "按月计提短期借款利息",
+          "借：财务费用　贷：应付利息"
+        ],
+        [
+          "到期归还短期借款",
+          "借：短期借款　贷：银行存款"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "月利息 = 借款本金 × 年利率 ÷ 12",
+      "text": "短期借款利息计入财务费用，按季或按月计提的通过「应付利息」核算"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "投资者实际缴付的出资额超过其在注册资本（股本）中所占份额的部分，属于资本溢价或股本溢价，应计入「资本公积」，不能全部计入「实收资本」或「股本」。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "借入的款项需要还本付息，属于负债；投资者投入的资本不要求偿还，属于所有者权益。两者在「资产 = 负债 + 所有者权益」中归属不同。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "实收资本",
+    "短期借款",
+    "资本公积"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·资金筹集业务的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·资金筹集业务的核算 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "资金筹集",
+    "实收资本",
+    "短期借款",
+    "资本公积",
+    "借款利息"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "投入资本的账务处理",
+      "kind": "entry",
+      "prompt": "收到投资者投入货币资金或设备的会计分录。",
+      "traps": "把超过注册资本份额的部分也计入实收资本。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "借款及利息的计算与处理",
+      "kind": "calc",
+      "prompt": "计算短期借款的月利息并编制计提分录。",
+      "traps": "把年利率直接当作月利率计算。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "借入资金与自有资金辨析",
+      "kind": "judgment",
+      "prompt": "向银行借入的款项是否属于所有者权益？",
+      "traps": "把负债与所有者权益混为一谈。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "收到投资者投入货币资金",
+      "text": "企业收到投资者投入的货币资金 500 000 元存入银行：借「银行存款」500 000，贷「实收资本」500 000。"
+    },
+    {
+      "title": "借入短期借款并计提利息",
+      "text": "12 月 1 日向银行借入期限 3 个月的借款 100 000 元，年利率 6%：借「银行存款」100 000，贷「短期借款」100 000；每月应计提利息 100 000 × 6% ÷ 12 = 500 元，借「财务费用」500，贷「应付利息」500。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.equity",
+      "note": "所有者权益与负债的区分"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.business.purchase",
+      "note": "筹资 → 供应过程"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.overview.elements",
+      "note": "综合全集保留 CPA 会计「会计要素」"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 资金筹集业务的核算",
+      "text": "投资者投入的资本，股份有限公司记入「股本」，其他企业记入「实收资本」。"
+    }
+  ]
+}

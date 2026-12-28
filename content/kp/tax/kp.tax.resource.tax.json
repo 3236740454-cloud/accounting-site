@@ -1,0 +1,56 @@
+{
+  "id": "kp.tax.resource.tax",
+  "subject": "tax",
+  "title": "资源税、环境保护税与烟叶税",
+  "chapterId": "ch06-small-taxes",
+  "parentId": null,
+  "order": 40,
+  "summary": "资源税征税范围、环境保护税应税污染物与计税依据、烟叶税。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "在中华人民共和国领域和中华人民共和国管辖的其他海域开发应税资源的单位和个人，为资源税的纳税人。资源税实行从价计征或者从量计征。"
+    },
+    {
+      "kind": "text",
+      "text": "在中华人民共和国领域和中华人民共和国管辖的其他海域直接向环境排放应税污染物的企业事业单位和其他生产经营者，为环境保护税的纳税人。应税污染物包括大气污染物、水污染物、固体废物和噪声。"
+    },
+    {
+      "kind": "text",
+      "text": "在中华人民共和国境内收购烟叶的单位为烟叶税的纳税人。烟叶税实行比例税率，税率为20%。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "资源税",
+    "环境保护税",
+    "烟叶税"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第6章 小税种与附加税费·资源税、环境保护税与烟叶税"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第6章 第4节 资源税、环境保护税与烟叶税"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第6章 资源税、环境保护税与烟叶税 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

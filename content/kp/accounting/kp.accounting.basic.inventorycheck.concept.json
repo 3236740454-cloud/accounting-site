@@ -1,0 +1,170 @@
+{
+  "id": "kp.accounting.basic.inventorycheck.concept",
+  "subject": "accounting",
+  "title": "财产清查的概念、种类与作用",
+  "chapterId": "bch09-inventory-check",
+  "parentId": null,
+  "order": 10,
+  "summary": "财产清查是通过盘点或核对，确定货币资金、实物资产和往来款项的实存数，查明账存数与实存数是否相符的专门方法；按范围分为全面清查和局部清查，按时间分为定期清查和不定期清查。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "财产清查是指通过对货币资金、实物资产和往来款项等各项财产的盘点或核对，确定其实存数，查明账存数与实存数是否相符的一种专门方法。"
+    },
+    {
+      "kind": "text",
+      "text": "财产清查的作用：保证账实相符，提高会计资料的真实性；保护财产物资的安全完整；挖掘财产物资潜力，加速资金周转；健全财产管理制度，明确经济责任；促进企业遵守财经纪律和结算制度。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "分类标准",
+        "种类",
+        "要点"
+      ],
+      "rows": [
+        [
+          "按清查范围",
+          "全面清查",
+          "对全部财产物资、货币资金和往来款项全面盘点核对"
+        ],
+        [
+          "",
+          "局部清查",
+          "对部分财产物资进行的清查，如库存现金每日盘点、原材料轮流盘点"
+        ],
+        [
+          "按清查时间",
+          "定期清查",
+          "按预先计划安排的时间进行，如年末、季末、月末"
+        ],
+        [
+          "",
+          "不定期清查",
+          "根据需要临时进行，如更换保管人员、发生自然灾害、单位撤销合并等"
+        ],
+        [
+          "按组织者",
+          "内部清查",
+          "由本单位自行组织"
+        ],
+        [
+          "",
+          "外部清查",
+          "由上级主管部门、审计机关、注册会计师等外部机构组织"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "全面清查的适用情形：年终决算前；单位撤销、合并、分立、改制、重组或改变隶属关系时；中外合资、国内联营前；开展清产核资时；企业主要负责人调离或离任时。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "全面清查与定期清查、不定期清查是交叉关系：全面清查既可以是定期清查（如年终决算前），也可以是不定期清查（如单位撤销时）；定期清查既可以是全面清查，也可以是局部清查（如月末盘点库存现金）。"
+    }
+  ],
+  "examWeight": 0.55,
+  "tags": [
+    "财产清查",
+    "全面清查",
+    "局部清查"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 财产清查·财产清查的概念、种类与作用"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·财产清查的概念、种类与作用 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "财产清查",
+    "全面清查",
+    "局部清查",
+    "定期清查",
+    "不定期清查"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "全面清查与局部清查的适用情形",
+      "kind": "concept",
+      "prompt": "年终决算前、更换保管人员时分别属于哪种清查？",
+      "traps": "把局部清查误判为全面清查，或把不定期清查误判为定期清查。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "清查分类的交叉关系",
+      "kind": "judgment",
+      "prompt": "全面清查既可以是定期清查，也可以是不定期清查。",
+      "traps": "把「全面」与「定期」、「局部」与「不定期」机械对应。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "自然灾害后的清查类型判断",
+      "kind": "case",
+      "prompt": "企业发生重大自然灾害造成财产损失时进行的清查属于哪种类型？",
+      "traps": "误答为定期清查或全面清查（按范围原本可以是局部或全面）。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "年终决算前的全面清查",
+      "text": "年度终了前，企业要对全部财产物资、货币资金和往来款项进行盘点核对，属于全面清查，也属于定期清查。"
+    },
+    {
+      "title": "更换保管员的局部清查",
+      "text": "仓库保管员调岗时，只对其保管的原材料进行盘点，属于局部清查；因临时需要而进行，属于不定期清查。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.overview.methods",
+      "note": "财产清查是会计核算的专门方法之一"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.inventorycheck.stock",
+      "note": "清查概念 → 存货盘存制度"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.books.reconciliation",
+      "note": "账实核对是财产清查在账簿环节的体现"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第9章 财产清查的概念",
+      "text": "财产清查是指通过对货币资金、实物资产和往来款项的盘点或核对，确定其实存数，查明账存数与实存数是否相符的一种专门方法。"
+    }
+  ]
+}

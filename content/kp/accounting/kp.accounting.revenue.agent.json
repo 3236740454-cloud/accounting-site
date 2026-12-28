@@ -1,0 +1,53 @@
+{
+  "id": "kp.accounting.revenue.agent",
+  "subject": "accounting",
+  "title": "主要责任人与代理人",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 90,
+  "summary": "主要责任人按总额确认收入，代理人按净额（佣金或手续费）确认收入；判断主要责任人的因素。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业应当根据其在向客户转让商品前是否拥有对该商品的控制权，来判断其从事交易时的身份是主要责任人还是代理人。企业在向客户转让商品前能够控制该商品的，该企业为主要责任人，应当按照已收或应收对价总额确认收入；否则，该企业为代理人，应当按照预期有权收取的佣金或手续费的金额确认收入。"
+    },
+    {
+      "kind": "text",
+      "text": "判断企业在向客户转让商品前是否拥有对该商品的控制权时，应当综合考虑：企业承担向客户转让商品的主要责任；企业在转让商品之前或之后承担了该商品的存货风险；企业有权自主决定所交易商品的价格；其他相关事实和情况。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "主要责任人",
+    "代理人",
+    "总额法",
+    "净额法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·主要责任人与代理人"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第9节 主要责任人与代理人"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 主要责任人与代理人 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

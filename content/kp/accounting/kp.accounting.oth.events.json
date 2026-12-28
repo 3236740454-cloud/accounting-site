@@ -1,0 +1,61 @@
+{
+  "id": "kp.accounting.oth.events",
+  "subject": "accounting",
+  "title": "资产负债表日后事项",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 40,
+  "summary": "日后事项涵盖期间；调整事项与非调整事项的判断与处理；拟分配股利。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产负债表日后事项，是指资产负债表日至财务报告批准报出日之间发生的有利或不利事项。资产负债表日后事项包括资产负债表日后调整事项和资产负债表日后非调整事项。"
+    },
+    {
+      "kind": "text",
+      "text": "资产负债表日后调整事项，是指对资产负债表日已经存在的情况提供了新的或进一步证据的事项。企业发生的资产负债表日后调整事项，应当调整资产负债表日的财务报表。"
+    },
+    {
+      "kind": "text",
+      "text": "资产负债表日后非调整事项，是指表明资产负债表日后发生的情况的事项。企业发生的非调整事项，不应当调整资产负债表日的财务报表，但重要的非调整事项应当在附注中披露。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "资产负债表日后，企业利润分配方案中拟分配的以及经审议批准宣告发放的股利或利润，不确认为资产负债表日的负债，但应当在附注中单独披露。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "日后事项",
+    "调整事项",
+    "非调整事项"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·资产负债表日后事项"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第4节 资产负债表日后事项"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 资产负债表日后事项 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

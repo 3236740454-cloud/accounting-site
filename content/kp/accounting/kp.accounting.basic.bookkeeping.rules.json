@@ -1,0 +1,148 @@
+{
+  "id": "kp.accounting.basic.bookkeeping.rules",
+  "subject": "accounting",
+  "title": "借贷记账法的记账规则",
+  "chapterId": "bch04-bookkeeping",
+  "parentId": null,
+  "order": 30,
+  "summary": "借贷记账法的记账规则是「有借必有贷，借贷必相等」，其依据是经济业务对会计等式的影响和账户结构；应用时依次分析业务、确定账户性质、判断增减、确定借贷方向。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "借贷记账法的记账规则是「有借必有贷，借贷必相等」。其理论依据是会计等式，以及经济业务发生后对会计等式各要素的影响必然保持平衡；账户结构则决定了每类账户借贷方向所表示的增减含义。"
+    },
+    {
+      "kind": "text",
+      "text": "运用记账规则时，一般按以下步骤分析：①分析经济业务的内容，确定涉及的两个或两个以上账户；②判断各账户的性质（资产、负债、所有者权益、收入、费用等）；③判断各账户金额是增加还是减少；④根据账户结构确定应借应贷方向；⑤检查借方金额合计与贷方金额合计是否相等。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "经济业务类型",
+        "借贷方向示例"
+      ],
+      "rows": [
+        [
+          "资产增加、负债增加",
+          "借：资产类账户　贷：负债类账户"
+        ],
+        [
+          "资产增加、所有者权益增加",
+          "借：资产类账户　贷：所有者权益类账户"
+        ],
+        [
+          "资产减少、负债减少",
+          "借：负债类账户　贷：资产类账户"
+        ],
+        [
+          "资产一增一减",
+          "借：资产类账户　贷：另一资产类账户"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "在借贷记账法下，每项经济业务所涉及的账户之间形成应借、应贷关系，称为账户对应关系；存在对应关系的账户称为对应账户。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "「有借必有贷，借贷必相等」不等于「只能一借一贷」：只涉及两个账户的简单分录是一借一贷，涉及三个及以上账户的复合分录可以是一借多贷或一贷多借。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "记账规则",
+    "账户对应关系"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 复式记账·借贷记账法的记账规则"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·借贷记账法的记账规则 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "有借必有贷",
+    "借贷必相等",
+    "记账规则",
+    "账户对应关系"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "记账规则的内容",
+      "kind": "concept",
+      "prompt": "借贷记账法的记账规则是什么？",
+      "traps": "把「有借必有贷」误记为「有贷必有借」等变体。",
+      "difficulty": 1,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "根据业务判断借贷方向",
+      "kind": "entry",
+      "prompt": "给出经济业务，判断应借应贷账户。",
+      "traps": "混淆负债减少与资产减少的登记方向。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "复合分录的类型",
+      "kind": "judgment",
+      "prompt": "一笔业务是否可以编制一借多贷的分录？",
+      "traps": "误以为每笔业务只能编一借一贷的简单分录。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "从银行提取现金",
+      "text": "从银行提取现金 5 000 元备用：库存现金（资产）增加记借方，银行存款（资产）减少记贷方，分录为借「库存现金」5 000，贷「银行存款」5 000。"
+    },
+    {
+      "title": "购入材料部分付款部分赊欠",
+      "text": "购入原材料 10 000 元，其中 6 000 元以银行存款支付、4 000 元暂欠：借「原材料」10 000，贷「银行存款」6 000，贷「应付账款」4 000，借方与贷方合计均为 10 000 元。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.bookkeeping.debit",
+      "note": "记账规则建立在账户结构之上"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.bookkeeping.entry",
+      "note": "记账规则 → 编制会计分录"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第4章 借贷记账法的记账规则",
+      "text": "借贷记账法的记账规则是：有借必有贷，借贷必相等。"
+    }
+  ]
+}

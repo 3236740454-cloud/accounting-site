@@ -1,0 +1,55 @@
+{
+  "id": "kp.accounting.oth.heldforsale",
+  "subject": "accounting",
+  "title": "持有待售的非流动资产",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 80,
+  "summary": "持有待售类别的划分条件；初始计量（账面价值与公允价值减去出售费用后的净额孰低）；不再计提折旧。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "非流动资产或处置组同时满足下列条件的，应当划分为持有待售类别：（一）根据类似交易中出售此类资产或处置组的惯例，在当前状况下即可立即出售；（二）出售极可能发生，即企业已经就一项出售计划作出决议且获得确定的购买承诺，预计出售将在一年内完成。"
+    },
+    {
+      "kind": "text",
+      "text": "企业将非流动资产或处置组首次划分为持有待售类别前，应当按照相关会计准则规定计量非流动资产或处置组中各项资产和负债的账面价值。初始计量或在资产负债表日重新计量持有待售的非流动资产或处置组时，其账面价值高于公允价值减去出售费用后的净额的，应当将账面价值减记至公允价值减去出售费用后的净额，减记的金额确认为资产减值损失，计入当期损益，同时计提持有待售资产减值准备。"
+    },
+    {
+      "kind": "text",
+      "text": "持有待售的非流动资产或处置组中的非流动资产不应计提折旧或摊销。持有待售的非流动资产或处置组应当在资产负债表中单独列示。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "持有待售",
+    "终止经营"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·持有待售的非流动资产"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第8节 持有待售的非流动资产"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 持有待售的非流动资产 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

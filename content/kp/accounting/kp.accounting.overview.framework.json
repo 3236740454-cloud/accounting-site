@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.overview.framework",
+  "subject": "accounting",
+  "title": "会计基本假设与会计基础",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 10,
+  "summary": "会计主体、持续经营、会计分期、货币计量四项基本假设，以及权责发生制与收付实现制的区别。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计基本假设是企业会计确认、计量和报告的前提。会计主体界定会计核算的空间范围；持续经营假定企业在可预见的未来会按当前规模和状态持续经营下去；会计分期把持续经营期间划分为若干连续的、等长的期间；货币计量假定企业以货币作为统一计量尺度。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "法律主体必然是会计主体，但会计主体不一定是法律主体，如分公司、企业集团、企业年金基金均可作为会计主体。"
+    },
+    {
+      "kind": "text",
+      "text": "权责发生制以权利已经取得或义务已经发生为标志确认收入和费用，不以款项的实际收付为标志；收付实现制以现金收付为标志，主要用于行政事业单位预算会计。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "会计基本假设",
+    "权责发生制"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·会计基本假设与会计基础"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第1节 会计基本假设与会计基础"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 会计基本假设与会计基础 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

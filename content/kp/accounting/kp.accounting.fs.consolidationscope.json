@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.fs.consolidationscope",
+  "subject": "accounting",
+  "title": "合并财务报表的合并范围",
+  "chapterId": "ch13-financial-statements",
+  "parentId": null,
+  "order": 90,
+  "summary": "控制的三要素；合并范围的确定（母公司全部子公司，投资性主体例外）；不纳入合并范围的情形。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合并财务报表的合并范围应当以控制为基础予以确定。控制，是指投资方拥有对被投资方的权力，通过参与被投资方的相关活动而享有可变回报，并且有能力运用对被投资方的权力影响其回报金额。"
+    },
+    {
+      "kind": "text",
+      "text": "母公司应当将其全部子公司（包括母公司所控制的单独主体）纳入合并财务报表的合并范围。母公司为投资性主体的，其控制的子公司中，只有那些为投资性主体的投资活动提供相关服务的子公司才应当纳入合并范围，其他子公司不纳入合并范围。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "合并范围",
+    "控制",
+    "子公司"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第13章 财务报表·合并财务报表的合并范围"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第13章 第9节 合并财务报表的合并范围"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第13章 合并财务报表的合并范围 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

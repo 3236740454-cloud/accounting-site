@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.financialassets.fvocidebt",
+  "subject": "accounting",
+  "title": "以公允价值计量且其变动计入其他综合收益的债权投资",
+  "chapterId": "ch06-financial-assets",
+  "parentId": null,
+  "order": 60,
+  "summary": "其他债权投资的初始计量（含交易费用）、实际利率法确认利息收入、公允价值变动计入其他综合收益、处置与减值。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "以公允价值计量且其变动计入其他综合收益的债权类金融资产，初始计量按公允价值加上相关交易费用；持有期间按实际利率法确认的利息收入计入「投资收益」；资产负债表日公允价值变动计入「其他综合收益」；处置时，取得价款与账面余额的差额计入「投资收益」，原计入其他综合收益的累计金额转入「投资收益」。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "该类金融资产计提的减值准备不影响其账面价值，而是借记「信用减值损失」，贷记「其他综合收益——信用减值准备」。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "其他债权投资",
+    "其他综合收益"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第6章 金融资产·以公允价值计量且其变动计入其他综合收益的债权投资"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第6章 第6节 以公允价值计量且其变动计入其他综合收益的债权投资"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第6章 以公允价值计量且其变动计入其他综合收益的债权投资 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

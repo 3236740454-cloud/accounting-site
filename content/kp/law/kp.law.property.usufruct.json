@@ -1,0 +1,61 @@
+{
+  "id": "kp.law.property.usufruct",
+  "subject": "law",
+  "title": "用益物权",
+  "chapterId": "ch02-property",
+  "parentId": null,
+  "order": 40,
+  "summary": "土地承包经营权、建设用地使用权、居住权与地役权的基本规则。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "土地承包经营权：耕地的承包期为30年；草地的承包期为30年至50年；林地的承包期为30年至70年。承包期内发包人不得调整承包地，不得收回承包地。"
+    },
+    {
+      "kind": "text",
+      "text": "建设用地使用权可以在土地的地表、地上或者地下分别设立。住宅建设用地使用权期限届满的，自动续期；非住宅建设用地使用权期限届满后的续期，依照法律规定办理。"
+    },
+    {
+      "kind": "text",
+      "text": "居住权人有权按照合同约定，对他人的住宅享有占有、使用的用益物权，以满足生活居住的需要。设立居住权，当事人应当采用书面形式订立居住权合同；居住权无偿设立，但是当事人另有约定的除外；设立居住权的，应当向登记机构申请居住权登记，居住权自登记时设立。居住权不得转让、继承。"
+    },
+    {
+      "kind": "text",
+      "text": "地役权自地役权合同生效时设立。当事人要求登记的，可以向登记机构申请地役权登记；未经登记，不得对抗善意第三人。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "物权",
+    "用益物权",
+    "居住权",
+    "地役权"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-law-outline",
+      "locator": "2026年考试大纲·第2章 物权法律制度·用益物权"
+    },
+    {
+      "sourceId": "src.cpa-2026-law-textbook",
+      "locator": "第2章 第4节 用益物权"
+    },
+    {
+      "sourceId": "src.npc-2026-laws",
+      "locator": "第2章 用益物权 相关法律条文"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

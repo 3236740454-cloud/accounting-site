@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.impairment.accounting",
+  "subject": "accounting",
+  "title": "减值损失的确认与会计处理",
+  "chapterId": "ch08-asset-impairment",
+  "parentId": null,
+  "order": 60,
+  "summary": "减值损失的计量与账务处理；资产组减值损失的分摊顺序与抵减限额；减值不得转回。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产的可收回金额低于其账面价值的，应当将资产的账面价值减记至可收回金额，减记的金额确认为资产减值损失，计入当期损益，同时计提相应的资产减值准备。"
+    },
+    {
+      "kind": "text",
+      "text": "资产组发生减值的，应当先抵减分摊至资产组中商誉的账面价值，然后根据资产组中除商誉之外的其他各项资产的账面价值所占比重，按比例抵减其他各项资产的账面价值。抵减后的各资产的账面价值不得低于以下三者之中最高者：该资产的公允价值减去处置费用后的净额（如可确定）、该资产预计未来现金流量的现值（如可确定）和零。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "减值损失",
+    "账务处理",
+    "分摊"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第8章 资产减值·减值损失的确认与会计处理"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第6节 减值损失的确认与会计处理"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第8章 减值损失的确认与会计处理 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

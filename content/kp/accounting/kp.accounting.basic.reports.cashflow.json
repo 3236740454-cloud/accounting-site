@@ -1,0 +1,160 @@
+{
+  "id": "kp.accounting.basic.reports.cashflow",
+  "subject": "accounting",
+  "title": "现金流量表的结构与编制",
+  "chapterId": "bch10-statements",
+  "parentId": null,
+  "order": 40,
+  "summary": "现金流量表是反映企业一定会计期间现金和现金等价物流入和流出情况的动态报表，将现金流量分为经营活动、投资活动和筹资活动三类。现金包括库存现金、可随时用于支付的银行存款和其他货币资金；现金等价物是自购买日起三个月内到期的短期投资。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "现金流量表是反映企业一定会计期间现金和现金等价物流入和流出情况的动态报表。现金，是指企业库存现金以及可以随时用于支付的存款；现金等价物，是指企业持有的期限短、流动性强、易于转换为已知金额现金、价值变动风险很小的投资，通常指自购买日起三个月内到期的投资。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "现金流量类别",
+        "主要项目举例"
+      ],
+      "rows": [
+        [
+          "经营活动",
+          "销售商品、提供劳务收到的现金；购买商品、接受劳务支付的现金；支付给职工以及为职工支付的现金；支付的各项税费"
+        ],
+        [
+          "投资活动",
+          "收回投资收到的现金；取得投资收益收到的现金；购建固定资产、无形资产和其他长期资产支付的现金；投资支付的现金"
+        ],
+        [
+          "筹资活动",
+          "吸收投资收到的现金；取得借款收到的现金；偿还债务支付的现金；分配股利、利润或偿付利息支付的现金"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "现金及现金等价物净增加额 = 经营活动现金流量净额 + 投资活动现金流量净额 + 筹资活动现金流量净额 + 汇率变动对现金的影响",
+      "text": "三类活动现金流量之和构成现金净增加额"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "企业用现金购买自购买日起三个月内到期的国债，只是现金与现金等价物之间的转换，不属于投资活动现金流量；超过三个月到期的投资才构成投资活动。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "现金流量表主表按直接法编制；附注（补充资料）中用间接法，以净利润为起点，调整非付现费用、非经营活动损益和经营性应收应付项目的变动等，将净利润调节为经营活动现金流量。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "现金流量表",
+    "现金及现金等价物",
+    "现金流量分类"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 财务报表·现金流量表的结构与编制"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·现金流量表的结构与编制 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "canonicalId": "kp.accounting.fs.cashflowbasics",
+  "aliases": [
+    "现金流量表",
+    "现金等价物",
+    "现金流量分类",
+    "经营活动现金流量",
+    "现金流量表编制"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "三类现金流量的划分",
+      "kind": "concept",
+      "prompt": "销售商品收到的现金、购建固定资产支付的现金、取得借款收到的现金分别属于哪类活动？",
+      "traps": "把购买固定资产计入经营活动，或把偿还借款计入经营活动。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "销售商品、提供劳务收到的现金的计算",
+      "kind": "calc",
+      "prompt": "根据营业收入和应收账款、预收账款的期初期末余额推算销售商品收到的现金。",
+      "traps": "应收账款增加应减、预收账款增加应加，方向弄反。",
+      "difficulty": 3,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "现金等价物的判断",
+      "kind": "judgment",
+      "prompt": "判断：自购买日起三个月内到期的国债属于现金等价物，购买时不属于投资活动现金流量。",
+      "traps": "把「一年内到期」的投资当成现金等价物，或把购买三个月内到期国债当成投资活动。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "销售商品、提供劳务收到的现金",
+      "text": "某企业本期营业收入1 000 000元，应收账款年初余额150 000元、年末余额250 000元，预收账款年初余额20 000元、年末余额40 000元，则销售商品、提供劳务收到的现金＝1 000 000＋（150 000－250 000）＋（40 000－20 000）＝920 000（元）。",
+      "sourceId": "src.textbook-basic-accounting"
+    },
+    {
+      "title": "经营活动产生的现金流量净额",
+      "text": "某企业本期销售商品收到现金560 000元，购买商品支付现金300 000元，支付职工工资120 000元，支付各项税费40 000元，支付其他与经营活动有关的现金20 000元，则经营活动产生的现金流量净额＝560 000－300 000－120 000－40 000－20 000＝80 000（元）。",
+      "sourceId": "src.textbook-basic-accounting"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.reports.income",
+      "note": "利润表按权责发生制确认，现金流量表按收付实现制反映现金"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.reports.notes",
+      "note": "报表之后是附注披露"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.cashflowbasics",
+      "note": "CPA 会计「现金流量表」章节的基础内容"
+    },
+    {
+      "type": "contrast",
+      "target": "kp.accounting.basic.reports.balance",
+      "note": "现金流量表是时期报表，资产负债表是时点报表"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第10章 现金流量表的结构与编制",
+      "text": "现金流量表是反映企业一定会计期间现金和现金等价物流入和流出的报表。"
+    }
+  ]
+}

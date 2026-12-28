@@ -1,0 +1,62 @@
+{
+  "id": "kp.accounting.oth.grants",
+  "subject": "accounting",
+  "title": "政府补助",
+  "chapterId": "ch14-other",
+  "parentId": null,
+  "order": 50,
+  "summary": "政府补助的特征与分类；与资产相关、与收益相关政府补助的总额法与净额法；日常活动相关的判断。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "政府补助，是指企业从政府无偿取得货币性资产或非货币性资产。政府补助具有下列特征：来源于政府的经济资源；无偿性。"
+    },
+    {
+      "kind": "text",
+      "text": "政府补助分为与资产相关的政府补助和与收益相关的政府补助。与资产相关的政府补助，是指企业取得的、用于购建或以其他方式形成长期资产的政府补助。与资产相关的政府补助，应当冲减相关资产的账面价值或确认为递延收益；确认为递延收益的，应当在相关资产使用寿命内按照合理、系统的方法分期计入损益。"
+    },
+    {
+      "kind": "text",
+      "text": "与收益相关的政府补助，用于补偿企业以后期间的相关成本费用或损失的，确认为递延收益，并在确认相关成本费用或损失的期间，计入当期损益或冲减相关成本；用于补偿企业已发生的相关成本费用或损失的，直接计入当期损益或冲减相关成本。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "与企业日常活动相关的政府补助，应当按照经济业务实质，计入其他收益或冲减相关成本费用；与企业日常活动无关的政府补助，应当计入营业外收支。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "政府补助",
+    "递延收益",
+    "总额法",
+    "净额法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第14章 会计政策、日后事项及其他·政府补助"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第14章 第5节 政府补助"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第14章 政府补助 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

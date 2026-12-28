@@ -1,0 +1,81 @@
+{
+  "id": "kp.accounting.overview.quality",
+  "subject": "accounting",
+  "title": "会计信息质量要求",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 20,
+  "summary": "可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性和及时性八项质量要求。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计信息质量要求是对企业财务报告中所提供会计信息质量的基本要求，包括可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性和及时性。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "质量要求",
+        "核心含义"
+      ],
+      "rows": [
+        [
+          "可靠性",
+          "以实际发生的交易或事项为依据，如实反映，内容完整"
+        ],
+        [
+          "相关性",
+          "与使用者的经济决策需要相关，具有预测价值和反馈价值"
+        ],
+        [
+          "实质重于形式",
+          "按交易或事项的经济实质而非仅按法律形式进行确认、计量和报告"
+        ],
+        [
+          "谨慎性",
+          "不高估资产或收益，不低估负债或费用"
+        ],
+        [
+          "重要性",
+          "对重要事项单独反映，对次要事项简化处理"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "谨慎性不允许企业刻意低估资产或收益、计提秘密准备，否则会损害可靠性要求。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "会计信息质量要求",
+    "谨慎性"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·会计信息质量要求"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第2节 会计信息质量要求"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 会计信息质量要求 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

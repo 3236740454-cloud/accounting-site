@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.liabilities.other",
+  "subject": "accounting",
+  "title": "其他应付款、应付股利与长期应付款",
+  "chapterId": "ch09-liabilities",
+  "parentId": null,
+  "order": 70,
+  "summary": "应付股利、应付利息、其他应付款、长期应付款的核算内容。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "应付股利是指企业经股东大会或类似机构审议批准分配的现金股利或利润。企业股东大会或类似机构审议批准的利润分配方案，按应支付的现金股利或利润，借记「利润分配」，贷记「应付股利」。"
+    },
+    {
+      "kind": "text",
+      "text": "其他应付款核算企业除应付票据、应付账款、预收账款、应付职工薪酬、应交税费、应付利息、应付股利等以外的其他各项应付、暂收款项，如应付租入固定资产和包装物的租金、存入保证金等。长期应付款核算企业除长期借款和应付债券以外的其他各种长期应付款项。"
+    }
+  ],
+  "examWeight": 0.45,
+  "tags": [
+    "其他应付款",
+    "应付股利",
+    "长期应付款"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第9章 负债·其他应付款、应付股利与长期应付款"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第9章 第7节 其他应付款、应付股利与长期应付款"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第9章 其他应付款、应付股利与长期应付款 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

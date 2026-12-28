@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.internal.valuechain",
+  "subject": "strategy-risk",
+  "title": "价值链分析",
+  "chapterId": "ch03-internal",
+  "parentId": null,
+  "order": 20,
+  "summary": "价值链基本活动与支持活动、价值活动间的联系、价值系统与成本/差异化来源。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "波特将企业价值链分为基本活动和支持活动。基本活动包括内部后勤、生产作业、外部后勤、市场营销和服务；支持活动包括采购、技术开发、人力资源管理、企业基础设施。"
+    },
+    {
+      "kind": "text",
+      "text": "内部后勤是指与接收、存储和分配投入品有关的活动；生产作业是将投入转化为最终产品的活动；外部后勤是集中、存储和将产品发送给买方的活动；市场营销是促进和引导购买的活动；服务是提供售后服务以增加或保持产品价值的活动。"
+    },
+    {
+      "kind": "text",
+      "text": "价值链分析包括：识别企业价值活动、确定各项活动之间的相互联系、分析各项活动的成本驱动因素和差异化来源、寻找优化流程和重新配置活动以创造竞争优势的机会。"
+    },
+    {
+      "kind": "text",
+      "text": "企业的价值链与其供应商、渠道和买方的价值链相互联系，构成价值系统。企业应关注整个价值系统，通过协调上下游活动、优化纵向联系来提升竞争优势。"
+    }
+  ],
+  "examWeight": 0.8,
+  "tags": [
+    "价值链",
+    "价值系统",
+    "竞争优势"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第3章 内部环境分析·价值链分析"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第3章 第2节 价值链分析"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第3章 价值链分析 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "kp.accounting.basic.business.sale",
+  "subject": "accounting",
+  "title": "销售过程业务的核算",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 40,
+  "summary": "销售过程核算主营业务收入、主营业务成本、税金及附加和销售费用。确认收入时按不含增值税售价计算；增值税销项税额不计入收入；含税价格需换算为不含税价格；收入与成本应在同一期间确认。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "销售过程核算的主要内容是：销售商品确认主营业务收入，办理货款结算，计算增值税销项税额，结转主营业务成本，支付销售费用等。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "业务",
+        "会计分录"
+      ],
+      "rows": [
+        [
+          "销售商品，款项收存银行",
+          "借：银行存款　贷：主营业务收入　贷：应交税费——应交增值税（销项税额）"
+        ],
+        [
+          "赊销商品",
+          "借：应收账款　贷：主营业务收入　贷：应交税费——应交增值税（销项税额）"
+        ],
+        [
+          "结转已售商品成本",
+          "借：主营业务成本　贷：库存商品"
+        ],
+        [
+          "支付广告费等销售费用",
+          "借：销售费用　贷：银行存款"
+        ],
+        [
+          "收到预收货款",
+          "借：银行存款　贷：预收账款"
+        ],
+        [
+          "发出商品确认收入（冲预收）",
+          "借：预收账款　贷：主营业务收入　贷：应交税费——应交增值税（销项税额）"
+        ]
+      ]
+    },
+    {
+      "kind": "formula",
+      "latex": "不含税销售额 = 含税销售额 ÷ (1 + 增值税税率)",
+      "text": "销项税额 = 不含税销售额 × 增值税税率"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "增值税销项税额是代国家收取的税款，不计入「主营业务收入」；已知含税销售额时，必须先按「含税价 ÷ (1 + 税率)」换算为不含税销售额，不能直接用含税价乘税率。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "收入与成本应当配比：确认销售收入的当期，应同时结转相应商品的主营业务成本；收到的预收货款在商品发出、控制权转移前只能记「预收账款」，不得确认收入。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "主营业务收入",
+    "主营业务成本",
+    "销项税额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·销售过程业务的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·销售过程业务的核算 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "销售过程",
+    "主营业务收入",
+    "主营业务成本",
+    "销售费用"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "销售收入的确认与计量",
+      "kind": "entry",
+      "prompt": "销售商品收到货款或赊销的会计分录。",
+      "traps": "把增值税销项税额计入主营业务收入。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "含税价换算与成本结转",
+      "kind": "calc",
+      "prompt": "含税销售额换算为不含税价，计算销项税额。",
+      "traps": "直接用含税价乘税率。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "预收货款的处理",
+      "kind": "judgment",
+      "prompt": "收到预收货款时能否直接确认收入？",
+      "traps": "收款时即确认收入。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "销售商品收到货款",
+      "text": "销售 A 产品 100 件，单价 500 元（不含税），增值税税率 13%，款项已收存银行：借「银行存款」56 500，贷「主营业务收入」50 000，贷「应交税费——应交增值税（销项税额）」6 500；结转成本 35 000 元：借「主营业务成本」35 000，贷「库存商品」35 000。"
+    },
+    {
+      "title": "含税销售额的换算",
+      "text": "销售商品一批，含税销售额 113 000 元，增值税税率 13%：不含税销售额 = 113 000 ÷ (1 + 13%) = 100 000 元，销项税额 = 100 000 × 13% = 13 000 元。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.business.production",
+      "note": "完工产品 → 销售结转成本"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.business.profit",
+      "note": "销售损益 → 利润形成"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.incomestatement",
+      "note": "综合全集保留 CPA 会计「利润表」"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 销售过程业务的核算",
+      "text": "企业销售商品确认收入时，应按不含增值税的售价确认主营业务收入，按增值税专用发票注明的税额确认销项税额。"
+    }
+  ]
+}

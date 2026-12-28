@@ -1,0 +1,57 @@
+{
+  "id": "kp.tax.eit.income",
+  "subject": "tax",
+  "title": "收入总额、不征税收入与免税收入",
+  "chapterId": "ch04-eit",
+  "parentId": null,
+  "order": 20,
+  "summary": "收入总额的构成、不征税收入与免税收入的界定。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业以货币形式和非货币形式从各种来源取得的收入，为收入总额。包括：销售货物收入，提供劳务收入，转让财产收入，股息、红利等权益性投资收益，利息收入，租金收入，特许权使用费收入，接受捐赠收入，其他收入。"
+    },
+    {
+      "kind": "text",
+      "text": "收入总额中的下列收入为不征税收入：（一）财政拨款；（二）依法收取并纳入财政管理的行政事业性收费、政府性基金；（三）国务院规定的其他不征税收入。"
+    },
+    {
+      "kind": "text",
+      "text": "企业的下列收入为免税收入：（一）国债利息收入；（二）符合条件的居民企业之间的股息、红利等权益性投资收益；（三）在中国境内设立机构、场所的非居民企业从居民企业取得与该机构、场所有实际联系的股息、红利等权益性投资收益；（四）符合条件的非营利组织的收入。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "企业所得税",
+    "收入总额",
+    "不征税收入",
+    "免税收入"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第4章 企业所得税法·收入总额、不征税收入与免税收入"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第4章 第2节 收入总额、不征税收入与免税收入"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第4章 收入总额、不征税收入与免税收入 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

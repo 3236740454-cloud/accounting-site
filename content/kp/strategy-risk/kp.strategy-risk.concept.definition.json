@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.concept.definition",
+  "subject": "strategy-risk",
+  "title": "企业战略的定义与特征",
+  "chapterId": "ch01-strategyconcept",
+  "parentId": null,
+  "order": 10,
+  "summary": "明茨伯格5P战略定义、战略的特征与关键要素。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "战略是企业在市场经济条件下，为求得生存和发展，在总结历史经验、调查现状、预测未来的基础上，为谋求企业长期生存和发展而作出的全局性、长远性的谋划。"
+    },
+    {
+      "kind": "text",
+      "text": "明茨伯格提出战略的5P定义：计划（Plan）、计谋（Ploy）、模式（Pattern）、定位（Position）、观念（Perspective）。计划强调战略的事前性和目的性；计谋强调在特定竞争环境中战胜对手的谋略；模式强调战略是一系列行动所表现出来的行为方式；定位强调战略是企业在产业或市场中的位置；观念强调战略是组织中人们对客观世界的认识方式。"
+    },
+    {
+      "kind": "text",
+      "text": "战略具有全局性、长远性、纲领性、抗争性、相对稳定性等特征。企业战略的核心问题是明确企业的使命和目标，并选择实现目标的途径。"
+    },
+    {
+      "kind": "text",
+      "text": "战略管理是综合性的管理活动，包括战略分析、战略选择、战略实施三个核心环节，并需要战略评价与控制贯穿始终。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "战略管理",
+    "战略定义",
+    "5P"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第1章 战略与战略管理概述·企业战略的定义与特征"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第1章 第1节 企业战略的定义与特征"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第1章 企业战略的定义与特征 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

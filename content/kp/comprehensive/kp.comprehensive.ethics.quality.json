@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.ethics.quality",
+  "subject": "comprehensive",
+  "title": "质量管理与持续学习",
+  "chapterId": "ch08-ethics",
+  "parentId": null,
+  "order": 50,
+  "summary": "质量管理体系、持续学习与职业发展。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计师事务所应当建立并运行质量管理体系，涵盖治理和领导、职业道德和独立性、客户关系和具体业务的接受与保持、业务执行、资源、信息与沟通、监控和整改等要素。"
+    },
+    {
+      "kind": "text",
+      "text": "会员应当持续学习，保持专业胜任能力，了解最新的法律法规、准则和实务发展。"
+    },
+    {
+      "kind": "text",
+      "text": "在综合阶段，还应关注职业道德与专业判断在实际案例中的综合运用，做到理论与实务相结合。"
+    }
+  ],
+  "examWeight": 0.45,
+  "tags": [
+    "质量管理",
+    "持续学习"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第8章 职业道德与职业能力·质量管理与持续学习"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第8章 第5节 质量管理与持续学习"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第8章 质量管理与持续学习 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.revenue.contractcost",
+  "subject": "accounting",
+  "title": "合同成本",
+  "chapterId": "ch10-revenue",
+  "parentId": null,
+  "order": 30,
+  "summary": "合同履约成本、合同取得成本的确认条件；摊销基础与减值测试。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "企业为履行合同发生的成本，同时满足下列条件的，应当作为合同履约成本确认为一项资产：该成本与一份当前或预期取得的合同直接相关；该成本增加了企业未来用于履行履约义务的资源；该成本预期能够收回。"
+    },
+    {
+      "kind": "text",
+      "text": "企业为取得合同发生的增量成本预期能够收回的，应当作为合同取得成本确认为一项资产。增量成本是指企业不取得合同就不会发生的成本，如销售佣金。合同取得成本的摊销应当与该项资产相关的商品收入确认相同的基础进行。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "合同取得成本、合同履约成本（确认为资产的）的账面价值高于企业因转让与该资产相关的商品预期能够取得的剩余对价减去为转让该相关商品估计将要发生的成本的差额的，应当计提减值准备。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "合同成本",
+    "合同履约成本",
+    "合同取得成本"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第10章 收入·合同成本"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第10章 第3节 合同成本"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第10章 合同成本 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

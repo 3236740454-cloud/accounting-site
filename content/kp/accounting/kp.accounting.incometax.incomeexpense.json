@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.incometax.incomeexpense",
+  "subject": "accounting",
+  "title": "所得税费用的确认与计量",
+  "chapterId": "ch11-income-tax",
+  "parentId": null,
+  "order": 50,
+  "summary": "当期所得税、递延所得税与所得税费用的计算；账务处理。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "所得税费用＝当期所得税＋递延所得税费用（或收益）。当期所得税＝当期应纳税所得额×适用的所得税税率。应纳税所得额＝税前会计利润＋纳税调整增加额－纳税调整减少额。"
+    },
+    {
+      "kind": "text",
+      "text": "递延所得税费用＝递延所得税负债的增加额（减去减少额）－递延所得税资产的增加额（加上减少额）。账务处理：借记「所得税费用」「递延所得税资产」，贷记「应交税费——应交所得税」「递延所得税负债」，差额计入所得税费用。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "所得税费用",
+    "当期所得税",
+    "递延所得税"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第11章 所得税·所得税费用的确认与计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第11章 第5节 所得税费用的确认与计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第11章 所得税费用的确认与计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

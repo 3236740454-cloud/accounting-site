@@ -1,0 +1,56 @@
+{
+  "id": "kp.tax.vat.misc",
+  "subject": "tax",
+  "title": "简易计税、纳税义务发生时间与出口退税",
+  "chapterId": "ch02-vat",
+  "parentId": null,
+  "order": 60,
+  "summary": "简易计税方法；纳税义务发生时间；出口货物零税率与退（免）税。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "简易计税方法的应纳税额，是指按照销售额和增值税征收率计算的增值税额，不得抵扣进项税额。应纳税额＝销售额×征收率。小规模纳税人以及一般纳税人发生财政部和国家税务总局规定的特定应税行为，可以选择适用简易计税方法计税。"
+    },
+    {
+      "kind": "text",
+      "text": "增值税纳税义务发生时间：纳税人发生应税销售行为，为收讫销售款项或者取得索取销售款项凭据的当天；先开具发票的，为开具发票的当天。进口货物，为报关进口的当天。纳税人提供租赁服务采取预收款方式的，为收到预收款的当天。"
+    },
+    {
+      "kind": "text",
+      "text": "纳税人出口货物，税率为零；但是，国务院另有规定的除外。出口货物适用零税率的，可以按规定实行「免、抵、退」税或者「免、退」税办法。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "增值税",
+    "简易计税",
+    "纳税义务发生时间"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-tax-outline",
+      "locator": "2026年考试大纲·第2章 增值税法·简易计税、纳税义务发生时间与出口退税"
+    },
+    {
+      "sourceId": "src.cpa-2026-tax-textbook",
+      "locator": "第2章 第6节 简易计税、纳税义务发生时间与出口退税"
+    },
+    {
+      "sourceId": "src.chinatax-2026-tax-policy",
+      "locator": "第2章 简易计税、纳税义务发生时间与出口退税 相关政策口径"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "kp.accounting.basic.elements.transactions",
+  "subject": "accounting",
+  "title": "经济业务对会计等式的影响",
+  "chapterId": "bch02-elements",
+  "parentId": null,
+  "order": 80,
+  "summary": "企业发生的经济业务按对会计等式的影响可分为四类：资产与权益同时增加、资产与权益同时减少、资产内部一增一减、权益内部一增一减。无论何种业务，会计等式两边的恒等关系始终成立。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "经济业务对会计等式的影响分为四种类型：①资产与权益同时增加，两边总额同增；②资产与权益同时减少，两边总额同减；③资产内部一增一减，资产总额不变；④权益内部一增一减，权益总额不变。"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "业务类型",
+        "举例",
+        "等式两边总额"
+      ],
+      "rows": [
+        [
+          "资产与权益同时增加",
+          "接受投资者投入货币资金、赊购原材料",
+          "同增"
+        ],
+        [
+          "资产与权益同时减少",
+          "以银行存款偿还应付账款",
+          "同减"
+        ],
+        [
+          "资产内部一增一减",
+          "以银行存款购买原材料",
+          "不变"
+        ],
+        [
+          "权益内部一增一减",
+          "盈余公积转增资本、向银行借入短期借款偿还应付账款",
+          "不变"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "会计等式两边的恒等关系是绝对的：每笔经济业务要么使等式两边同增或同减，要么使等式一边一增一减，等式永远平衡，不需要期末调整。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "权益内部一增一减既包括所有者权益各项目之间（如盈余公积转增资本），也包括负债各项目之间（如借新还旧），还包括负债与所有者权益之间（如债转股）；它们都不改变等式右边的总额。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "会计等式",
+    "经济业务类型"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 会计要素与会计等式·经济业务对会计等式的影响"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·经济业务对会计等式的影响 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "经济业务类型",
+    "会计等式的影响",
+    "等式恒等",
+    "资产与权益"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "经济业务类型判断",
+      "kind": "concept",
+      "prompt": "判断某笔业务属于四类影响中的哪一类。",
+      "traps": "把权益内部一增一减（如盈余公积转增资本）误判为权益总额增加。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "业务对资产总额的影响",
+      "kind": "calc",
+      "prompt": "计算若干业务发生后资产或权益总额。",
+      "traps": "把资产内部一增一减的业务当作资产总额发生变化。",
+      "difficulty": 2,
+      "frequency": "mid"
+    },
+    {
+      "id": "v3",
+      "title": "会计等式平衡判断",
+      "kind": "judgment",
+      "prompt": "经济业务发生后会计等式是否始终平衡？",
+      "traps": "认为等式可能暂时失衡、期末再调整。",
+      "difficulty": 1,
+      "frequency": "high"
+    }
+  ],
+  "examples": [
+    {
+      "title": "接受投资",
+      "text": "企业收到投资者投入货币资金 100 万元存入银行：资产（银行存款）增加 100 万元，所有者权益（实收资本等）增加 100 万元，等式两边同增，总额增加。"
+    },
+    {
+      "title": "盈余公积转增资本",
+      "text": "企业将盈余公积 50 万元转增实收资本：盈余公积减少 50 万元、实收资本增加 50 万元，均在所有者权益内部一增一减，所有者权益总额不变。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.equation",
+      "note": "先掌握会计等式，再分析业务影响"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.accounts.subject",
+      "note": "经济业务的影响最终落实到会计科目与账户"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.fs.balancesheet",
+      "note": "等式恒等是资产负债表平衡的基础"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第2章 经济业务对会计等式的影响",
+      "text": "任何经济业务的发生都不会破坏会计等式的恒等关系，经济业务对会计等式的影响可归纳为四种类型。"
+    }
+  ]
+}

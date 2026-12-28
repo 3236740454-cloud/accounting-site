@@ -1,0 +1,170 @@
+{
+  "id": "kp.accounting.basic.accounts.balance",
+  "subject": "accounting",
+  "title": "账户的发生额与余额",
+  "chapterId": "bch03-accounts",
+  "parentId": null,
+  "order": 40,
+  "summary": "账户的本期发生额反映本期增加和减少的金额；期末余额 = 期初余额 + 本期增加发生额 − 本期减少发生额。借贷记账法下，资产类账户余额一般在借方，负债类和所有者权益类账户余额一般在贷方，损益类账户期末结转后一般无余额。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "本期发生额是账户在本期登记的增加额和减少额，包括借方发生额和贷方发生额；期末余额是账户在期末结存的金额。"
+    },
+    {
+      "kind": "formula",
+      "latex": "期末余额 = 期初余额 + 本期增加发生额 − 本期减少发生额",
+      "text": "账户余额的通用计算公式"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "账户类别",
+        "借方",
+        "贷方",
+        "期末余额方向"
+      ],
+      "rows": [
+        [
+          "资产类、成本类",
+          "增加",
+          "减少",
+          "一般在借方"
+        ],
+        [
+          "负债类、所有者权益类",
+          "减少",
+          "增加",
+          "一般在贷方"
+        ],
+        [
+          "收入类（损益类）",
+          "减少（结转）",
+          "增加",
+          "期末结转后无余额"
+        ],
+        [
+          "费用类（损益类）",
+          "增加",
+          "减少（结转）",
+          "期末结转后无余额"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "资产类账户的期末余额一般在借方，但并非绝对不可能出现贷方余额（如银行存款透支等异常情形）；计算时先判断余额方向，再套用「期初余额 + 本期增加 − 本期减少」。"
+    }
+  ],
+  "examWeight": 0.65,
+  "tags": [
+    "账户",
+    "本期发生额",
+    "期末余额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 会计科目与账户·账户的发生额与余额"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·账户的发生额与余额 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "本期发生额",
+    "期末余额",
+    "期初余额",
+    "账户余额计算",
+    "借方余额",
+    "贷方余额"
+  ],
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "本期发生额与余额的概念",
+      "kind": "concept",
+      "prompt": "本期发生额与期末余额分别反映什么？",
+      "traps": "把本期发生额与期末余额混同。",
+      "difficulty": 1,
+      "frequency": "mid"
+    },
+    {
+      "id": "v2",
+      "title": "资产类账户期末余额计算",
+      "kind": "calc",
+      "prompt": "已知期初借方余额、本期借贷方发生额，计算期末余额。",
+      "traps": "增减方向用反，或忽视余额方向。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "负债类账户期末余额计算",
+      "kind": "calc",
+      "prompt": "已知期初贷方余额、本期借贷方发生额，计算期末余额。",
+      "traps": "套用资产类账户公式导致方向相反。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v4",
+      "title": "损益类账户的结平",
+      "kind": "judgment",
+      "prompt": "收入类、费用类账户期末结转后是否有余额？",
+      "traps": "认为收入类账户期末有贷方余额。",
+      "difficulty": 1,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "银行存款账户的期末余额",
+      "text": "「银行存款」期初借方余额 80 000 元，本期借方发生额 50 000 元、贷方发生额 30 000 元，期末借方余额 = 80 000 + 50 000 − 30 000 = 100 000 元。"
+    },
+    {
+      "title": "应付账款账户的期末余额",
+      "text": "「应付账款」期初贷方余额 40 000 元，本期贷方发生额 25 000 元、借方发生额 60 000 元，期末贷方余额 = 40 000 + 25 000 − 60 000 = 5 000 元。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.accounts.account",
+      "note": "先理解账户的左右两方"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.bookkeeping.debit",
+      "note": "借贷记账法下各类账户的结构"
+    },
+    {
+      "type": "apply",
+      "target": "kp.accounting.basic.bookkeeping.trial",
+      "note": "发生额与余额是试算平衡的基础"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第3章 账户的发生额与余额",
+      "text": "账户的期末余额 = 期初余额 + 本期增加发生额 − 本期减少发生额。"
+    }
+  ]
+}

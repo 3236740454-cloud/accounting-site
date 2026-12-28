@@ -1,0 +1,56 @@
+{
+  "id": "kp.accounting.overview.ethics",
+  "subject": "accounting",
+  "title": "会计职业道德与诚信",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 80,
+  "summary": "会计人员职业道德规范的核心要求，以及原始凭证审核的基本处理规则。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "会计人员应当遵守职业道德，提高业务素质。会计职业道德的主要内容包括爱岗敬业、诚实守信、廉洁自律、客观公正、坚持准则、提高技能、参与管理和强化服务。"
+    },
+    {
+      "kind": "text",
+      "text": "会计机构、会计人员必须按照国家统一的会计制度的规定对原始凭证进行审核：对不真实、不合法的原始凭证有权不予接受，并向单位负责人报告；对记载不准确、不完整的原始凭证予以退回，并要求按照国家统一的会计制度的规定更正、补充。"
+    },
+    {
+      "kind": "callout",
+      "tone": "warn",
+      "text": "原始凭证金额有错误的，应当由出具单位重开，不得在原始凭证上更正；其他记载内容有错误的，应当由出具单位重开或者更正，更正处应当加盖出具单位印章。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "会计职业道德",
+    "原始凭证"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·会计职业道德与诚信"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第8节 会计职业道德与诚信"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 会计职业道德与诚信 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

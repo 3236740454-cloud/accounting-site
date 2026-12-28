@@ -1,0 +1,55 @@
+{
+  "id": "kp.comprehensive.accounting.financialinstruments",
+  "subject": "comprehensive",
+  "title": "金融工具综合",
+  "chapterId": "ch02-accounting",
+  "parentId": null,
+  "order": 30,
+  "summary": "金融资产分类、预期信用损失、终止确认与金融负债。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "金融资产按业务模式和合同现金流量特征分为以摊余成本计量、以公允价值计量且其变动计入其他综合收益、以公允价值计量且其变动计入当期损益三类。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应当按照预期信用损失模型对金融资产计提减值准备，考虑历史违约经验、当前状况及未来经济预测。"
+    },
+    {
+      "kind": "text",
+      "text": "综合案例中还需关注金融资产终止确认、金融资产重分类以及金融负债与权益工具的区分。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "金融工具",
+    "金融资产分类"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-comprehensive-outline",
+      "locator": "2026年综合阶段考试大纲·第2章 会计综合应用·金融工具综合"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第2章 第3节 金融工具综合"
+    },
+    {
+      "sourceId": "src.cicpa-2026-ethics-code",
+      "locator": "第2章 金融工具综合 相关守则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

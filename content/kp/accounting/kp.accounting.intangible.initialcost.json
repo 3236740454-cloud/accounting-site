@@ -1,0 +1,52 @@
+{
+  "id": "kp.accounting.intangible.initialcost",
+  "subject": "accounting",
+  "title": "外购无形资产的初始计量",
+  "chapterId": "ch04-intangible",
+  "parentId": null,
+  "order": 20,
+  "summary": "外购无形资产成本的构成；购买价款延期支付具有融资性质的现值计量；无形资产的摊销起点。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "外购无形资产的成本，包括购买价款、相关税费以及直接归属于使该项资产达到预定用途所发生的其他支出。具有融资性质的分期付款购买无形资产，以购买价款的现值为基础确定成本。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "无形资产达到预定用途后发生的支出（如宣传广告费、管理费用）不计入无形资产成本，在发生时计入当期损益。"
+    }
+  ],
+  "examWeight": 0.7,
+  "tags": [
+    "外购无形资产",
+    "土地使用权"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第4章 无形资产·外购无形资产的初始计量"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第4章 第2节 外购无形资产的初始计量"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第4章 外购无形资产的初始计量 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "kp.accounting.overview.elements",
+  "subject": "accounting",
+  "title": "会计要素及其确认条件",
+  "chapterId": "ch01-overview",
+  "parentId": null,
+  "order": 30,
+  "summary": "资产、负债、所有者权益、收入、费用、利润六大会计要素的定义、特征与确认条件。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "资产是指企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。确认资产还需满足两个条件：与该资源有关的经济利益很可能流入企业；该资源的成本或者价值能够可靠地计量。"
+    },
+    {
+      "kind": "text",
+      "text": "负债是指企业过去的交易或者事项形成的、预期会导致经济利益流出企业的现时义务。收入是企业在日常活动中形成的、会导致所有者权益增加的、与所有者投入资本无关的经济利益的总流入。"
+    },
+    {
+      "kind": "callout",
+      "tone": "tip",
+      "text": "区分「收入」与「利得」：日常活动形成的经济利益流入为收入；非日常活动形成的为利得（如接受捐赠、债务重组收益）。"
+    }
+  ],
+  "examWeight": 0.75,
+  "tags": [
+    "会计要素",
+    "资产",
+    "收入"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第1章 总论·会计要素及其确认条件"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第1章 第3节 会计要素及其确认条件"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第1章 会计要素及其确认条件 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

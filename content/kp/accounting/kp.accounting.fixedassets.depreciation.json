@@ -1,0 +1,58 @@
+{
+  "id": "kp.accounting.fixedassets.depreciation",
+  "subject": "accounting",
+  "title": "固定资产折旧",
+  "chapterId": "ch03-fixed-assets",
+  "parentId": null,
+  "order": 50,
+  "summary": "折旧的计提范围与时点（当月增加当月不提、当月减少当月照提）、四种折旧方法及应计折旧额。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "应计折旧额是指应当计提折旧的固定资产的原价扣除其预计净残值后的金额，已计提减值准备的固定资产还应扣除减值准备累计金额。企业应当对所有固定资产计提折旧，但已提足折旧仍继续使用的固定资产和单独计价入账的土地除外。"
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "固定资产应当按月计提折旧，当月增加的固定资产，当月不计提折旧，从下月起计提；当月减少的固定资产，当月仍计提折旧，从下月起不计提。"
+    },
+    {
+      "kind": "case",
+      "title": "双倍余额递减法",
+      "text": "年折旧率＝2÷预计使用年限×100%，年折旧额＝期初固定资产账面净值×年折旧率；一般应在折旧年限到期前两年内，将固定资产账面净值扣除预计净残值后的余额平均摊销。"
+    }
+  ],
+  "examWeight": 0.85,
+  "tags": [
+    "折旧",
+    "双倍余额递减法",
+    "年数总和法"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-accounting-outline",
+      "locator": "2026年考试大纲·第3章 固定资产·固定资产折旧"
+    },
+    {
+      "sourceId": "src.cpa-2026-accounting-textbook",
+      "locator": "第3章 第5节 固定资产折旧"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "第3章 固定资产折旧 相关准则条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

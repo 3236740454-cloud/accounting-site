@@ -1,0 +1,60 @@
+{
+  "id": "kp.strategy-risk.governance.compliance",
+  "subject": "strategy-risk",
+  "title": "合规管理与三道防线",
+  "chapterId": "ch06-governance",
+  "parentId": null,
+  "order": 50,
+  "summary": "合规风险、合规管理体系、三道防线与合规文化。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "合规风险是指企业因未能遵循法律法规、监管要求、行业准则、公司内部规章制度以及职业道德规范等而遭受法律制裁、监管处罚、重大财务损失或声誉损失的风险。"
+    },
+    {
+      "kind": "text",
+      "text": "企业应建立合规管理体系，包括合规组织架构、合规制度、合规审查、合规培训、合规监测与报告、违规问责等。"
+    },
+    {
+      "kind": "text",
+      "text": "风险管理与合规的\"三道防线\"通常指：第一道防线为各业务部门，负责在业务活动中识别和控制风险；第二道防线为风险管理与合规部门，负责制定政策、监督与协调；第三道防线为内部审计部门，对风险管理和内部控制的有效性进行独立评价。"
+    },
+    {
+      "kind": "text",
+      "text": "合规文化是合规管理体系有效运行的基础。企业高层应带头遵守合规要求，将合规纳入绩效考核，营造\"合规创造价值\"的文化氛围。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "合规管理",
+    "风险管理",
+    "内部审计"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第6章 公司治理与风险管理·合规管理与三道防线"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第6章 第5节 合规管理与三道防线"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第6章 合规管理与三道防线 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}

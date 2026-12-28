@@ -1,0 +1,150 @@
+{
+  "id": "kp.accounting.basic.business.purchase",
+  "subject": "accounting",
+  "title": "供应过程业务的核算",
+  "chapterId": "bch05-business",
+  "parentId": null,
+  "order": 20,
+  "summary": "供应过程核算购入材料的买价、采购费用、增值税进项税额及验收入库。增值税一般纳税人取得专用发票的进项税额不计入材料成本；采购费用按一定标准分配计入材料采购成本。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "供应过程的主要经济业务是：购入原材料，办理货款结算，支付采购费用，材料验收入库并计算采购成本。需要设置「在途物资」「原材料」「应交税费——应交增值税（进项税额）」「应付账款」「预付账款」等账户。"
+    },
+    {
+      "kind": "text",
+      "text": "增值税一般纳税人购进材料取得增值税专用发票的，进项税额可以抵扣，不计入材料采购成本；小规模纳税人购进材料支付的增值税不能抵扣，应计入材料采购成本。"
+    },
+    {
+      "kind": "formula",
+      "latex": "材料采购成本 = 买价 + 采购费用（运输费、装卸费、保险费等，不含可抵扣的增值税进项税额）",
+      "text": "采购费用分配率 = 采购费用总额 ÷ 分配标准合计；某材料应负担的采购费用 = 该材料分配标准 × 分配率"
+    },
+    {
+      "kind": "table",
+      "headers": [
+        "业务环节",
+        "会计分录"
+      ],
+      "rows": [
+        [
+          "购入材料，材料未到（或未验收入库）",
+          "借：在途物资　借：应交税费——应交增值税（进项税额）　贷：银行存款（或应付账款）"
+        ],
+        [
+          "材料验收入库",
+          "借：原材料　贷：在途物资"
+        ],
+        [
+          "购入材料直接验收入库，货款已付",
+          "借：原材料　借：应交税费——应交增值税（进项税额）　贷：银行存款"
+        ]
+      ]
+    },
+    {
+      "kind": "callout",
+      "tone": "trap",
+      "text": "计算材料成本时，不要把一般纳税人可抵扣的增值税进项税额计入材料采购成本；采购费用需要按重量、买价等标准在各材料之间分配，不能全部计入某一种材料。"
+    }
+  ],
+  "examWeight": 0.6,
+  "tags": [
+    "材料采购",
+    "在途物资",
+    "进项税额"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 主要经济业务的核算·供应过程业务的核算"
+    },
+    {
+      "sourceId": "src.mof-2026-accounting-standards",
+      "locator": "《企业会计准则——基本准则》·供应过程业务的核算 相关条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.66,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 0.7
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00",
+  "track": "basic",
+  "aliases": [
+    "供应过程",
+    "材料采购",
+    "在途物资",
+    "采购成本"
+  ],
+  "sectionId": null,
+  "examVariants": [
+    {
+      "id": "v1",
+      "title": "购进材料的账务处理",
+      "kind": "entry",
+      "prompt": "购入材料、验收入库、款项支付或暂欠的会计分录。",
+      "traps": "把可抵扣的进项税额计入材料成本。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v2",
+      "title": "材料采购成本的计算与分配",
+      "kind": "calc",
+      "prompt": "按重量等标准分配采购费用，计算总成本和单位成本。",
+      "traps": "把增值税进项税额计入成本或分配比例算错。",
+      "difficulty": 2,
+      "frequency": "high"
+    },
+    {
+      "id": "v3",
+      "title": "一般纳税人与小规模纳税人的区别",
+      "kind": "judgment",
+      "prompt": "小规模纳税人购进材料的增值税如何处理？",
+      "traps": "把小规模纳税人进项税额也当作可抵扣。",
+      "difficulty": 2,
+      "frequency": "mid"
+    }
+  ],
+  "examples": [
+    {
+      "title": "购入材料并验收入库",
+      "text": "购入甲材料 1 000 千克，单价 20 元，价款 20 000 元，增值税进项税额 2 600 元，以银行存款支付，另以现金支付运杂费 500 元（不考虑相关税费）。借「原材料」20 500、借「应交税费——应交增值税（进项税额）」2 600，贷「银行存款」22 600、贷「库存现金」500。"
+    },
+    {
+      "title": "材料尚未验收入库",
+      "text": "购入材料一批，价款 10 000 元，增值税进项税额 1 300 元，货款暂欠，材料尚未到达：借「在途物资」10 000、借「应交税费——应交增值税（进项税额）」1 300，贷「应付账款」11 300；验收入库时借「原材料」10 000，贷「在途物资」10 000。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.business.funding",
+      "note": "资金筹集 → 供应过程"
+    },
+    {
+      "type": "prereq",
+      "target": "kp.accounting.basic.elements.assets",
+      "note": "存货属于资产"
+    },
+    {
+      "type": "next",
+      "target": "kp.accounting.basic.business.production",
+      "note": "供应过程 → 生产过程"
+    }
+  ],
+  "quotes": [
+    {
+      "sourceId": "src.textbook-basic-accounting",
+      "locator": "《基础会计学》第5章 供应过程业务的核算",
+      "text": "材料的采购成本包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用。"
+    }
+  ]
+}

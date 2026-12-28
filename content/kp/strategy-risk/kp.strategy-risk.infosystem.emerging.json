@@ -1,0 +1,56 @@
+{
+  "id": "kp.strategy-risk.infosystem.emerging",
+  "subject": "strategy-risk",
+  "title": "新兴信息技术与财务",
+  "chapterId": "ch08-informationsystem",
+  "parentId": null,
+  "order": 40,
+  "summary": "人工智能、区块链、RPA等新技术在管理与财务中的应用。",
+  "blocks": [
+    {
+      "kind": "text",
+      "text": "人工智能（AI）技术可用于智能预测、智能审核、风险识别、智能客服等场景，提高管理效率与决策质量。"
+    },
+    {
+      "kind": "text",
+      "text": "区块链具有去中心化、不可篡改、可追溯、分布式账本等特点，在供应链金融、票据管理、审计取证等领域具有应用价值。"
+    },
+    {
+      "kind": "text",
+      "text": "机器人流程自动化（RPA）通过模拟人工操作处理规则明确、重复性高的业务流程，如发票录入、对账、报表生成等，可实现流程自动化、提升效率并减少人工差错。"
+    }
+  ],
+  "examWeight": 0.5,
+  "tags": [
+    "人工智能",
+    "区块链",
+    "RPA"
+  ],
+  "sources": [
+    {
+      "sourceId": "src.cpa-2026-strategy-outline",
+      "locator": "2026年考试大纲·第8章 管理信息系统·新兴信息技术与财务"
+    },
+    {
+      "sourceId": "src.cpa-2026-strategy-textbook",
+      "locator": "第8章 第4节 新兴信息技术与财务"
+    },
+    {
+      "sourceId": "src.mof-2026-internal-control",
+      "locator": "第8章 新兴信息技术与财务 相关规范条款"
+    }
+  ],
+  "confidence": {
+    "score": 0.72,
+    "dims": {
+      "sourceLevel": 1,
+      "examCorroboration": 0,
+      "timeliness": 0.85,
+      "crossSource": 1
+    },
+    "level": "review",
+    "computedAt": "2026-12-28T10:00:00+08:00"
+  },
+  "status": "published",
+  "updatedAt": "2026-12-20T10:00:00+08:00"
+}
