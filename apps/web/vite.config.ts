@@ -8,6 +8,8 @@ export default defineConfig(({ mode }) => {
   const apiTarget = env.VITE_API_PROXY_TARGET || 'http://localhost:8787';
 
   return {
+    // 部署根路径：.env.<mode> 里的 VITE_BASE（GitHub Pages 用 /accounting-site/），默认 '/'。
+    base: env.VITE_BASE || '/',
     plugins: [react()],
     server: {
       port: 5173,

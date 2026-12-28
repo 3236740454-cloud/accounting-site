@@ -38,6 +38,12 @@ import type {
   TodayDTO,
 } from '@accounting/contracts';
 
+/**
+ * API 根地址：默认空字符串（同源 `/api/...`）。
+ * 仅当静态前端与后端不在同一域名时用 VITE_API_BASE 指定（如 Pages 静态站 + 隧道 API）。
+ */
+export const API_BASE: string = (import.meta.env.VITE_API_BASE ?? '').replace(/\/+$/, '');
+
 /** 统一 API 客户端错误：携带 HTTP 状态、业务 code 与 details（对应契约 ApiError）。 */
 export class ApiClientError extends Error {
   constructor(
@@ -83,7 +89,7 @@ async function request<T>(path: string, options: RequestOptions = {}): Promise<T
 
   let res: Response;
   try {
-    res = await fetch(path, {
+    res = await fetch(`${API_BASE}${path}`, {
       method,
       credentials: 'include',
       cache: 'no-store',

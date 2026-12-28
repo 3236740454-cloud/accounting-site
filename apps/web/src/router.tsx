@@ -179,4 +179,10 @@ export const routes: RouteObject[] = [
   },
 ];
 
-export const router = createBrowserRouter(routes);
+/**
+ * 部署在子路径时（GitHub Pages 为 /accounting-site/）用 Vite 的 BASE_URL 作为路由 basename。
+ * 根路径部署时 basename 为 '/'。
+ */
+export const routerBasename = import.meta.env.BASE_URL.replace(/\/+$/, '') || '/';
+
+export const router = createBrowserRouter(routes, { basename: routerBasename });
