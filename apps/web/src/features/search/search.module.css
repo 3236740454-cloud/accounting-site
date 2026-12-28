@@ -248,6 +248,13 @@
   color: var(--c-text-muted);
   font-variant-numeric: tabular-nums;
 }
+/* v2：命中别名提示（docs/08 §5.5） */
+.aliasHint {
+  display: inline-block;
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  line-height: 1.5;
+}
 @media (max-width: 520px) {
   .page {
     padding: var(--sp-4) var(--sp-3) var(--sp-8);

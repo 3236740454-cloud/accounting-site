@@ -3,4 +3,8 @@ export * from './settings';
 export * from './auth';
 export * from './study';
 export * from './content';
+export * from './outline';
+export * from './kb';
+export * from './insights';
+export * from './feynman';
 export * from './fixtures';

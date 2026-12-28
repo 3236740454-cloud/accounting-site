@@ -1,7 +1,15 @@
 import { z } from 'zod';
 
-/** 五个同级分区（D7）。 */
-export const SUBJECT_IDS = ['accounting', 'tax', 'law', 'strategy-risk', 'comprehensive'] as const;
+/** 七个同级分区：CPA 专业阶段 6 科 + 综合素质（v2，docs/08 §1.1）。 */
+export const SUBJECT_IDS = [
+  'accounting',
+  'audit',
+  'fm',
+  'tax',
+  'law',
+  'strategy-risk',
+  'comprehensive',
+] as const;
 export const SubjectIdSchema = z.enum(SUBJECT_IDS);
 export type SubjectId = z.infer<typeof SubjectIdSchema>;
 /** 兼容别名：Subject 即 SubjectId。 */
@@ -38,6 +46,9 @@ export const ERROR_CODES = [
   'UNPROCESSABLE',
   'RATE_LIMITED',
   'INTERNAL',
+  // v2（docs/08 §4.2）
+  'NO_LEARNING',
+  'LLM_UNAVAILABLE',
 ] as const;
 export const ErrorCodeSchema = z.enum(ERROR_CODES);
 export type ErrorCode = z.infer<typeof ErrorCodeSchema>;

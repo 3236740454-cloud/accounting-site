@@ -7,6 +7,17 @@ import type {
   AuthResponse,
   CardStateDTO,
   ContentSourceRef,
+  FeynmanNote,
+  FeynmanNoteCreateRequest,
+  FeynmanNoteCreateResponse,
+  FeynmanNotesResponse,
+  FeynmanReviewRequest,
+  FeynmanReviewResponse,
+  ForgetMarkRequest,
+  ForgetMarkResponse,
+  ForgetRevertResponse,
+  InsightsForgettingResponse,
+  InsightsOverviewResponse,
   KnowledgePointDTO,
   MeResponse,
   Pin,
@@ -80,6 +91,12 @@ function mockKp(
     confidence: CONF,
     status: 'published',
     updatedAt: '2026-12-01T00:00:00.000Z',
+    aliases: [],
+    sectionId: null,
+    examVariants: [],
+    examples: [],
+    relations: [],
+    quotes: [],
   };
 }
 
@@ -465,7 +482,14 @@ export function createMockApi(options: CreateMockApiOptions = {}): MockApi {
     reviews: new Map<string, ReviewResponse>(),
     cardStates: {} as Record<string, CardStateDTO>,
     settings: { ...FIXTURE_SETTINGS } as SettingsDTO,
+    forgetSeq: 0,
+    forgetEvents: new Map<string, ForgetMarkRequest>(),
+    feynmanSeq: 0,
+    feynmanNotes: [] as FeynmanNote[],
   };
+
+  const countQuestionsForKp = (kpId: string): number =>
+    MOCK_QUESTIONS.filter((q) => q.kpIds.includes(kpId)).length;
 
   const initItems = (questionIds: string[], origin: QueueOrigin = 'new'): void => {
     state.items = [];
@@ -516,6 +540,10 @@ export function createMockApi(options: CreateMockApiOptions = {}): MockApi {
       state.served = {};
       state.reviews = new Map();
       state.cardStates = {};
+      state.forgetSeq = 0;
+      state.forgetEvents = new Map();
+      state.feynmanSeq = 0;
+      state.feynmanNotes = [];
       initItems(resetOptions?.questionIds ?? MOCK_QUESTIONS.map((q) => q.id));
     },
     snapshot() {
@@ -696,6 +724,86 @@ export function createMockApi(options: CreateMockApiOptions = {}): MockApi {
       guard(() => {
         state.pins = state.pins.filter((p) => p.id !== id);
         return undefined;
+      }),
+
+    /* 复盘 / 遗忘曲线 / 手动遗忘标记（docs/08 §4.2，v2 契约） */
+    getInsightsOverview: (_days = 30, _signal?: AbortSignal): Promise<InsightsOverviewResponse> =>
+      guard(() => ({
+        dayKey: state.dayKey,
+        streakDays: 1,
+        learnedKpCount: Object.keys(state.cardStates).length,
+        reviewedToday: state.answered,
+        daily: [{ dayKey: state.dayKey, reviews: state.answered, correct: state.correct, studyMs: 0 }],
+        recent: [],
+        dueForecast: [],
+      })),
+    getForgetting: (_days = 30, limit = 30, _signal?: AbortSignal): Promise<InsightsForgettingResponse> =>
+      guard(() => ({
+        dayKey: state.dayKey,
+        items: Object.values(MOCK_KPS)
+          .slice(0, Math.max(0, limit))
+          .map((kp) => ({
+            kpId: kp.id,
+            title: kp.title,
+            subject: kp.subject,
+            stability: 0,
+            lastReviewAt: null,
+            retrievability: 1,
+            nextDueAt: null,
+            questionCount: countQuestionsForKp(kp.id),
+            learned: false,
+            marks: [],
+            series: [],
+          })),
+      })),
+    markForget: (input: ForgetMarkRequest): Promise<ForgetMarkResponse> =>
+      guard(() => {
+        state.forgetSeq += 1;
+        const eventId = `forget.mock.${state.forgetSeq}`;
+        state.forgetEvents.set(eventId, { kpId: input.kpId, kind: input.kind });
+        return {
+          kpId: input.kpId,
+          stability: 0,
+          retrievability: input.kind === 'forgot' ? 0.2 : 0.5,
+          nextDueAt: null,
+          eventId,
+          adjustedQuestions: countQuestionsForKp(input.kpId),
+        };
+      }),
+    undoForget: (eventId: string): Promise<ForgetRevertResponse> =>
+      guard(() => {
+        state.forgetEvents.delete(eventId);
+        return { ok: true as const };
+      }),
+
+    /* 费曼学习（docs/08 §4.2，v2 契约；mock 返回占位评审结果） */
+    reviewFeynman: (_input: FeynmanReviewRequest, _signal?: AbortSignal): Promise<FeynmanReviewResponse> =>
+      guard(() => ({
+        score: 60,
+        verdict: 'partial' as const,
+        strengths: [],
+        gaps: [],
+        suggestions: ['mock 模式：未接入模型评审，仅返回占位结果'],
+        model: 'mock-feynman',
+      })),
+    getFeynmanNotes: (kpId?: string, limit = 20, _signal?: AbortSignal): Promise<FeynmanNotesResponse> =>
+      guard(() => ({
+        items: state.feynmanNotes.filter((n) => !kpId || n.kpId === kpId).slice(-Math.max(0, limit)),
+      })),
+    saveFeynmanNote: (input: FeynmanNoteCreateRequest): Promise<FeynmanNoteCreateResponse> =>
+      guard(() => {
+        state.feynmanSeq += 1;
+        const id = `feynman.mock.${state.feynmanSeq}`;
+        const note: FeynmanNote = {
+          id,
+          kpId: input.kpId,
+          text: input.text,
+          score: input.score ?? null,
+          review: input.review ?? null,
+          createdAt: isoNow(),
+        };
+        state.feynmanNotes.push(note);
+        return { id };
       }),
 
     health: () => guard(() => ({ ok: true as const, time: isoNow() })),

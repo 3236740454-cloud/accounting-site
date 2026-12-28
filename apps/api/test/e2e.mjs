@@ -15,6 +15,7 @@
  * 队列为空时用 POST /api/queue/add 选一道 e2e 自身的题再作答，不依赖内容仓库是否可访问。
  * 流程：health → register(201) → login(200) → me → queue today → queue add → review(含幂等重放)
  *       → stats today/week/mistakes → settings GET/PATCH → pins POST/GET/DELETE → logout(204) → me 401
+ *       → insights overview/forgetting/forget(422 NO_LEARNING) → feynman notes POST/GET + review(200|502 LLM_UNAVAILABLE)
  *       →（若给了 CRON_SECRET）cron 错/对 secret。
  */
 
@@ -185,6 +186,29 @@ async function main() {
   ok(pins.status === 200 && Array.isArray(pins.json) && pins.json.some((p) => p.id === pinId), 'GET /api/pins 含刚创建的 pin');
   const pinDel = await call('DELETE', `/api/pins/${pinId}`, { cookie });
   ok(pinDel.status === 204, `DELETE /api/pins/:id → 204（实际 ${pinDel.status}）`);
+
+  // 9b) v2：insights（08 §4）
+  const overview = await call('GET', '/api/insights/overview?days=30', { cookie });
+  ok(overview.status === 200 && typeof overview.json?.dayKey === 'string' && typeof overview.json?.streakDays === 'number' && typeof overview.json?.learnedKpCount === 'number', `GET /api/insights/overview → 200（实际 ${overview.status} ${overview.text.slice(0, 200)}）`);
+  ok(Array.isArray(overview.json?.daily) && overview.json.daily.length === 30, 'overview.daily 长度 = days(30)');
+  ok(Array.isArray(overview.json?.dueForecast) && overview.json.dueForecast.length === 30, 'overview.dueForecast 长度 = days(30)');
+  const forgetting = await call('GET', '/api/insights/forgetting?days=30&limit=20', { cookie });
+  ok(forgetting.status === 200 && typeof forgetting.json?.dayKey === 'string' && Array.isArray(forgetting.json?.items), 'GET /api/insights/forgetting → 200 dayKey/items');
+  const forgetNone = await call('POST', '/api/insights/forget', { cookie, body: { kpId: `e2e.kp.${uniq}`, kind: 'forgot' } });
+  ok(forgetNone.status === 422 && forgetNone.json?.error?.code === 'NO_LEARNING', `对未学 KP 标记遗忘 → 422 NO_LEARNING（实际 ${forgetNone.status} ${forgetNone.json?.error?.code}）`);
+
+  // 9c) v2：feynman（08 §4）
+  const feyText = `E2E 费曼讲解 ${uniq}：会计基本假设包括会计主体、持续经营、会计分期和货币计量。`;
+  const feyCreate = await call('POST', '/api/feynman/notes', { cookie, body: { kpId: `e2e.kp.${uniq}`, text: feyText } });
+  ok(feyCreate.status === 201 && typeof feyCreate.json?.id === 'string', `POST /api/feynman/notes → 201 {id}（实际 ${feyCreate.status} ${feyCreate.text.slice(0, 200)}）`);
+  const feyList = await call('GET', `/api/feynman/notes?kpId=e2e.kp.${uniq}&limit=10`, { cookie });
+  ok(feyList.status === 200 && Array.isArray(feyList.json?.items) && feyList.json.items.some((n) => n.text === feyText && n.kpId === `e2e.kp.${uniq}`), 'GET /api/feynman/notes → 200 含刚写的笔记');
+  const feyReview = await call('POST', '/api/feynman/review', { cookie, body: { kpId: `e2e.kp.${uniq}`, kpTitle: '会计基本假设', kpSummary: '', text: feyText } });
+  ok(
+    (feyReview.status === 200 && feyReview.json && typeof feyReview.json.score === 'number' && typeof feyReview.json.verdict === 'string' && Array.isArray(feyReview.json.strengths)) ||
+      (feyReview.status === 502 && feyReview.json?.error?.code === 'LLM_UNAVAILABLE'),
+    `POST /api/feynman/review → 200 点评 或 502 LLM_UNAVAILABLE（实际 ${feyReview.status} ${feyReview.json?.error?.code ?? ''}）`,
+  );
 
   // 10) cron（可选）
   const cronSecret = process.env.CRON_SECRET;

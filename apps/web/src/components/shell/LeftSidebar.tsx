@@ -1,9 +1,15 @@
 import { useMemo } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import type { KnowledgePointDTO } from '@accounting/contracts';
 import { COMPREHENSIVE_TABS } from '../../features/comprehensive';
+import {
+  buildAccountingChapters,
+  parseAccountingView,
+  type AccountingTrackView,
+} from '../../features/subjects/trackView';
 import { useContent } from '../../lib/content';
 import { useUiStore } from '../../stores/ui';
-import { Icon } from '../Icon';
+import { Icon, type IconName } from '../Icon';
 import { ErrorState, Skeleton } from '../States';
 import styles from './Shell.module.css';
 
@@ -20,6 +26,39 @@ function cx(...parts: Array<string | false | null | undefined>): string {
   return parts.filter(Boolean).join(' ');
 }
 
+interface ToolLink {
+  key: string;
+  to: string;
+  label: string;
+  icon: IconName;
+  isActive: (pathname: string) => boolean;
+}
+
+/** 工具区（08 §5.1）：复盘 / 费曼 / 专业，与学科同级。 */
+export const SIDEBAR_TOOLS: ToolLink[] = [
+  {
+    key: 'insights',
+    to: '/insights',
+    label: '复盘',
+    icon: 'chart',
+    isActive: (p) => p === '/insights' || p.startsWith('/insights/'),
+  },
+  {
+    key: 'feynman',
+    to: '/feynman',
+    label: '费曼',
+    icon: 'mic',
+    isActive: (p) => p === '/feynman' || p.startsWith('/feynman/'),
+  },
+  {
+    key: 'kb',
+    to: '/kb',
+    label: '专业',
+    icon: 'library',
+    isActive: (p) => p === '/kb' || p.startsWith('/kb/'),
+  },
+];
+
 /** 解析当前路由对应的学科：/subjects/:id → id；/subjects/comprehensive → 'comprehensive'。 */
 function useCurrentSubject() {
   const location = useLocation();
@@ -31,6 +70,7 @@ function useCurrentSubject() {
     isComprehensive: raw === 'comprehensive',
     activeKp: new URLSearchParams(location.search).get('kp'),
     activeTab: new URLSearchParams(location.search).get('tab') ?? 'overview',
+    view: parseAccountingView(new URLSearchParams(location.search).get('view')),
   };
 }
 
@@ -44,7 +84,7 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
   const content = useContent();
   const { snapshot, status, error, reload } = content;
   const toggleLeftCollapsed = useUiStore((s) => s.toggleLeftCollapsed);
-  const { subjectId, isComprehensive, activeKp, activeTab } = useCurrentSubject();
+  const { location, subjectId, isComprehensive, activeKp, activeTab, view } = useCurrentSubject();
 
   const subjects = useMemo(() => {
     const list = [...(snapshot?.subjects ?? [])].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
@@ -60,6 +100,32 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
     const list = index?.chapters ?? [];
     return [...list].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   }, [index]);
+
+  /* 会计学三视图（docs/09 §4）：侧栏章节树与学科页使用同一视图（?view=） */
+  const accountingChapters = useMemo(() => {
+    if (subjectId !== 'accounting' || !index || !snapshot) return null;
+    const subjectKps = Object.values(snapshot.kps ?? {}).filter((kp) => kp.subject === 'accounting');
+    const byChapter = new Map<string, KnowledgePointDTO[]>();
+    for (const kp of subjectKps) {
+      const list = byChapter.get(kp.chapterId) ?? [];
+      list.push(kp);
+      byChapter.set(kp.chapterId, list);
+    }
+    return buildAccountingChapters(index.chapters, byChapter, view as AccountingTrackView);
+  }, [subjectId, index, snapshot, view]);
+
+  const displayChapters = useMemo(() => {
+    if (accountingChapters) {
+      return accountingChapters.map((t) => ({
+        chapter: t.chapter,
+        kps: t.kps.map((kp) => ({ id: kp.id, title: kp.title })),
+      }));
+    }
+    return chapters.map((chapter) => ({
+      chapter,
+      kps: chapter.kpIds.map((id) => ({ id, title: snapshot?.kps?.[id]?.title ?? id })),
+    }));
+  }, [accountingChapters, chapters, snapshot]);
 
   const showCollapseBtn = !inDrawer;
 
@@ -94,7 +160,6 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
           </div>
         )
       ) : (
-        <>
           <nav className={styles.sidebarSection} aria-label="学科列表">
             {subjects.map((subject) => {
               const isSystem = subject.id === 'comprehensive' || subject.role === 'system';
@@ -121,7 +186,34 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
               <p className={styles.secondaryHint}>暂无学科数据</p>
             ) : null}
           </nav>
+      )}
 
+      <div className={styles.sidebarDivider} aria-hidden="true" />
+
+      <nav className={styles.sidebarSection} aria-label="工具" data-testid="sidebar-tools">
+        {SIDEBAR_TOOLS.map((tool) => {
+          const active = tool.isActive(location.pathname);
+          return (
+            <Link
+              key={tool.key}
+              to={tool.to}
+              className={styles.navItem}
+              aria-current={active ? 'page' : undefined}
+              title={collapsed ? tool.label : undefined}
+              onClick={onNavigate}
+              data-testid={`sidebar-tool-${tool.key}`}
+            >
+              <span className={styles.navIcon} aria-hidden="true">
+                <Icon name={tool.icon} size={18} />
+              </span>
+              <span className={styles.navLabel}>{tool.label}</span>
+            </Link>
+          );
+        })}
+      </nav>
+
+      {snapshot ? (
+        <>
           <div className={styles.sidebarDivider} aria-hidden="true" />
 
           <div className={styles.secondary} data-testid="sidebar-secondary">
@@ -140,30 +232,33 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
                 ))}
               </nav>
             ) : subjectId ? (
-              index && chapters.length > 0 ? (
+              index && displayChapters.length > 0 ? (
                 <nav aria-label="章节树">
-                  {chapters.map((chapter, chapterIndex) => (
+                  {displayChapters.map(({ chapter, kps: chapterKps }, chapterIndex) => (
                     <details key={chapter.id} className={styles.chapter} open={chapterIndex === 0}>
                       <summary className={styles.chapterSummary}>
                         <span className={styles.chapterChev} aria-hidden="true">
                           <Icon name="chevron-right" size={16} />
                         </span>
                         <span className={styles.chapterTitle}>{chapter.title}</span>
-                        <span className={styles.chapterCount}>{chapter.kpIds.length}</span>
+                        <span className={styles.chapterCount}>{chapterKps.length}</span>
                       </summary>
                       <ul className={styles.kpList}>
-                        {chapter.kpIds.map((kpId) => {
-                          const kp = snapshot?.kps?.[kpId];
-                          const isActive = activeKp === kpId;
+                        {chapterKps.map((kp) => {
+                          const isActive = activeKp === kp.id;
+                          const to =
+                            subjectId === 'accounting'
+                              ? `/subjects/accounting?view=${view}&kp=${encodeURIComponent(kp.id)}#chapter-${encodeURIComponent(chapter.id)}`
+                              : `/subjects/${encodeURIComponent(subjectId)}?kp=${encodeURIComponent(kp.id)}#chapter-${encodeURIComponent(chapter.id)}`;
                           return (
-                            <li key={kpId}>
+                            <li key={kp.id}>
                               <Link
-                                to={`/subjects/${encodeURIComponent(subjectId)}?kp=${encodeURIComponent(kpId)}#chapter-${encodeURIComponent(chapter.id)}`}
+                                to={to}
                                 className={`${styles.kpItem} ${styles.navSubItem}`}
                                 aria-current={isActive ? 'page' : undefined}
                                 onClick={onNavigate}
                               >
-                                {kp?.title ?? kpId}
+                                {kp.title}
                               </Link>
                             </li>
                           );
@@ -180,7 +275,7 @@ export function LeftSidebar({ collapsed = false, inDrawer = false, onNavigate }:
             )}
           </div>
         </>
-      )}
+      ) : null}
     </div>
   );
 }

@@ -63,6 +63,18 @@ export const SOURCE_LEDGER = [
     accessedAt: '2026-12-20',
     note: '企业会计准则及其应用指南、解释公告的条款依据。',
   },
+  {
+    // 基础会计学轨道（高校教材，南哥 m01774）
+    id: 'src.textbook-basic-accounting',
+    title: '基础会计学（高校教材通用体系·2026）',
+    publisher: '高校《基础会计学》教材通用体系',
+    kind: 'textbook',
+    tier: 'textbook',
+    publishedAt: '2026-08-01',
+    url: '',
+    accessedAt: '2026-12-28',
+    note: '高校《基础会计学》课程通用知识体系整理；仅作摘要与引注，不整段搬运；与《企业会计准则——基本准则》衔接。',
+  },
   // —— 税法 ——
   {
     id: 'src.cpa-2026-tax-outline',
@@ -266,6 +278,15 @@ export const SUBJECT_SOURCES = {
     { sourceId: 'src.cicpa-2026-ethics-code', template: '第{chNo}章 {kpTitle} 相关守则条款' },
   ],
 };
+
+/**
+ * 基础会计学（高校教材轨道）的来源模板：教材 + 基本准则。
+ * 与 CPA 会计模板区分：章节序号用基础会计学自己的章序（1..11），locator 用《基础会计学》。
+ */
+export const BASIC_ACCOUNTING_SOURCES = [
+  { sourceId: 'src.textbook-basic-accounting', template: '《基础会计学》第{chNo}章 {chTitle}·{kpTitle}' },
+  { sourceId: 'src.mof-2026-accounting-standards', template: '《企业会计准则——基本准则》·{kpTitle} 相关条款' },
+];
 
 export const SUBJECTS_META = [
   { id: 'accounting', title: '会计学', order: 1, role: 'main' },

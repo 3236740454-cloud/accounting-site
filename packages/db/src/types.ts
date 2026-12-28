@@ -285,3 +285,67 @@ export function searchRowToResult(r: {
     lastAt: toIsoRequired(r.last_at ?? new Date(0)),
   };
 }
+
+/** 第二轮（08 §4）：forget_events 行。adjustments 是 ForgetAdjustment[] 的 jsonb。 */
+export interface ForgetEventRow {
+  id: string;
+  user_id: string;
+  kp_id: string;
+  kind: 'forgot' | 'fuzzy';
+  adjustments: unknown;
+  created_at: string | Date;
+  revoked_at: string | Date | null;
+}
+
+/** 第二轮（08 §4）：feynman_notes 行。review 是 FeynmanReviewResponse 的 jsonb（或 null）。 */
+export interface FeynmanNoteRow {
+  id: string;
+  user_id: string;
+  kp_id: string;
+  text: string;
+  score: number | string | null;
+  review: unknown;
+  created_at: string | Date;
+}
+
+/** "忘了"标记对单题 question_state 的前后快照（写进 forget_events.adjustments）。 */
+export interface ForgetAdjustment {
+  questionId: string;
+  stabilityBefore: number;
+  stabilityAfter: number;
+  nextDueBefore: string | null;
+  nextDueAfter: string | null;
+  lapsesBefore: number;
+  lapsesAfter: number;
+}
+
+/** 把 jsonb（驱动可能返回已解析对象，也可能返回 JSON 文本）归一为对象/数组；非法返回 null。 */
+export function parseJsonColumn(value: unknown): unknown {
+  if (value === null || value === undefined) return null;
+  if (typeof value === 'string') {
+    try {
+      return JSON.parse(value) as unknown;
+    } catch {
+      return null;
+    }
+  }
+  return value;
+}
+
+export function feynmanNoteFromRow(r: FeynmanNoteRow): {
+  id: string;
+  kpId: string;
+  text: string;
+  score: number | null;
+  review: unknown;
+  createdAt: string;
+} {
+  return {
+    id: r.id,
+    kpId: r.kp_id,
+    text: r.text,
+    score: r.score === null || r.score === undefined ? null : Number(r.score),
+    review: parseJsonColumn(r.review),
+    createdAt: toIsoRequired(r.created_at),
+  };
+}

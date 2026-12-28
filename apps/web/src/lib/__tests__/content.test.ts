@@ -62,6 +62,12 @@ const KP_ACC_1: KnowledgePointDTO = {
   },
   status: 'published',
   updatedAt: '2026-12-01T00:00:00.000Z',
+  aliases: [],
+  sectionId: null,
+  examVariants: [],
+  examples: [],
+  relations: [],
+  quotes: [],
 };
 
 function makeQuestion(id: string, kpIds: string[]): QuestionDTO {

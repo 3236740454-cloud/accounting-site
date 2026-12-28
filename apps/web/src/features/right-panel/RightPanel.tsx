@@ -272,7 +272,8 @@ export function RightPanel({ inDrawer = false }: RightPanelProps) {
   const handlePickWkp = (kpId: string) => {
     const kp = snapshot?.kps?.[kpId];
     if (!kp) return;
-    navigate(`/subjects/${encodeURIComponent(kp.subject)}?kp=${encodeURIComponent(kpId)}`);
+    const viewQuery = kp.subject === 'accounting' && kp.track === 'basic' ? 'view=basic&' : '';
+    navigate(`/subjects/${encodeURIComponent(kp.subject)}?${viewQuery}kp=${encodeURIComponent(kpId)}`);
   };
 
   const handlePickSearch = (query: string) => {

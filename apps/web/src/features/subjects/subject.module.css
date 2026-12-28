@@ -292,3 +292,225 @@
     width: 100%;
   }
 }
+
+/* ---------- KP v2 扩展：别名 / 考法变种 / 例子 / 原文摘录 / 关联知识点 ---------- */
+.kpExtras {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding-top: var(--sp-3);
+  border-top: 1px dashed var(--c-border);
+  min-width: 0;
+}
+.kpExtraSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.kpExtraTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--c-text);
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-1);
+}
+.kpExtraCount {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.extraList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.extraCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  background: var(--c-surface-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  min-width: 0;
+}
+.extraHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+.kindTag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 12%, var(--c-surface));
+}
+.freqTag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  color: var(--c-warn);
+  background: color-mix(in srgb, var(--c-warn) 16%, var(--c-surface));
+}
+.extraName {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+}
+.extraText {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--c-text-muted);
+  overflow-wrap: anywhere;
+}
+.extraLabel {
+  font-weight: 600;
+  color: var(--c-text);
+}
+.extraSource {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  overflow-wrap: anywhere;
+}
+.quoteCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  background: var(--c-surface-2);
+  border-left: 3px solid var(--c-accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  min-width: 0;
+}
+.quoteText {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.quoteMeta {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.relationRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--c-surface-2);
+  border-radius: var(--r-md);
+  min-width: 0;
+}
+.relationLink {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.relationLink:hover {
+  color: var(--c-text);
+}
+.relationLink:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+.relationMissing {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- 会计学三视图：基础会计学 / CPA 会计 / 综合全集（docs/09 §4） ---------- */
+.trackTabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  background: var(--c-surface-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  align-self: flex-start;
+  max-width: 100%;
+}
+.trackTab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--sp-3);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text-muted);
+  text-decoration: none;
+  border-radius: var(--r-md);
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+.trackTab:hover {
+  color: var(--c-text);
+  background: var(--c-surface);
+}
+.trackTab:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.trackTabActive,
+.trackTabActive:hover {
+  color: var(--c-accent-contrast);
+  background: var(--c-accent);
+}
+.trackBadge {
+  border: 1px solid var(--c-border);
+}
+.trackBadgeBasic {
+  color: var(--c-info);
+  background: color-mix(in srgb, var(--c-info) 12%, var(--c-surface));
+  border-color: color-mix(in srgb, var(--c-info) 35%, var(--c-surface));
+}
+.trackBadgeCpa {
+  color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 10%, var(--c-surface));
+  border-color: color-mix(in srgb, var(--c-accent) 30%, var(--c-surface));
+}

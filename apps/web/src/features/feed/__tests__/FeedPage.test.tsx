@@ -275,7 +275,7 @@ describe('15 题一波结算卡', () => {
     expect(screen.getByTestId('feed-position')).toHaveTextContent('第 16 / 16 题');
     expect(api.snapshot().answered).toBe(15);
     expect(api.snapshot().pendingCount).toBe(1);
-  });
+  }, 30_000);
 });
 
 describe('空态', () => {

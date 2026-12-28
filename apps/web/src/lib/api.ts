@@ -1,5 +1,13 @@
 import type {
   AuthResponse,
+  FeynmanNoteCreateRequest,
+  FeynmanNoteCreateResponse,
+  FeynmanNotesResponse,
+  FeynmanReviewRequest,
+  FeynmanReviewResponse,
+  ForgetMarkRequest,
+  ForgetMarkResponse,
+  ForgetRevertResponse,
   HealthResponse,
   HeartbeatRequest,
   HeartbeatResponse,
@@ -19,6 +27,8 @@ import type {
   RegisterRequest,
   ReviewRequest,
   ReviewResponse,
+  InsightsForgettingResponse,
+  InsightsOverviewResponse,
   SettingsDTO,
   SettingsPatch,
   StatsToday,
@@ -181,6 +191,26 @@ export const api = {
   getPins: (signal?: AbortSignal) => get<PinsResponse>('/api/pins', signal),
   createPin: (input: PinCreateRequest) => post<PinCreateResponse>('/api/pins', input),
   deletePin: (id: string) => del<void>(`/api/pins/${encodeURIComponent(id)}`),
+
+  /* 复盘 / 遗忘曲线 / 手动遗忘标记（docs/08 §4.2） */
+  getInsightsOverview: (days = 30, signal?: AbortSignal) =>
+    get<InsightsOverviewResponse>(`/api/insights/overview?days=${days}`, signal),
+  getForgetting: (days = 30, limit = 30, signal?: AbortSignal) =>
+    get<InsightsForgettingResponse>(`/api/insights/forgetting?days=${days}&limit=${limit}`, signal),
+  markForget: (input: ForgetMarkRequest) => post<ForgetMarkResponse>('/api/insights/forget', input),
+  undoForget: (eventId: string) =>
+    del<ForgetRevertResponse>(`/api/insights/forget/${encodeURIComponent(eventId)}`),
+
+  /* 费曼学习（docs/08 §4.2） */
+  reviewFeynman: (input: FeynmanReviewRequest, signal?: AbortSignal) =>
+    post<FeynmanReviewResponse>('/api/feynman/review', input, signal),
+  getFeynmanNotes: (kpId?: string, limit = 20, signal?: AbortSignal) => {
+    const qs = new URLSearchParams({ limit: String(limit) });
+    if (kpId) qs.set('kpId', kpId);
+    return get<FeynmanNotesResponse>(`/api/feynman/notes?${qs.toString()}`, signal);
+  },
+  saveFeynmanNote: (input: FeynmanNoteCreateRequest) =>
+    post<FeynmanNoteCreateResponse>('/api/feynman/notes', input),
 
   /* 健康检查 */
   health: (signal?: AbortSignal) => get<HealthResponse>('/api/health', signal),

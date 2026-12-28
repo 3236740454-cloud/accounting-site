@@ -12,6 +12,14 @@ import { api } from '../../lib/api';
 import { useContent } from '../../lib/content';
 import { toast } from '../../stores/toast';
 import { describeApiError } from '../auth/errorText';
+import { KpExtras } from './KpExtras';
+import {
+  ACCOUNTING_VIEW_OPTIONS,
+  buildAccountingChapters,
+  parseAccountingView,
+  trackOf,
+  type AccountingTrackView,
+} from './trackView';
 import styles from './subject.module.css';
 
 export type KpMastery = 'new' | 'learning' | 'mastered';
@@ -54,6 +62,10 @@ export function SubjectPage() {
   const content = useContent();
   const snapshot = content.snapshot;
 
+  const search = useMemo(() => new URLSearchParams(location.search), [location.search]);
+  const isAccounting = subjectId === 'accounting';
+  const view: AccountingTrackView = parseAccountingView(search.get('view'));
+
   /* 未知学科 / 综合素质分流 */
   const subjectInfo: SubjectInfo | undefined = snapshot?.subjects?.find((s) => s.id === subjectId);
   const knownIds = useMemo(() => new Set<string>((snapshot?.subjects ?? []).map((s) => s.id)), [snapshot]);
@@ -87,6 +99,26 @@ export function SubjectPage() {
     return map;
   }, [kps]);
 
+  /* 会计学三视图（docs/09 §4）：基础会计学 / CPA 会计 / 综合全集 */
+  const trackChapters = useMemo(
+    () => (isAccounting ? buildAccountingChapters(index?.chapters ?? [], kpsByChapter, view) : null),
+    [isAccounting, index, kpsByChapter, view],
+  );
+  const viewChapters = useMemo(
+    () => (trackChapters ? trackChapters.map((t) => t.chapter) : chapters),
+    [trackChapters, chapters],
+  );
+  const viewKpsByChapter = useMemo(() => {
+    if (!trackChapters) return null;
+    const map = new Map<string, KnowledgePointDTO[]>();
+    for (const t of trackChapters) map.set(t.chapter.id, t.kps);
+    return map;
+  }, [trackChapters]);
+  const viewKps = useMemo(
+    () => (trackChapters ? trackChapters.flatMap((t) => t.kps) : kps),
+    [trackChapters, kps],
+  );
+
   const questionsByKp = useMemo(() => {
     const map = new Map<string, QuestionDTO[]>();
     for (const q of Object.values(snapshot?.questions ?? {})) {
@@ -100,16 +132,19 @@ export function SubjectPage() {
     return map;
   }, [snapshot, subjectId]);
 
-  const questionCount = useMemo(
-    () => Object.values(snapshot?.questions ?? {}).filter((q) => q.subject === subjectId).length,
-    [snapshot, subjectId],
-  );
+  const questionCount = useMemo(() => {
+    const list = Object.values(snapshot?.questions ?? {}).filter((q) => q.subject === subjectId);
+    if (!isAccounting) return list.length;
+    if (view === 'basic') return list.filter((q) => q.track === 'basic').length;
+    if (view === 'cpa') return list.filter((q) => q.track !== 'basic').length;
+    return list.length;
+  }, [snapshot, subjectId, isAccounting, view]);
 
   const masteryByKp = useMemo(() => {
     const map = new Map<string, KpMastery>();
-    for (const kp of kps) map.set(kp.id, computeKpMastery(kp.id, questionsByKp, statsByQuestion));
+    for (const kp of viewKps) map.set(kp.id, computeKpMastery(kp.id, questionsByKp, statsByQuestion));
     return map;
-  }, [kps, questionsByKp, statsByQuestion]);
+  }, [viewKps, questionsByKp, statsByQuestion]);
 
   const masteredCount = useMemo(
     () => [...masteryByKp.values()].filter((m) => m === 'mastered').length,
@@ -117,7 +152,7 @@ export function SubjectPage() {
   );
 
   /* 展开状态 + 深链 ?kp= */
-  const kpParam = new URLSearchParams(location.search).get('kp');
+  const kpParam = search.get('kp');
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [highlightId, setHighlightId] = useState<string | null>(null);
   const scrolledRef = useRef<string | null>(null);
@@ -215,17 +250,36 @@ export function SubjectPage() {
         subtitle="按章节浏览知识点，展开查看详情并加入今日队列"
       />
 
+      {isAccounting ? (
+        <nav className={styles.trackTabs} aria-label="会计学内容范围" data-testid="track-tabs">
+          {ACCOUNTING_VIEW_OPTIONS.map((opt) => {
+            const active = view === opt.id;
+            return (
+              <Link
+                key={opt.id}
+                to={`/subjects/accounting?view=${opt.id}`}
+                className={`${styles.trackTab} ${active ? styles.trackTabActive : ''}`}
+                aria-current={active ? 'page' : undefined}
+                data-testid={`track-tab-${opt.id}`}
+              >
+                {opt.label}
+              </Link>
+            );
+          })}
+        </nav>
+      ) : null}
+
       <dl className={styles.kpis} aria-label="学科概览" data-testid="subject-kpis">
         <div className={styles.kpi}>
           <dt className={styles.kpiLabel}>章节</dt>
           <dd className={styles.kpiValue} data-testid="kpi-chapters">
-            {chapters.length}
+            {viewChapters.length}
           </dd>
         </div>
         <div className={styles.kpi}>
           <dt className={styles.kpiLabel}>知识点</dt>
           <dd className={styles.kpiValue} data-testid="kpi-kps">
-            {kps.length}
+            {viewKps.length}
           </dd>
         </div>
         <div className={styles.kpi}>
@@ -242,10 +296,10 @@ export function SubjectPage() {
         </div>
       </dl>
 
-      {chapters.length > 0 ? (
+      {viewChapters.length > 0 ? (
         <nav aria-label="章节目录">
           <ol className={styles.toc}>
-            {chapters.map((ch, i) => (
+            {viewChapters.map((ch, i) => (
               <li key={ch.id}>
                 <a className={styles.tocLink} href={`#chapter-${encodeURIComponent(ch.id)}`}>
                   <span className={styles.tocIndex}>{i + 1}</span>
@@ -257,11 +311,13 @@ export function SubjectPage() {
         </nav>
       ) : null}
 
-      {chapters.length === 0 ? (
+      {viewChapters.length === 0 ? (
         <EmptyState title="本学科暂无章节内容" description="内容编译完成后会出现在这里。" icon="book" />
       ) : (
-        chapters.map((ch) => {
-          const list = kpsByChapter.get(ch.id) ?? ch.kpIds.map((id) => snapshot.kps?.[id]).filter((x): x is KnowledgePointDTO => Boolean(x));
+        viewChapters.map((ch) => {
+          const list = viewKpsByChapter
+            ? (viewKpsByChapter.get(ch.id) ?? [])
+            : (kpsByChapter.get(ch.id) ?? ch.kpIds.map((id) => snapshot.kps?.[id]).filter((x): x is KnowledgePointDTO => Boolean(x)));
           const ordered = list.length > 0 ? list : [];
           return (
             <section key={ch.id} id={`chapter-${ch.id}`} className={styles.chapter} aria-labelledby={`ch-title-${ch.id}`}>
@@ -303,6 +359,16 @@ export function SubjectPage() {
                             <span className={styles.kpTitle}>{kp.title}</span>
                           </button>
                           <div className={styles.kpMeta}>
+                            {isAccounting && view === 'all' ? (
+                              <span
+                                className={`${styles.kpBadge} ${styles.trackBadge} ${
+                                  trackOf(kp) === 'basic' ? styles.trackBadgeBasic : styles.trackBadgeCpa
+                                }`}
+                                data-testid={`kp-track-${kp.id}`}
+                              >
+                                {trackOf(kp) === 'basic' ? '基础会计学' : 'CPA 会计'}
+                              </span>
+                            ) : null}
                             <span className={masteryClass(mastery)} data-testid={`kp-mastery-${kp.id}`}>
                               {MASTERY_LABEL[mastery]}
                             </span>
@@ -322,6 +388,7 @@ export function SubjectPage() {
                         {open ? (
                           <div id={`kp-body-${kp.id}`} className={styles.kpBody} data-testid={`kp-body-${kp.id}`}>
                             <BlocksRenderer blocks={kp.blocks} />
+                            <KpExtras kp={kp} kps={snapshot.kps} view={isAccounting ? view : undefined} />
                             <div className={styles.kpActions}>
                               {added ? (
                                 <>

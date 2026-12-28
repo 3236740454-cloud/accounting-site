@@ -10,7 +10,15 @@
 export type { SqlExecutor, SqlQuery } from './executor';
 export { sql, neonExecutor } from './executor';
 export { SQL, MAX_DAILY_ACTIVE_MS } from './sql';
-export { MIGRATION_STATEMENTS, TABLE_NAMES, INDEX_NAMES, applyMigrations } from './migrations';
+export {
+  MIGRATION_STATEMENTS,
+  MIGRATION_FILES,
+  MIGRATION_0001_STATEMENTS,
+  MIGRATION_0002_STATEMENTS,
+  TABLE_NAMES,
+  INDEX_NAMES,
+  applyMigrations,
+} from './migrations';
 export { createMemoryExecutor } from './fake';
 export type { MemoryExecutor, MemoryCall } from './fake';
 export type {
@@ -31,6 +39,9 @@ export type {
   SearchLogRow,
   PinRow,
   FeedEventRow,
+  ForgetEventRow,
+  FeynmanNoteRow,
+  ForgetAdjustment,
 } from './types';
 export {
   toIso,
@@ -41,6 +52,8 @@ export {
   queueItemState,
   pinFromRow,
   searchRowToResult,
+  parseJsonColumn,
+  feynmanNoteFromRow,
 } from './types';
 
 export * as usersRepo from './repos/users';
@@ -52,3 +65,5 @@ export * as statsRepo from './repos/stats';
 export * as searchRepo from './repos/search';
 export * as pinsRepo from './repos/pins';
 export * as feedRepo from './repos/feed';
+export * as insightsRepo from './repos/insights';
+export * as feynmanRepo from './repos/feynman';

@@ -66,6 +66,12 @@ function makeKp(partial: Partial<KnowledgePointDTO> & { id: string }): Knowledge
     },
     status: 'published',
     updatedAt: '2026-12-01T00:00:00.000Z',
+    aliases: [],
+    sectionId: null,
+    examVariants: [],
+    examples: [],
+    relations: [],
+    quotes: [],
     ...partial,
   };
 }
@@ -261,5 +267,58 @@ describe('SearchPage：?q= 检索结果', () => {
     expect(await screen.findByTestId('search-kps')).toBeInTheDocument();
     expect(screen.getByTestId('location-probe')).toHaveTextContent('/search?q=%E5%AD%98%E8%B4%A7');
     expect(screen.getAllByTestId('search-kp-item')[0]).toHaveTextContent('存货的初始计量');
+  });
+});
+
+describe('SearchPage：v2 别名命中与 CPA 内置同义词（docs/08 §5.5）', () => {
+  it('「借贷记账法」必命中：标题不含该词、只有 aliases 含该词的 KP 被搜到并显示别名提示', async () => {
+    contentMock.state = {
+      status: 'ready',
+      error: null,
+      snapshot: {
+        ...SNAPSHOT,
+        kps: {
+          ...SNAPSHOT.kps,
+          'kp-jd': makeKp({
+            id: 'kp-jd',
+            title: '复式记账原理',
+            aliases: ['借贷记账法', '借贷记账'],
+            summary: '记账规则与账户结构',
+            chapterId: 'ch-jd',
+          }),
+        },
+      },
+    };
+    renderAt('/search?q=' + encodeURIComponent('借贷记账法'));
+    expect(await screen.findByTestId('search-kps')).toBeInTheDocument();
+    const kpItems = screen.getAllByTestId('search-kp-item');
+    expect(kpItems).toHaveLength(1);
+    expect(kpItems[0]).toHaveTextContent('复式记账原理');
+    const hint = screen.getByTestId('search-kp-alias');
+    expect(hint).toHaveTextContent('别名：借贷记账法');
+    expect(hint.querySelector('mark')?.textContent).toBe('借贷记账法');
+    expect(kpItems[0].getAttribute('href')).toBe('/subjects/accounting?kp=kp-jd#chapter-ch-jd');
+  });
+
+  it('内置 CPA 同义词补缺：内容仓库 synonyms 为空时，「复式记账」仍能命中「借贷记账法」', async () => {
+    contentMock.state = {
+      status: 'ready',
+      error: null,
+      snapshot: {
+        ...SNAPSHOT,
+        synonyms: { version: 1, map: {} },
+        kps: {
+          'kp-jd': makeKp({ id: 'kp-jd', title: '借贷记账法', summary: '有借必有贷，借贷必相等', chapterId: 'ch-jd' }),
+        },
+        questions: {},
+      },
+    };
+    renderAt('/search?q=' + encodeURIComponent('复式记账'));
+    expect(await screen.findByTestId('search-kps')).toBeInTheDocument();
+    const kpItems = screen.getAllByTestId('search-kp-item');
+    expect(kpItems).toHaveLength(1);
+    expect(kpItems[0]).toHaveTextContent('借贷记账法');
+    // 别名提示只对 KP.aliases 生效：此处未声明别名，不显示别名提示
+    expect(screen.queryByTestId('search-kp-alias')).toBeNull();
   });
 });

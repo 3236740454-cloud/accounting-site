@@ -11,7 +11,8 @@ import { createContentCandidates } from './candidates';
  * - DATABASE_URL   Neon Postgres 连接串（缺省 → health 可用，其余端点 500 INTERNAL）；
  * - CRON_SECRET    /api/internal/cron/daily-roll 的 Bearer 令牌（缺省 → cron 一律 401）；
  * - PORT           监听端口，默认 8787；
- * - CONTENT_BASE_URL  可选：内容仓库根地址（自动推流候选来源），默认内容站定稿地址。
+ * - CONTENT_BASE_URL  可选：内容仓库根地址（自动推流候选 + 内容目录来源），默认内容站定稿地址；
+ * - FEYNMAN_LLM_BASE_URL / FEYNMAN_LLM_API_KEY / FEYNMAN_LLM_MODEL  可选：费曼 AI 复盘上游（缺 key → 502 LLM_UNAVAILABLE）。
  */
 
 /** 依次尝试加载 .env.local / .env（cwd 与仓库根各一份）；已存在的 process.env 优先，不覆盖。 */
@@ -69,6 +70,13 @@ const app = createApp({
   db,
   secret,
   candidates: createContentCandidates({ baseUrl: contentBaseUrl }),
+  contentBaseUrl,
+  env: {
+    CONTENT_BASE_URL: contentBaseUrl,
+    FEYNMAN_LLM_BASE_URL: readEnv('FEYNMAN_LLM_BASE_URL'),
+    FEYNMAN_LLM_API_KEY: readEnv('FEYNMAN_LLM_API_KEY'),
+    FEYNMAN_LLM_MODEL: readEnv('FEYNMAN_LLM_MODEL'),
+  },
 });
 
 serve({ fetch: app.fetch, port }, (info) => {

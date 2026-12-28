@@ -1,12 +1,13 @@
 /**
- * 迁移清单（02 §1 的 11 张表 + 约束/索引，逐字对齐冻结契约）。
+ * 迁移清单（02 §1 的 11 张表 + 约束/索引，逐字对齐冻结契约；08 §4 第二轮追加 2 张表）。
  *
  * 每条语句都可重复执行：CREATE TABLE / INDEX 全部带 IF NOT EXISTS；
- * 因此 applyMigrations 可安全地重复调用。migrations/0001_init.sql 是同一组语句的
- * 文本副本（测试会比对二者一致），方便手工在 Neon SQL Editor 里执行或作文档。
+ * 因此 applyMigrations 可安全地重复调用。migrations/0001_init.sql 与
+ * migrations/0002_insights.sql 是同一组语句的文本副本（测试会比对二者一致），
+ * 方便手工在 Neon SQL Editor 里执行或作文档。
  */
 
-export const MIGRATION_STATEMENTS: readonly string[] = [
+export const MIGRATION_0001_STATEMENTS: readonly string[] = [
   /* 1.1 users */
   `CREATE TABLE IF NOT EXISTS users (
   id            uuid primary key default gen_random_uuid(),
@@ -156,6 +157,42 @@ export const MIGRATION_STATEMENTS: readonly string[] = [
 )`,
 ];
 
+/** 第二轮（08 §4）：知识引擎 · 复盘 · 费曼笔记。 */
+export const MIGRATION_0002_STATEMENTS: readonly string[] = [
+  /* 2.1 forget_events（"忘了"标记；撤销写 revoked_at，行只追加不删除） */
+  `CREATE TABLE IF NOT EXISTS forget_events (
+  id          uuid primary key default gen_random_uuid(),
+  user_id     uuid not null references users(id) on delete cascade,
+  kp_id       text not null,
+  kind        text not null check (kind in ('forgot','fuzzy')),
+  adjustments jsonb not null default '[]'::jsonb,
+  created_at  timestamptz not null default now(),
+  revoked_at  timestamptz
+)`,
+  `CREATE INDEX IF NOT EXISTS forget_events_user_kp_idx ON forget_events (user_id, kp_id, created_at desc)`,
+
+  /* 2.2 feynman_notes（费曼讲解笔记 + 可选 AI 复盘结果） */
+  `CREATE TABLE IF NOT EXISTS feynman_notes (
+  id         uuid primary key default gen_random_uuid(),
+  user_id    uuid not null references users(id) on delete cascade,
+  kp_id      text not null,
+  text       text not null,
+  score      int,
+  review     jsonb,
+  created_at timestamptz not null default now()
+)`,
+  `CREATE INDEX IF NOT EXISTS feynman_notes_user_kp_idx ON feynman_notes (user_id, kp_id, created_at desc)`,
+];
+
+/** 按文件分组的迁移（文件名 ↔ 语句列表，测试用于逐文件比对 migrations/*.sql）。 */
+export const MIGRATION_FILES: ReadonlyArray<{ file: string; statements: readonly string[] }> = [
+  { file: '0001_init.sql', statements: MIGRATION_0001_STATEMENTS },
+  { file: '0002_insights.sql', statements: MIGRATION_0002_STATEMENTS },
+];
+
+/** 全部迁移语句（按文件顺序展开）。 */
+export const MIGRATION_STATEMENTS: readonly string[] = MIGRATION_FILES.flatMap((m) => m.statements);
+
 export const TABLE_NAMES = [
   'users',
   'sessions',
@@ -168,6 +205,8 @@ export const TABLE_NAMES = [
   'pins',
   'feed_events',
   'user_systems',
+  'forget_events',
+  'feynman_notes',
 ] as const;
 
 /** 迁移涉及的全部索引名（测试用于断言产物）。 */
@@ -185,6 +224,8 @@ export const INDEX_NAMES = [
   'search_logs_user_created_idx',
   'pins_uq',
   'feed_events_user_day_idx',
+  'forget_events_user_kp_idx',
+  'feynman_notes_user_kp_idx',
 ] as const;
 
 /** 依次执行全部迁移语句（幂等）。 */

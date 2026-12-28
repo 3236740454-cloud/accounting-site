@@ -17,7 +17,26 @@ export const CONFIDENCE_NOW = '2026-12-28T10:00:00+08:00';
 /** manifest 的默认 builtAt（固定值保证同内容重复构建字节级可复现；可用 --built-at 覆盖）。 */
 export const DEFAULT_BUILT_AT = '2026-12-28T10:00:00+08:00';
 
-export const SUBJECT_IDS = ['accounting', 'tax', 'law', 'strategy-risk', 'comprehensive'];
+/** docs/08 §1.1：7 学科（显示顺序）。会计学 main；其余 branch；comprehensive 为 system（无题，不进自动队列）。 */
+export const SUBJECT_IDS = ['accounting', 'audit', 'fm', 'tax', 'law', 'strategy-risk', 'comprehensive'];
+export const SUBJECT_ROLE = {
+  accounting: 'main',
+  audit: 'branch',
+  fm: 'branch',
+  tax: 'branch',
+  law: 'branch',
+  'strategy-risk': 'branch',
+  comprehensive: 'system',
+};
+export const SUBJECT_TITLES = {
+  accounting: '会计学',
+  audit: '审计',
+  fm: '财务成本管理',
+  tax: '税法',
+  law: '经济法',
+  'strategy-risk': '战略与风控',
+  comprehensive: '综合素质',
+};
 
 /** 03 §7：四维置信度的权重与阈值（I-11）。 */
 export const CONFIDENCE_THRESHOLD = 0.65;
@@ -84,10 +103,10 @@ export function toPosix(p) {
   return p.split(path.sep).join('/');
 }
 
-/** 递归列出内容仓库中参与 manifest 的文件（排除 manifest.json 自身、.git、reports/）。 */
+/** 递归列出内容仓库中参与 manifest 的文件（排除 manifest.json 自身、.git、reports/、staging/（待合入包）、.work/）。 */
 export function listManifestFiles(root) {
   const out = [];
-  const skipDirs = new Set(['.git', 'node_modules', 'reports']);
+  const skipDirs = new Set(['.git', 'node_modules', 'reports', 'staging', '.work']);
   const walk = (dir, rel) => {
     for (const ent of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0))) {
       const abs = path.join(dir, ent.name);
@@ -234,6 +253,16 @@ export function loadContent(root) {
       questionShardsBySubject.set(subj, list);
     }
   }
+  // v2：kb/ 站内快照（docs/08 §1.4）
+  const kbDocFiles = [];
+  const kbDocsDir = path.join(root, 'kb', 'docs');
+  if (fs.existsSync(kbDocsDir)) {
+    for (const f of fs.readdirSync(kbDocsDir).sort()) {
+      if (!f.endsWith('.json')) continue;
+      const rel = `kb/docs/${f}`;
+      kbDocFiles.push({ docId: f.slice(0, -5), file: rel, data: read(rel) });
+    }
+  }
   return {
     root,
     exists,
@@ -245,5 +274,8 @@ export function loadContent(root) {
     sources: read('sources/sources.json'),
     synonyms: read('search/synonyms.json'),
     queue: read('monitor/queue.json'),
+    outline: read('outline.json'),
+    kbIndex: read('kb/index.json'),
+    kbDocFiles,
   };
 }

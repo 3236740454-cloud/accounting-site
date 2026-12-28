@@ -21,6 +21,13 @@ const TABS: TabDef[] = [
     isActive: (p) => p === '/subjects' || p.startsWith('/subjects/') && p !== '/subjects/comprehensive',
   },
   {
+    key: 'insights',
+    to: '/insights',
+    label: '复盘',
+    icon: 'chart',
+    isActive: (p) => p === '/insights' || p.startsWith('/insights/'),
+  },
+  {
     key: 'comprehensive',
     to: '/subjects/comprehensive',
     label: '综合素质',
@@ -30,7 +37,7 @@ const TABS: TabDef[] = [
   { key: 'search', to: '/search', label: '搜索', icon: 'search', isActive: (p) => p === '/search' },
 ];
 
-/** 手机底部 4 tab（<768 显示）：今日 / 学科 / 综合素质 / 搜索（05 §3.2）。 */
+/** 手机底部 5 tab（<768 显示）：今日 / 学科 / 复盘 / 综合素质 / 搜索（08 §5.1）。 */
 export function MobileTabBar() {
   const location = useLocation();
   return (

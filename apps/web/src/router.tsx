@@ -11,6 +11,9 @@ import { SettingsPage } from './features/settings';
 import { SubjectListPage, SubjectPage } from './features/subjects';
 import { SearchPage } from './features/search';
 import { ComprehensivePage } from './features/comprehensive';
+import { InsightsPage } from './features/insights';
+import { FeynmanPage } from './features/feynman';
+import { KbPage } from './features/kb';
 
 /** 路由守卫：未登录 → /login?next=<原路径>；会话确认中 → 占位加载屏。 */
 export function RequireAuth({ children }: { children?: ReactNode }) {
@@ -132,6 +135,30 @@ export const routes: RouteObject[] = [
             element: (
               <RequireAuth>
                 <SearchPage />
+              </RequireAuth>
+            ),
+          },
+          {
+            path: 'insights',
+            element: (
+              <RequireAuth>
+                <InsightsPage />
+              </RequireAuth>
+            ),
+          },
+          {
+            path: 'feynman',
+            element: (
+              <RequireAuth>
+                <FeynmanPage />
+              </RequireAuth>
+            ),
+          },
+          {
+            path: 'kb',
+            element: (
+              <RequireAuth>
+                <KbPage />
               </RequireAuth>
             ),
           },

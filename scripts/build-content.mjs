@@ -20,13 +20,21 @@ import {
   writeJson,
   confidenceFromItem,
 } from './lib/content-lib.mjs';
-import { SOURCE_LEDGER, SUBJECT_SOURCES, SUBJECTS_META, s, m, j } from './seed/_kit.mjs';
+import { SOURCE_LEDGER, SUBJECT_SOURCES, BASIC_ACCOUNTING_SOURCES, SUBJECTS_META, s, m, j } from './seed/_kit.mjs';
 import { SYNONYMS } from './seed/synonyms.mjs';
 
 const args = parseArgs();
 const root = resolveRoot(args);
 const now = new Date(CONFIDENCE_NOW);
 const sourceById = new Map(SOURCE_LEDGER.map((s) => [s.id, s]));
+
+function readJsonSafe(p) {
+  try {
+    return JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch {
+    return {};
+  }
+}
 
 function fail(msg) {
   console.error(`✗ build-content: ${msg}`);
@@ -65,8 +73,9 @@ function fillTemplate(tpl, vars) {
   return tpl.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
 }
 
-function buildSources(subjectId, vars, isQuestion, exNo) {
-  const templates = SUBJECT_SOURCES[subjectId];
+function buildSources(subjectId, vars, isQuestion, exNo, track = 'cpa') {
+  const templates =
+    track === 'basic' && subjectId === 'accounting' ? BASIC_ACCOUNTING_SOURCES : SUBJECT_SOURCES[subjectId];
   if (!templates) fail(`SUBJECT_SOURCES 缺少 ${subjectId}`);
   return templates.map((t, i) => {
     let locator = fillTemplate(t.template, vars);
@@ -89,7 +98,8 @@ const seedModules = {
   comprehensive: './seed/comprehensive/index.mjs',
 };
 const only = args.subjects ? String(args.subjects).split(',').map((x) => x.trim()).filter(Boolean) : null;
-const subjectIds = only ?? SUBJECT_IDS;
+// 只对有种子（seed/<id>/index.mjs）的学科重建；audit/fm 的新 KP 由 build-staging.mjs 生成进 staging/，不走种子。
+const subjectIds = only ?? Object.keys(seedModules);
 
 const seeds = {};
 for (const id of subjectIds) {
@@ -129,6 +139,9 @@ for (const meta of SUBJECTS_META) {
     if (seenChapterIds.has(ch.id)) fail(`${subjectId}: 重复 chapterId ${ch.id}`);
     seenChapterIds.add(ch.id);
     const chNo = ci + 1;
+    // 轨道（南哥 m01774）：缺省 cpa；基础会计学章可自带 order（1..11）与 mergeInto。
+    const track = ch.track === 'basic' ? 'basic' : 'cpa';
+    const chOrder = ch.order ?? chNo;
     const kpIds = [];
     const extra = seed.extraQuestions || {};
     for (let ki = 0; ki < ch.kps.length; ki++) {
@@ -138,8 +151,9 @@ for (const meta of SUBJECTS_META) {
       if (allGlobalKpIds.has(kpId)) fail(`重复 kpId: ${kpId}`);
       allGlobalKpIds.add(kpId);
       const kpNo = ki + 1;
-      const vars = { chNo, chTitle: ch.title, kpNo, kpTitle: kp.title, exNo: 0 };
-      const sources = buildSources(subjectId, vars, false);
+      const kpTrack = kp.track ?? track;
+      const vars = { chNo: chOrder, chTitle: ch.title, kpNo, kpTitle: kp.title, exNo: 0 };
+      const sources = buildSources(subjectId, vars, false, 0, kpTrack);
       const blocks = convertBlocks(kp.blocks, kpId);
       const kpRecord = {
         id: kpId,
@@ -157,6 +171,12 @@ for (const meta of SUBJECTS_META) {
         status: kp.status ?? 'published',
         updatedAt: '2026-12-20T10:00:00+08:00',
       };
+      // 轨道 / 去重映射 / v2 字段：无则缺省（cpa 旧 KP 记录保持原样）
+      if (kpTrack !== 'cpa') kpRecord.track = kpTrack;
+      if (kp.canonicalId !== undefined && kp.canonicalId !== null) kpRecord.canonicalId = kp.canonicalId;
+      for (const f of ['aliases', 'sectionId', 'examVariants', 'examples', 'relations', 'quotes']) {
+        if (kp[f] !== undefined) kpRecord[f] = kp[f];
+      }
       kpRecord.confidence = makeConfidence(kpRecord, 'kp');
       kpFiles.push({ rel: `kp/${subjectId}/${kpId}.json`, record: kpRecord });
       kpIds.push(kpId);
@@ -174,7 +194,7 @@ for (const meta of SUBJECTS_META) {
         if (!Array.isArray(q.options) || q.options.length < 2) fail(`${kpId} 第 ${qi + 1} 题 options 不足`);
         if (!Array.isArray(q.answer) || q.answer.length < 1) fail(`${kpId} 第 ${qi + 1} 题 answer 为空`);
         const eqVars = { ...vars, exNo: qi + 1 };
-        const qSources = buildSources(subjectId, eqVars, true, qi + 1);
+        const qSources = buildSources(subjectId, eqVars, true, qi + 1, kpTrack);
         const examRefs = Array.isArray(q.examRefs) ? q.examRefs : [];
         const kpIdsForQ = [kpId, ...(q.extraKpIds ?? [])];
         const expectedSeconds =
@@ -184,6 +204,7 @@ for (const meta of SUBJECTS_META) {
           id: null,
           subject: subjectId,
           kpIds: kpIdsForQ,
+          ...(kpTrack !== 'cpa' ? { track: kpTrack } : {}),
           type: q.type,
           stem: q.stem,
           options: q.options,
@@ -204,20 +225,31 @@ for (const meta of SUBJECTS_META) {
         questionsAll.push(rec);
       });
     }
-    chaptersOut.push({ id: ch.id, title: ch.title, order: chNo, kpIds });
+    const chRecord = { id: ch.id, title: ch.title, order: chOrder, kpIds };
+    if (track !== 'cpa') chRecord.track = track;
+    if (ch.mergeInto !== undefined && ch.mergeInto !== null) chRecord.mergeInto = ch.mergeInto;
+    chaptersOut.push(chRecord);
   }
 
-  // —— 月度分片：每片 ≤300 题；≤300 全部放 2026-12；>300 时首 300 题放 2026-11，剩余放 2026-12（>600 报错，需人工拆月） ——
+  // —— 月度分片：每片 ≤300 题；≤300 全部放 2026-12；>300 时从 2026-11 起逐月排（2026-11、2026-12、2027-01…） ——
   const MAX_PER_SHARD = 300;
-  if (questionsAll.length > 600) fail(`${subjectId}: 题目 ${questionsAll.length} 超过 600，需扩展月份分片策略`);
+  const nextMonth = (ym) => {
+    const [y, m] = ym.split('-').map(Number);
+    return m === 12 ? `${y + 1}-01` : `${y}-${String(m + 1).padStart(2, '0')}`;
+  };
   let shardMonthList;
   if (questionsAll.length <= MAX_PER_SHARD) {
     shardMonthList = [{ month: '2026-12', count: questionsAll.length }];
   } else {
-    shardMonthList = [
-      { month: '2026-11', count: MAX_PER_SHARD },
-      { month: '2026-12', count: questionsAll.length - MAX_PER_SHARD },
-    ];
+    shardMonthList = [];
+    let remaining = questionsAll.length;
+    let month = '2026-11';
+    while (remaining > 0) {
+      const count = Math.min(MAX_PER_SHARD, remaining);
+      shardMonthList.push({ month, count });
+      remaining -= count;
+      month = nextMonth(month);
+    }
   }
   let cursor = 0;
   for (const sh of shardMonthList) {
@@ -254,7 +286,12 @@ for (const meta of SUBJECTS_META) {
 // 未指定 --subjects 时写全量基础文件；指定时只写该学科的 index/kp/questions（避免覆盖其它学科）
 if (!only) {
   writeJson(path.join(root, 'subjects.json'), SUBJECTS_META);
-  writeJson(path.join(root, 'sources/sources.json'), { sources: SOURCE_LEDGER });
+  // 来源清单：以 SOURCE_LEDGER 为基线；保留已有 sources.json 里的额外来源（build-staging 从 zhuanye-kb 补入的教辅/考纲/教材等），避免全量重建时丢失
+  const sourcesPath = path.join(root, 'sources/sources.json');
+  const prevSources = fs.existsSync(sourcesPath) ? readJsonSafe(sourcesPath).sources ?? [] : [];
+  const merged = new Map(prevSources.map((s) => [s.id, s]));
+  for (const s of SOURCE_LEDGER) merged.set(s.id, s);
+  writeJson(sourcesPath, { sources: [...merged.values()] });
   writeJson(path.join(root, 'search/synonyms.json'), { version: 1, map: SYNONYMS });
   const queuePath = path.join(root, 'monitor/queue.json');
   if (!fs.existsSync(queuePath)) {

@@ -67,6 +67,12 @@ function kp(id: string, title: string, chapterId: string): KnowledgePointDTO {
     confidence: CONF,
     status: 'published',
     updatedAt: '2026-12-01T00:00:00.000Z',
+    aliases: [],
+    sectionId: null,
+    examVariants: [],
+    examples: [],
+    relations: [],
+    quotes: [],
   };
 }
 
@@ -243,5 +249,94 @@ describe('SubjectPage', () => {
   it('subjectId=comprehensive 重定向到 /subjects/comprehensive', async () => {
     renderAt('/subjects/comprehensive');
     expect(await screen.findByTestId('comprehensive-route')).toBeInTheDocument();
+  });
+});
+
+describe('SubjectPage 会计学三视图（基础会计学 / CPA 会计 / 综合全集）', () => {
+  const TRACK_INDEX: SubjectIndex = {
+    subjectId: 'accounting',
+    chapters: [
+      { id: 'ch1', title: 'CPA 总论', order: 1, kpIds: ['kp-cpa-1'] },
+      { id: 'ch2', title: 'CPA 存货', order: 2, kpIds: ['kp-cpa-2'] },
+      {
+        id: 'bch1',
+        title: '基础 会计概述',
+        order: 1,
+        kpIds: ['kp-basic-1', 'kp-basic-dup'],
+        track: 'basic',
+        mergeInto: 'ch1',
+      },
+      { id: 'bch2', title: '基础 会计要素', order: 2, kpIds: ['kp-basic-2', 'kp-basic-3'], track: 'basic' },
+    ],
+  };
+
+  function trackedSnapshot() {
+    const kps: Record<string, KnowledgePointDTO> = {
+      'kp-cpa-1': kp('kp-cpa-1', 'CPA 总论 KP', 'ch1'),
+      'kp-cpa-2': kp('kp-cpa-2', 'CPA 存货 KP', 'ch2'),
+      'kp-basic-1': { ...kp('kp-basic-1', '基础 会计概念', 'bch1'), track: 'basic' },
+      'kp-basic-dup': {
+        ...kp('kp-basic-dup', '基础 会计基本假设', 'bch1'),
+        track: 'basic',
+        canonicalId: 'kp-cpa-1',
+      },
+      'kp-basic-2': {
+        ...kp('kp-basic-2', '基础 会计要素', 'bch2'),
+        track: 'basic',
+        canonicalId: 'kp-cpa-1',
+      },
+      'kp-basic-3': { ...kp('kp-basic-3', '基础 会计等式', 'bch2'), track: 'basic' },
+    };
+    const questions: Record<string, QuestionDTO> = {
+      'q-cpa-1': question('q-cpa-1', ['kp-cpa-1']),
+      'q-basic-1': { ...question('q-basic-1', ['kp-basic-1']), track: 'basic' },
+      'q-basic-3': { ...question('q-basic-3', ['kp-basic-3']), track: 'basic' },
+    };
+    return { ...SNAPSHOT, indexes: { accounting: TRACK_INDEX }, kps, questions };
+  }
+
+  it('默认综合全集：基础先行、合并 CPA 章、隐藏重复基础 KP、带轨道徽标', () => {
+    contentMock.state = { status: 'ready', snapshot: trackedSnapshot(), error: null };
+    renderAt('/subjects/accounting');
+    expect(screen.getByTestId('track-tabs')).toBeInTheDocument();
+    expect(screen.getByTestId('track-tab-all')).toHaveAttribute('aria-current', 'page');
+    expect(screen.getByTestId('kpi-chapters')).toHaveTextContent('3');
+    expect(screen.getByTestId('kpi-kps')).toHaveTextContent('4');
+    expect(screen.getByTestId('kpi-questions')).toHaveTextContent('3');
+    expect(screen.getByRole('heading', { name: 'CPA 总论' })).toBeInTheDocument();
+    expect(screen.getByTestId('kp-card-kp-cpa-1')).toBeInTheDocument();
+    expect(screen.getByTestId('kp-card-kp-basic-1')).toBeInTheDocument();
+    expect(screen.getByTestId('kp-card-kp-basic-3')).toBeInTheDocument();
+    expect(screen.getByTestId('kp-card-kp-cpa-2')).toBeInTheDocument();
+    expect(screen.queryByTestId('kp-card-kp-basic-dup')).toBeNull();
+    expect(screen.queryByTestId('kp-card-kp-basic-2')).toBeNull();
+    expect(screen.getByTestId('kp-track-kp-basic-1')).toHaveTextContent('基础会计学');
+    expect(screen.getByTestId('kp-track-kp-cpa-1')).toHaveTextContent('CPA 会计');
+  });
+
+  it('?view=basic：只显示基础章与基础 KP（含重复）', () => {
+    contentMock.state = { status: 'ready', snapshot: trackedSnapshot(), error: null };
+    renderAt('/subjects/accounting?view=basic');
+    expect(screen.getByTestId('track-tab-basic')).toHaveAttribute('aria-current', 'page');
+    const heads = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
+    expect(heads).toEqual(['基础 会计概述', '基础 会计要素']);
+    expect(screen.getByTestId('kp-card-kp-basic-dup')).toBeInTheDocument();
+    expect(screen.queryByTestId('kp-card-kp-cpa-1')).toBeNull();
+    expect(screen.getByTestId('kpi-chapters')).toHaveTextContent('2');
+    expect(screen.getByTestId('kpi-kps')).toHaveTextContent('4');
+    expect(screen.getByTestId('kpi-questions')).toHaveTextContent('2');
+  });
+
+  it('切到 cpa 选项：只显示 CPA 章与 CPA KP', async () => {
+    const user = userEvent.setup();
+    contentMock.state = { status: 'ready', snapshot: trackedSnapshot(), error: null };
+    renderAt('/subjects/accounting');
+    await user.click(screen.getByTestId('track-tab-cpa'));
+    expect(screen.getByTestId('track-tab-cpa')).toHaveAttribute('aria-current', 'page');
+    expect(screen.getByTestId('kpi-chapters')).toHaveTextContent('2');
+    expect(screen.getByTestId('kpi-kps')).toHaveTextContent('2');
+    expect(screen.getByTestId('kpi-questions')).toHaveTextContent('1');
+    expect(screen.getByTestId('kp-card-kp-cpa-1')).toBeInTheDocument();
+    expect(screen.queryByTestId('kp-card-kp-basic-1')).toBeNull();
   });
 });

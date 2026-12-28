@@ -14,17 +14,26 @@ import type {
 import type { ContentSnapshot } from '../../lib/content';
 import { shortDayLabel } from './format';
 
-/** 5 个学科分区的中文名（04 §1.2）。 */
+/** 7 个学科分区的中文名（08 §2：新增审计、财务成本管理）。 */
 export const SUBJECT_LABELS: Record<SubjectId, string> = {
   accounting: '会计学',
+  audit: '审计',
+  fm: '财务成本管理',
   tax: '税法',
   law: '经济法',
   'strategy-risk': '战略与风控',
   comprehensive: '综合素质',
 };
 
-/** 有题的四个学科（综合素质按 04 §1.2 不产出题目），固定顺序。 */
-export const QUESTION_SUBJECT_ORDER: SubjectId[] = ['accounting', 'tax', 'law', 'strategy-risk'];
+/** 有题的六个专业学科（综合素质按 04 §1.2 不产出题目），固定顺序。 */
+export const QUESTION_SUBJECT_ORDER: SubjectId[] = [
+  'accounting',
+  'audit',
+  'fm',
+  'tax',
+  'law',
+  'strategy-risk',
+];
 
 /** I-11：只有 published 且置信度 ≥ 0.65 的题才可入自动题库（此处作为「可练题」分母）。 */
 export function isEligibleQuestion(question: QuestionDTO): boolean {

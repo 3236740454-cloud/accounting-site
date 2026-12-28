@@ -1,5 +1,7 @@
 import { useEffect, useSyncExternalStore } from 'react';
 import type {
+  KbDoc,
+  KbIndex,
   KnowledgePointDTO,
   Manifest,
   QuestionDTO,
@@ -345,6 +347,279 @@ export async function loadContentSnapshot(
       source: null,
       isStale: false,
       error: errorText(err, '内容加载失败'),
+    };
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* v2：「专业」知识库加载（docs/08 §1.4 / §5.4）                         */
+/* ------------------------------------------------------------------ */
+
+export const KB_CACHE_PREFIX = 'accounting:kb:v1:';
+
+interface KbCacheRecord<T> {
+  revision: string;
+  savedAt: number;
+  data: T;
+}
+
+export interface KbLoadOptions {
+  /** 默认 CONTENT_BASE_URL（VITE_CONTENT_BASE_URL）。 */
+  baseUrl?: string;
+  /** 默认全局 fetch。 */
+  fetchImpl?: typeof fetch;
+  /** 默认 window.localStorage；传 null 可禁用缓存。 */
+  storage?: ContentStorage | null;
+  /** 已知的仓库 revision（例如 loadKbIndex 的返回值）；提供时不再单独拉 manifest.json。 */
+  revision?: string;
+}
+
+export interface KbLoadResult<T> {
+  data: T | null;
+  source: ContentSource | null;
+  isStale: boolean;
+  error: string | null;
+  /** 本次数据对应的仓库 revision（缓存回退时为缓存里的 revision）。 */
+  revision: string | null;
+}
+
+function kbCacheKey(baseUrl: string, part: string): string {
+  return `${KB_CACHE_PREFIX}${normalizeBaseUrl(baseUrl) || 'root'}:${part}`;
+}
+
+function isKbIndex(value: unknown): value is KbIndex {
+  const v = value as Partial<KbIndex> | null;
+  return (
+    !!v &&
+    typeof v === 'object' &&
+    typeof v.version === 'string' &&
+    Array.isArray(v.sources) &&
+    Array.isArray(v.docs)
+  );
+}
+
+function normalizeKbIndex(raw: KbIndex): KbIndex {
+  return {
+    version: raw.version || '0',
+    generatedAt: typeof raw.generatedAt === 'string' ? raw.generatedAt : '',
+    sources: raw.sources.filter((s) => s && typeof s.id === 'string'),
+    docs: raw.docs.filter((d) => d && typeof d.docId === 'string'),
+    changelog: Array.isArray(raw.changelog)
+      ? raw.changelog.filter((c) => c && typeof c.version === 'string' && typeof c.summary === 'string')
+      : [],
+  };
+}
+
+function isKbDoc(value: unknown): value is KbDoc {
+  const v = value as Partial<KbDoc> | null;
+  return (
+    !!v &&
+    typeof v === 'object' &&
+    typeof v.docId === 'string' &&
+    (typeof v.text === 'string' || Array.isArray(v.sections))
+  );
+}
+
+function normalizeKbDoc(raw: KbDoc): KbDoc {
+  const sections = Array.isArray(raw.sections)
+    ? raw.sections.map((s) => ({
+        anchor: String(s?.anchor ?? ''),
+        heading: String(s?.heading ?? ''),
+        text: String(s?.text ?? ''),
+      }))
+    : [];
+  return {
+    docId: raw.docId,
+    sourceId: typeof raw.sourceId === 'string' ? raw.sourceId : '',
+    title: typeof raw.title === 'string' ? raw.title : raw.docId,
+    url: typeof raw.url === 'string' ? raw.url : '',
+    fetchedAt: typeof raw.fetchedAt === 'string' ? raw.fetchedAt : '',
+    contentType: typeof raw.contentType === 'string' ? raw.contentType : '',
+    sha256: typeof raw.sha256 === 'string' ? raw.sha256 : '',
+    text: typeof raw.text === 'string' ? raw.text : '',
+    sections,
+  };
+}
+
+function readKbCache<T>(
+  storage: ContentStorage | null,
+  key: string,
+  guard: (value: unknown) => value is T,
+): KbCacheRecord<T> | null {
+  if (!storage) return null;
+  try {
+    const raw = storage.getItem(key);
+    if (!raw) return null;
+    const rec = JSON.parse(raw) as Partial<KbCacheRecord<unknown>> | null;
+    if (!rec || typeof rec.revision !== 'string' || !guard(rec.data)) return null;
+    return {
+      revision: rec.revision,
+      savedAt: typeof rec.savedAt === 'number' ? rec.savedAt : 0,
+      data: rec.data,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function writeKbCache<T>(
+  storage: ContentStorage | null,
+  key: string,
+  revision: string,
+  data: T,
+): void {
+  if (!storage) return;
+  try {
+    const rec: KbCacheRecord<T> = { revision, savedAt: Date.now(), data };
+    storage.setItem(key, JSON.stringify(rec));
+  } catch {
+    /* 配额不足等：忽略，内存数据仍可用 */
+  }
+}
+
+async function fetchManifestRevision(
+  fetchImpl: typeof fetch,
+  baseUrl: string,
+): Promise<string> {
+  const raw = await fetchJson<unknown>(fetchImpl, resolveContentUrl(baseUrl, 'manifest.json'));
+  if (!isManifest(raw)) throw new Error('manifest 格式无效');
+  return raw.revision;
+}
+
+/**
+ * 加载「专业」知识库索引 kb/index.json（docs/08 §5.4）：
+ * 1) 取 manifest.json 的 revision 比对本地缓存；
+ * 2) revision 未变 → 用缓存；变了或无缓存 → 拉 kb/index.json 并写缓存；
+ * 3) manifest/索引拉取失败 → 回退本地缓存（isStale=true）；无缓存 → data=null + error。
+ */
+export async function loadKbIndex(options: KbLoadOptions = {}): Promise<KbLoadResult<KbIndex>> {
+  const baseUrl = normalizeBaseUrl(options.baseUrl ?? CONTENT_BASE_URL);
+  const fetchImpl = options.fetchImpl ?? fetch;
+  const storage = options.storage === undefined ? defaultStorage() : options.storage;
+  const key = kbCacheKey(baseUrl, 'index');
+  const cached = readKbCache<KbIndex>(storage, key, isKbIndex);
+
+  let revision: string;
+  try {
+    revision = options.revision ?? (await fetchManifestRevision(fetchImpl, baseUrl));
+  } catch (err) {
+    if (cached) {
+      return {
+        data: cached.data,
+        source: 'cache-fallback',
+        isStale: true,
+        error: errorText(err, '内容仓库不可达，已回退本地缓存'),
+        revision: cached.revision,
+      };
+    }
+    return {
+      data: null,
+      source: null,
+      isStale: false,
+      error: errorText(err, '内容仓库不可达'),
+      revision: null,
+    };
+  }
+
+  if (cached && cached.revision === revision) {
+    return { data: cached.data, source: 'cache', isStale: false, error: null, revision };
+  }
+
+  try {
+    const raw = await fetchJson<unknown>(fetchImpl, resolveContentUrl(baseUrl, 'kb/index.json'));
+    if (!isKbIndex(raw)) throw new Error('kb/index.json 格式无效');
+    const data = normalizeKbIndex(raw);
+    writeKbCache(storage, key, revision, data);
+    return { data, source: 'network', isStale: false, error: null, revision };
+  } catch (err) {
+    if (cached) {
+      return {
+        data: cached.data,
+        source: 'cache-fallback',
+        isStale: true,
+        error: errorText(err, '知识库更新失败，已回退本地缓存'),
+        revision: cached.revision,
+      };
+    }
+    return {
+      data: null,
+      source: null,
+      isStale: false,
+      error: errorText(err, '知识库加载失败'),
+      revision: null,
+    };
+  }
+}
+
+/**
+ * 加载「专业」知识库原文文档 kb/docs/<docId>.json（docs/08 §5.4）：
+ * 缓存与 revision 失效策略同 loadKbIndex；传入 options.revision 可省去 manifest 请求。
+ */
+export async function loadKbDoc(
+  docId: string,
+  options: KbLoadOptions = {},
+): Promise<KbLoadResult<KbDoc>> {
+  const id = (docId ?? '').trim();
+  if (!id) {
+    return { data: null, source: null, isStale: false, error: '文档 ID 为空', revision: null };
+  }
+  const baseUrl = normalizeBaseUrl(options.baseUrl ?? CONTENT_BASE_URL);
+  const fetchImpl = options.fetchImpl ?? fetch;
+  const storage = options.storage === undefined ? defaultStorage() : options.storage;
+  const key = kbCacheKey(baseUrl, `doc:${id}`);
+  const cached = readKbCache<KbDoc>(storage, key, isKbDoc);
+
+  let revision: string;
+  try {
+    revision = options.revision ?? (await fetchManifestRevision(fetchImpl, baseUrl));
+  } catch (err) {
+    if (cached) {
+      return {
+        data: cached.data,
+        source: 'cache-fallback',
+        isStale: true,
+        error: errorText(err, '内容仓库不可达，已回退本地缓存'),
+        revision: cached.revision,
+      };
+    }
+    return {
+      data: null,
+      source: null,
+      isStale: false,
+      error: errorText(err, '内容仓库不可达'),
+      revision: null,
+    };
+  }
+
+  if (cached && cached.revision === revision) {
+    return { data: cached.data, source: 'cache', isStale: false, error: null, revision };
+  }
+
+  try {
+    const raw = await fetchJson<unknown>(
+      fetchImpl,
+      resolveContentUrl(baseUrl, `kb/docs/${encodeURIComponent(id)}.json`),
+    );
+    if (!isKbDoc(raw)) throw new Error('文档格式无效');
+    const data = normalizeKbDoc({ ...raw, docId: raw.docId || id });
+    writeKbCache(storage, key, revision, data);
+    return { data, source: 'network', isStale: false, error: null, revision };
+  } catch (err) {
+    if (cached) {
+      return {
+        data: cached.data,
+        source: 'cache-fallback',
+        isStale: true,
+        error: errorText(err, '文档更新失败，已回退本地缓存'),
+        revision: cached.revision,
+      };
+    }
+    return {
+      data: null,
+      source: null,
+      isStale: false,
+      error: errorText(err, '文档加载失败'),
+      revision: null,
     };
   }
 }

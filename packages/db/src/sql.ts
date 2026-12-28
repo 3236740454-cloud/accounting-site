@@ -331,4 +331,39 @@ DELETE FROM pins WHERE id = $1::uuid AND user_id = $2::uuid RETURNING id`,
 INSERT INTO feed_events (user_id, question_id, queue_item_id, event_type, dwell_ms, day_key, created_at)
 VALUES ($1::uuid, $2, $3::uuid, $4, $5::int, $6::date, $7::timestamptz)
 RETURNING id`,
+
+  /* ---------------- insights / forget_events（第二轮 08 §4） ---------------- */
+  insightsStateUpdate: `/* insights.state_update */
+UPDATE question_state
+SET stability = $3::real, next_due_at = $4::timestamptz, lapses = $5::int, updated_at = $6::timestamptz
+WHERE user_id = $1::uuid AND question_id = $2 AND state > 0
+RETURNING question_id, stability, next_due_at, lapses`,
+  insightsStateRestore: `/* insights.state_restore */
+UPDATE question_state
+SET stability = $3::real, next_due_at = $4::timestamptz, lapses = $5::int, updated_at = $6::timestamptz
+WHERE user_id = $1::uuid AND question_id = $2
+RETURNING question_id, stability, next_due_at, lapses`,
+  insightsForgetInsert: `/* insights.forget_insert */
+INSERT INTO forget_events (user_id, kp_id, kind, created_at, adjustments)
+VALUES ($1::uuid, $2, $3, $4::timestamptz, $5::jsonb)
+RETURNING id, created_at`,
+  insightsForgetGet: `/* insights.forget_get */
+SELECT * FROM forget_events WHERE id = $1::uuid AND user_id = $2::uuid LIMIT 1`,
+  insightsForgetRevoke: `/* insights.forget_revoke */
+UPDATE forget_events SET revoked_at = $3::timestamptz
+WHERE id = $1::uuid AND user_id = $2::uuid AND revoked_at IS NULL
+RETURNING id, kp_id, adjustments`,
+  insightsForgetActive: `/* insights.forget_active */
+SELECT * FROM forget_events WHERE user_id = $1::uuid AND revoked_at IS NULL ORDER BY created_at ASC, id ASC`,
+
+  /* ---------------- feynman_notes（第二轮 08 §4） ---------------- */
+  feynmanNoteInsert: `/* feynman.note_insert */
+INSERT INTO feynman_notes (user_id, kp_id, text, score, review, created_at)
+VALUES ($1::uuid, $2, $3, $4::int, $5::jsonb, $6::timestamptz)
+RETURNING id, created_at`,
+  feynmanNoteList: `/* feynman.note_list */
+SELECT * FROM feynman_notes
+WHERE user_id = $1::uuid AND ($2::text IS NULL OR kp_id = $2)
+ORDER BY created_at DESC, id DESC
+LIMIT $3::int`,
 } as const;

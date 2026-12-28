@@ -3,14 +3,13 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import {
   INDEX_NAMES,
+  MIGRATION_FILES,
   MIGRATION_STATEMENTS,
   TABLE_NAMES,
   applyMigrations,
 } from '@accounting/db';
 
-const SQL_FILE = fileURLToPath(
-  new URL('../../../packages/db/migrations/0001_init.sql', import.meta.url),
-);
+const migrationsDir = new URL('../../../packages/db/migrations/', import.meta.url);
 
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
 
@@ -48,14 +47,14 @@ function createDdlSimulator() {
   };
 }
 
-describe('迁移 0001_init.sql（02 §1 的 11 张表）', () => {
-  it('包含且仅包含 11 张表的 CREATE TABLE IF NOT EXISTS', () => {
+describe('迁移 0001_init.sql + 0002_insights.sql（02 §1 的 11 张表 + 08 §4 的 2 张表）', () => {
+  it('包含且仅包含 13 张表的 CREATE TABLE IF NOT EXISTS', () => {
     const created = MIGRATION_STATEMENTS.map((s) => /^CREATE TABLE IF NOT EXISTS (\w+)/.exec(s.trim())?.[1]).filter(
       Boolean,
     );
     expect(created.sort()).toEqual([...TABLE_NAMES].sort());
-    expect(TABLE_NAMES.length).toBe(11);
-    expect(new Set(TABLE_NAMES).size).toBe(11);
+    expect(TABLE_NAMES.length).toBe(13);
+    expect(new Set(TABLE_NAMES).size).toBe(13);
   });
 
   it('每条 DDL 都带 IF NOT EXISTS（可重复执行），重复 applyMigrations 两次不报错且对象数稳定', async () => {
@@ -70,7 +69,7 @@ describe('迁移 0001_init.sql（02 §1 的 11 张表）', () => {
     await expect(applyMigrations(sim)).resolves.toBeUndefined();
     expect(sim.tables).toEqual(tablesAfterFirst);
     expect(sim.indexes).toEqual(indexesAfterFirst);
-    // 第二次执行后 Postgres 会 NOTICE 跳过，对象集合仍恰好是 11 表 + 13 个索引。
+    // 第二次执行后 Postgres 会 NOTICE 跳过，对象集合仍恰好是 13 表 + 15 个索引。
     expect([...sim.tables].sort()).toEqual([...TABLE_NAMES].sort());
     expect([...sim.indexes].sort()).toEqual([...INDEX_NAMES].sort());
     expect(sim.executed.length).toBe(MIGRATION_STATEMENTS.length * 2);
@@ -103,20 +102,36 @@ describe('迁移 0001_init.sql（02 §1 的 11 张表）', () => {
     expect(tableStmt('question_state')).toContain('primary key (user_id, question_id)');
     // feed_events 事件类型枚举
     expect(all).toContain("check (event_type in ('impression','dwell','submit','skip','wave_end'))");
-    // 每个业务表都有 user_id 外键级联
-    expect((all.match(/references users\(id\) on delete cascade/g) ?? []).length).toBe(10);
+    // 每个业务表都有 user_id 外键级联（13 表里除 users 外 12 张）
+    expect((all.match(/references users\(id\) on delete cascade/g) ?? []).length).toBe(12);
   });
 
-  it('migrations/0001_init.sql 与 src/migrations.ts 的语句逐条一致', () => {
-    const raw = readFileSync(SQL_FILE, 'utf8');
-    const withoutComments = raw
-      .split(/\r?\n/)
-      .filter((line) => !line.trim().startsWith('--'))
-      .join('\n');
-    const fromFile = withoutComments
-      .split(';')
-      .map((s) => s.trim())
-      .filter(Boolean);
-    expect(fromFile.map(norm)).toEqual(MIGRATION_STATEMENTS.map(norm));
+  it('第二轮 0002 约束：forget_events.kind 枚举 / adjustments 默认空数组 / feynman_notes.review 可空', () => {
+    const all = MIGRATION_STATEMENTS.map(norm).join('\n');
+    expect(all).toContain("check (kind in ('forgot','fuzzy'))");
+    expect(all).toContain("adjustments jsonb not null default '[]'::jsonb");
+    expect(all).toContain('revoked_at timestamptz');
+    const feynman = MIGRATION_STATEMENTS.find((x) => x.startsWith('CREATE TABLE IF NOT EXISTS feynman_notes (')) ?? '';
+    expect(feynman).toContain('score      int,');
+    expect(feynman).toContain('review     jsonb,');
+    expect(all).toContain('CREATE INDEX IF NOT EXISTS forget_events_user_kp_idx ON forget_events (user_id, kp_id, created_at desc)');
+    expect(all).toContain('CREATE INDEX IF NOT EXISTS feynman_notes_user_kp_idx ON feynman_notes (user_id, kp_id, created_at desc)');
+  });
+
+  it('migrations/*.sql 与 src/migrations.ts 的语句逐文件逐条一致', () => {
+    expect(MIGRATION_FILES.map((f) => f.file)).toEqual(['0001_init.sql', '0002_insights.sql']);
+    for (const { file, statements } of MIGRATION_FILES) {
+      const raw = readFileSync(fileURLToPath(new URL(file, migrationsDir)), 'utf8');
+      const withoutComments = raw
+        .split(/\r?\n/)
+        .filter((line) => !line.trim().startsWith('--'))
+        .join('\n');
+      const fromFile = withoutComments
+        .split(';')
+        .map((s) => s.trim())
+        .filter(Boolean);
+      expect(fromFile.map(norm)).toEqual(statements.map(norm));
+    }
+    expect(MIGRATION_FILES.flatMap((f) => f.statements).map(norm)).toEqual(MIGRATION_STATEMENTS.map(norm));
   });
 });

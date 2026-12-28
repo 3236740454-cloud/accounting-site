@@ -5,6 +5,15 @@ import { IsoDateTimeSchema, SubjectIdSchema } from './common';
 export const ContentStatusSchema = z.enum(['published', 'review', 'draft']);
 export type ContentStatus = z.infer<typeof ContentStatusSchema>;
 
+/**
+ * 内容轨道（会计学专属，南哥 2026-12-28 m01774）：
+ * - cpa：CPA 会计（默认；旧内容无 track 字段一律视为 cpa）；
+ * - basic：高校教材《基础会计学》。
+ * 章节 / 知识点 / 题目均可带 track；缺省 = 'cpa'。
+ */
+export const ContentTrackSchema = z.enum(['cpa', 'basic']);
+export type ContentTrack = z.infer<typeof ContentTrackSchema>;
+
 export const ConfidenceLevelSchema = z.enum(['verified', 'review', 'draft']);
 export type ConfidenceLevel = z.infer<typeof ConfidenceLevelSchema>;
 
@@ -53,9 +62,55 @@ export const ContentBlockSchema = z.discriminatedUnion('kind', [
 ]);
 export type ContentBlock = z.infer<typeof ContentBlockSchema>;
 
+/** v2：KP 考点变种（考法 + 典型设问 + 易错陷阱 + 频次）。 */
+export const ExamVariantKindSchema = z.enum(['concept', 'calc', 'entry', 'judgment', 'case', 'other']);
+export type ExamVariantKind = z.infer<typeof ExamVariantKindSchema>;
+export const ExamFrequencySchema = z.enum(['high', 'mid', 'low']);
+export type ExamFrequency = z.infer<typeof ExamFrequencySchema>;
+export const ExamVariantSchema = z.object({
+  id: z.string().min(1),
+  title: z.string().min(1),
+  kind: ExamVariantKindSchema,
+  prompt: z.string().optional(),
+  traps: z.string().optional(),
+  difficulty: z.number().int().min(1).max(5).optional(),
+  frequency: ExamFrequencySchema.optional(),
+});
+export type ExamVariant = z.infer<typeof ExamVariantSchema>;
+
+/** v2：现实例子 / 实务场景。 */
+export const KpExampleSchema = z.object({
+  title: z.string().min(1),
+  text: z.string().min(1),
+  sourceId: z.string().optional(),
+});
+export type KpExample = z.infer<typeof KpExampleSchema>;
+
+/** v2：KP 关联（target 为另一个 KP 的 id）。 */
+export const KpRelationTypeSchema = z.enum(['prereq', 'next', 'contrast', 'confuse', 'apply']);
+export type KpRelationType = z.infer<typeof KpRelationTypeSchema>;
+export const KpRelationSchema = z.object({
+  type: KpRelationTypeSchema,
+  target: z.string().min(1),
+  note: z.string().optional(),
+});
+export type KpRelation = z.infer<typeof KpRelationSchema>;
+
+/** v2：原文摘录（与「专业」知识库 docs 对应）。 */
+export const KpQuoteSchema = z.object({
+  sourceId: z.string().min(1),
+  locator: z.string().min(1),
+  text: z.string().min(1),
+});
+export type KpQuote = z.infer<typeof KpQuoteSchema>;
+
 export const KnowledgePointSchema = z.object({
   id: z.string().min(1),
   subject: SubjectIdSchema,
+  /** 轨道；缺省 = 'cpa'。 */
+  track: ContentTrackSchema.optional(),
+  /** 基础会计学 KP 对应的 CPA 会计 KP id（综合全集去重：保留 CPA 说法）。 */
+  canonicalId: z.string().min(1).nullable().optional(),
   title: z.string().min(1),
   chapterId: z.string().min(1),
   parentId: z.string().nullable(),
@@ -68,6 +123,13 @@ export const KnowledgePointSchema = z.object({
   confidence: ConfidenceDTOSchema,
   status: ContentStatusSchema,
   updatedAt: IsoDateTimeSchema,
+  // —— v2 新增（均可缺省，旧内容不破；docs/08 §1.2）——
+  aliases: z.array(z.string()).default([]),
+  sectionId: z.string().nullable().default(null),
+  examVariants: z.array(ExamVariantSchema).default([]),
+  examples: z.array(KpExampleSchema).default([]),
+  relations: z.array(KpRelationSchema).default([]),
+  quotes: z.array(KpQuoteSchema).default([]),
 });
 export type KnowledgePointDTO = z.infer<typeof KnowledgePointSchema>;
 /** 02 §2 命名别名。 */
@@ -85,6 +147,8 @@ export type QuestionOption = z.infer<typeof QuestionOptionSchema>;
 export const QuestionSchema = z.object({
   id: z.string().min(1),
   subject: SubjectIdSchema,
+  /** 轨道；缺省 = 'cpa'。 */
+  track: ContentTrackSchema.optional(),
   kpIds: z.array(z.string().min(1)).min(1),
   type: QuestionTypeSchema,
   stem: z.string().min(1),
@@ -123,6 +187,10 @@ export const ChapterSchema = z.object({
   title: z.string().min(1),
   order: z.number().int(),
   kpIds: z.array(z.string().min(1)),
+  /** 轨道；缺省 = 'cpa'。 */
+  track: ContentTrackSchema.optional(),
+  /** 综合全集合并：该基础会计学章节并入的 CPA 章节 id（展示 CPA 章标题与 KP，本轨非重复 KP 追加其后）。 */
+  mergeInto: z.string().min(1).nullable().optional(),
 });
 export type Chapter = z.infer<typeof ChapterSchema>;
 

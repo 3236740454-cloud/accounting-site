@@ -1,6 +1,8 @@
 import type { QueueCandidate } from '@accounting/core';
 import { createMemoryExecutor, type MemoryExecutor, type SqlExecutor } from '@accounting/db';
 import { createApp } from '../src/app';
+import { emptyDirectory, type ContentDirectory, type ContentDirectoryProvider } from '../src/directory';
+import type { AppBindings } from '../src/types';
 import type { LoginRateLimiter } from '../src/security';
 
 /** 固定测试时钟：2026-12-28 12:00 Asia/Shanghai（= 04:00Z）。 */
@@ -14,6 +16,14 @@ export interface HarnessOptions {
   limiter?: LoginRateLimiter;
   /** 用包装器包住内存执行器（如模拟并发 ON CONFLICT 冲突）；默认直接使用内存执行器。 */
   wrapDb?: (inner: MemoryExecutor) => SqlExecutor;
+  /** v2 内容目录：静态目录对象或 provider；缺省为空目录（不发任何网络请求）。 */
+  directory?: ContentDirectory | ContentDirectoryProvider;
+  contentBaseUrl?: string;
+  /** 静态环境（createApp 的 env 选项；模拟 Workers 的 c.env 兜底）。 */
+  env?: AppBindings;
+  /** LLM 请求的 fetch mock。 */
+  llmFetch?: typeof fetch;
+  llmTimeoutMs?: number;
 }
 
 export interface RequestOptions {
@@ -69,6 +79,11 @@ export function createHarness(options: HarnessOptions = {}): Harness {
   const initialNow = options.now ?? TEST_NOW;
   const clock = { now: initialNow instanceof Date ? new Date(initialNow.getTime()) : new Date(initialNow) };
   const candidates: QueueCandidate[] = options.candidates ?? [];
+  const directoryOption = options.directory;
+  const directoryProvider: ContentDirectoryProvider =
+    typeof directoryOption === 'function'
+      ? directoryOption
+      : async () => directoryOption ?? emptyDirectory();
   const app = createApp({
     db: executor,
     now: () => clock.now,
@@ -76,6 +91,11 @@ export function createHarness(options: HarnessOptions = {}): Harness {
     candidates: async () => candidates,
     iterations: options.iterations ?? 1000,
     limiter: options.limiter,
+    directory: directoryProvider,
+    contentBaseUrl: options.contentBaseUrl ?? 'https://content.test',
+    env: options.env,
+    llmFetch: options.llmFetch,
+    llmTimeoutMs: options.llmTimeoutMs,
   });
 
   let emailSeq = 0;
@@ -176,3 +196,26 @@ export const SAMPLE_CANDIDATES: QueueCandidate[] = [
   { questionId: 'q.acc.002', subject: 'accounting', difficulty: 0.5, examWeight: 0.7, kpIds: ['kp.acc.2'] },
   { questionId: 'q.acc.003', subject: 'accounting', difficulty: 0.7, examWeight: 0.5, kpIds: ['kp.acc.3'] },
 ];
+
+/** 测试用内容目录：3 个 KP + 4 道题（q.acc.004 也挂在 kp.acc.1 下，用来验证 questionCount）。 */
+export function createTestDirectory(): ContentDirectory {
+  return {
+    kps: new Map([
+      ['kp.acc.1', { kpId: 'kp.acc.1', title: '会计基本假设', subject: 'accounting' }],
+      ['kp.acc.2', { kpId: 'kp.acc.2', title: '借贷记账法', subject: 'accounting' }],
+      ['kp.acc.3', { kpId: 'kp.acc.3', title: '存货确认与计量', subject: 'accounting' }],
+    ]),
+    questionKps: new Map([
+      ['q.acc.001', ['kp.acc.1']],
+      ['q.acc.002', ['kp.acc.2']],
+      ['q.acc.003', ['kp.acc.3']],
+      ['q.acc.004', ['kp.acc.1']],
+    ]),
+    questionSubjects: new Map([
+      ['q.acc.001', 'accounting'],
+      ['q.acc.002', 'accounting'],
+      ['q.acc.003', 'accounting'],
+      ['q.acc.004', 'accounting'],
+    ]),
+  };
+}

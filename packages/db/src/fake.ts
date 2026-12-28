@@ -24,6 +24,8 @@ interface MemoryState {
   pins: Array<Record<string, unknown>>;
   feed_events: Array<Record<string, unknown>>;
   user_systems: Array<Record<string, unknown>>;
+  forget_events: Array<Record<string, unknown>>;
+  feynman_notes: Array<Record<string, unknown>>;
   tables: Set<string>;
   indexes: Set<string>;
 }
@@ -63,6 +65,8 @@ function emptyState(): MemoryState {
     pins: [],
     feed_events: [],
     user_systems: [],
+    forget_events: [],
+    feynman_notes: [],
     tables: new Set<string>(),
     indexes: new Set<string>(),
   };
@@ -695,6 +699,112 @@ export function createMemoryExecutor(): MemoryExecutor {
         state.feed_events.push(row);
         return [{ id: row.id }];
       }
+
+      /* ---------------------- insights / forget events ------------------- */
+      case 'insights.state_update': {
+        // [user_id, question_id, stability, next_due_at, lapses, updated_at]；仅 state > 0 的行。
+        const row = state.question_state.find(
+          (x) => x.user_id === p[0] && x.question_id === p[1] && Number(x.state) > 0,
+        );
+        if (!row) return [];
+        row.stability = p[2];
+        row.next_due_at = p[3] ?? null;
+        row.lapses = p[4];
+        row.updated_at = p[5];
+        return [
+          {
+            question_id: row.question_id,
+            stability: row.stability,
+            next_due_at: row.next_due_at,
+            lapses: row.lapses,
+          },
+        ];
+      }
+      case 'insights.state_restore': {
+        const row = state.question_state.find((x) => x.user_id === p[0] && x.question_id === p[1]);
+        if (!row) return [];
+        row.stability = p[2];
+        row.next_due_at = p[3] ?? null;
+        row.lapses = p[4];
+        row.updated_at = p[5];
+        return [
+          {
+            question_id: row.question_id,
+            stability: row.stability,
+            next_due_at: row.next_due_at,
+            lapses: row.lapses,
+          },
+        ];
+      }
+      case 'insights.forget_insert': {
+        // [user_id, kp_id, kind, created_at, adjustments(jsonb)]
+        const row = {
+          id: uuid(),
+          user_id: p[0],
+          kp_id: p[1],
+          kind: p[2],
+          created_at: p[3],
+          adjustments: clone(asJson(p[4]) ?? []),
+          revoked_at: null,
+        };
+        state.forget_events.push(row);
+        return [{ id: row.id, created_at: row.created_at }];
+      }
+      case 'insights.forget_get':
+        return state.forget_events
+          .filter((x) => x.id === p[0] && x.user_id === p[1])
+          .slice(0, 1)
+          .map(clone);
+      case 'insights.forget_revoke': {
+        const row = state.forget_events.find(
+          (x) =>
+            x.id === p[0] &&
+            x.user_id === p[1] &&
+            (x.revoked_at === null || x.revoked_at === undefined),
+        );
+        if (!row) return [];
+        row.revoked_at = p[2];
+        return [{ id: row.id, kp_id: row.kp_id, adjustments: clone(row.adjustments) }];
+      }
+      case 'insights.forget_active':
+        return state.forget_events
+          .filter(
+            (x) =>
+              x.user_id === p[0] && (x.revoked_at === null || x.revoked_at === undefined),
+          )
+          .sort(cmpCreated)
+          .map(clone);
+
+      /* --------------------------- feynman notes ------------------------- */
+      case 'feynman.note_insert': {
+        // [user_id, kp_id, text, score, review(jsonb|null), created_at]
+        const row = {
+          id: uuid(),
+          user_id: p[0],
+          kp_id: p[1],
+          text: p[2],
+          score: p[3] ?? null,
+          review: p[4] === null || p[4] === undefined ? null : clone(asJson(p[4])),
+          created_at: p[5],
+        };
+        state.feynman_notes.push(row);
+        return [{ id: row.id, created_at: row.created_at }];
+      }
+      case 'feynman.note_list':
+        return state.feynman_notes
+          .filter(
+            (x) =>
+              x.user_id === p[0] &&
+              (p[1] === null || p[1] === undefined || x.kp_id === p[1]),
+          )
+          .sort((a, b) => {
+            const ta = Date.parse(asString(a.created_at));
+            const tb = Date.parse(asString(b.created_at));
+            return tb - ta || asString(b.id).localeCompare(asString(a.id));
+          })
+          .slice(0, Number(p[2]))
+          .map(clone);
+
       default:
         throw new SqlError('UNSUPPORTED_SQL', `unsupported SQL tag in memory executor: ${tag}`);
     }

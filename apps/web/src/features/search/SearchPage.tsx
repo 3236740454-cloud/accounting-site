@@ -11,7 +11,8 @@ import { api } from '../../lib/api';
 import { useContent } from '../../lib/content';
 import { toast } from '../../stores/toast';
 import { describeApiError } from '../auth/errorText';
-import { highlightParts, searchContent, type HighlightPart } from './search';
+import { mergeSynonyms } from './cpaSynonyms';
+import { highlightParts, kpAliasHints, searchContent, type HighlightPart } from './search';
 import styles from './search.module.css';
 
 function Highlighted({ text, terms }: { text: string; terms: string[] }) {
@@ -64,14 +65,16 @@ export function SearchPage() {
     void api.logSearch(q).catch(() => undefined);
   }, [q, location.key, stateLogged]);
 
+  /* v2：内容仓库 synonyms 优先 + 内置 CPA 术语同义词补缺（docs/08 §5.5）。 */
+  const synonyms = useMemo(() => mergeSynonyms(snapshot?.synonyms), [snapshot?.synonyms]);
   const results = useMemo(
     () =>
       searchContent(
         snapshot ? { kps: snapshot.kps, questions: snapshot.questions } : null,
         q,
-        snapshot?.synonyms ?? null,
+        synonyms,
       ),
-    [snapshot, q],
+    [snapshot, q, synonyms],
   );
 
   const subjectTitles = useMemo(() => subjectTitleMap(snapshot?.subjects), [snapshot]);
@@ -220,36 +223,46 @@ export function SearchPage() {
               <EmptyState compact title="没有匹配的知识点" icon="book" />
             ) : (
               <ul className={styles.list}>
-                {results.kps.map(({ kp }: { kp: KnowledgePointDTO }) => (
+                {results.kps.map(({ kp }: { kp: KnowledgePointDTO }) => {
+                  const aliasHints = kpAliasHints(kp, results.terms);
+                  return (
                   <li key={kp.id}>
-                    <Link
-                      to={`/subjects/${encodeURIComponent(kp.subject)}?kp=${encodeURIComponent(kp.id)}#chapter-${encodeURIComponent(kp.chapterId)}`}
-                      className={`${styles.card} ${styles.cardLink}`}
-                      data-testid="search-kp-item"
-                    >
-                      <h3 className={styles.title}>
-                        <Highlighted text={kp.title} terms={results.terms} />
-                      </h3>
-                      <span className={styles.subjectTag}>
-                        {subjectTitles[kp.subject] ?? kp.subject}
-                      </span>
-                      {kp.summary ? (
-                        <p className={styles.summary}>
-                          <Highlighted text={kp.summary} terms={results.terms} />
-                        </p>
-                      ) : null}
-                      {kp.tags.length > 0 ? (
-                        <span className={styles.tags}>
-                          {kp.tags.slice(0, 4).map((t) => (
-                            <Tag key={t} tone="neutral">
-                              <Highlighted text={t} terms={results.terms} />
-                            </Tag>
-                          ))}
+                      <Link
+                        to={`/subjects/${encodeURIComponent(kp.subject)}?${
+                          kp.subject === 'accounting' && kp.track === 'basic' ? 'view=basic&' : ''
+                        }kp=${encodeURIComponent(kp.id)}#chapter-${encodeURIComponent(kp.chapterId)}`}
+                        className={`${styles.card} ${styles.cardLink}`}
+                        data-testid="search-kp-item"
+                      >
+                        <h3 className={styles.title}>
+                          <Highlighted text={kp.title} terms={results.terms} />
+                        </h3>
+                        <span className={styles.subjectTag}>
+                          {subjectTitles[kp.subject] ?? kp.subject}
                         </span>
-                      ) : null}
-                    </Link>
-                  </li>
-                ))}
+                        {aliasHints.length > 0 ? (
+                          <span className={styles.aliasHint} data-testid="search-kp-alias">
+                            别名：<Highlighted text={aliasHints.join('、')} terms={results.terms} />
+                          </span>
+                        ) : null}
+                        {kp.summary ? (
+                          <p className={styles.summary}>
+                            <Highlighted text={kp.summary} terms={results.terms} />
+                          </p>
+                        ) : null}
+                        {kp.tags.length > 0 ? (
+                          <span className={styles.tags}>
+                            {kp.tags.slice(0, 4).map((t) => (
+                              <Tag key={t} tone="neutral">
+                                <Highlighted text={t} terms={results.terms} />
+                              </Tag>
+                            ))}
+                          </span>
+                        ) : null}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             )}
           </section>

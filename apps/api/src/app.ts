@@ -2,11 +2,15 @@ import { Hono } from 'hono';
 import type { QueueCandidate } from '@accounting/core';
 import type { SqlExecutor } from '@accounting/db';
 import { authMiddleware, isPublicApiPath } from './auth';
+import { createContentDirectoryProvider, type ContentDirectoryProvider } from './directory';
 import type { AppDeps } from './deps';
-import type { AppEnv } from './types';
+import { DEFAULT_LLM_TIMEOUT_MS } from './llm';
+import type { AppBindings, AppEnv } from './types';
 import { HttpError, errorResponse } from './errors';
 import { authRoutes, meRoutes } from './routes/auth';
 import { internalRoutes } from './routes/internal';
+import { feynmanRoutes } from './routes/feynman';
+import { insightsRoutes } from './routes/insights';
 import { pinsRoutes } from './routes/pins';
 import { queueRoutes } from './routes/queue';
 import { reviewRoutes } from './routes/review';
@@ -26,8 +30,15 @@ import {
  * - secret：CRON_SECRET；空串表示未配置（cron 端点一律 401）；
  * - candidates：自动推流候选 provider，默认空候选（ensure 仍可跑，仅无新题）；
  * - iterations：PBKDF2 迭代次数，默认 100000（测试可调低以加速）；
- * - limiter：登录失败限速器，默认 10 次 / 15 分钟 / IP → 429 RATE_LIMITED。
+ * - limiter：登录失败限速器，默认 10 次 / 15 分钟 / IP → 429 RATE_LIMITED；
+ * - directory：内容目录 provider（v2 复盘/遗忘曲线用），默认按 contentBaseUrl 抓内容仓库；
+ * - contentBaseUrl：内容仓库基址，默认内容站定稿地址；
+ * - env：静态环境（Workers 下请求 c.env 的同名键优先）；FEYNMAN_LLM_* / CONTENT_BASE_URL；
+ * - llmFetch：LLM 请求的 fetch（测试 mock），默认全局 fetch；
+ * - llmTimeoutMs：LLM 请求超时（毫秒），默认 30000。
  */
+export const DEFAULT_CONTENT_BASE_URL = 'https://accounting-site-content.pages.dev';
+
 export interface CreateAppOptions {
   db: SqlExecutor;
   now?: () => Date;
@@ -35,6 +46,11 @@ export interface CreateAppOptions {
   candidates?: () => Promise<QueueCandidate[]>;
   iterations?: number;
   limiter?: LoginRateLimiter;
+  directory?: ContentDirectoryProvider;
+  contentBaseUrl?: string;
+  env?: AppBindings;
+  llmFetch?: typeof fetch;
+  llmTimeoutMs?: number;
 }
 
 /** 把 CreateAppOptions 规整为 AppDeps（全部字段必填）。 */
@@ -48,6 +64,11 @@ export function buildAppDeps(options: CreateAppOptions): AppDeps {
     limiter:
       options.limiter ??
       createLoginRateLimiter({ maxFailures: 10, windowMs: 15 * 60 * 1000 }),
+    directory: options.directory ?? createContentDirectoryProvider(),
+    contentBaseUrl: options.contentBaseUrl ?? DEFAULT_CONTENT_BASE_URL,
+    env: options.env ?? {},
+    llmFetch: options.llmFetch,
+    llmTimeoutMs: options.llmTimeoutMs ?? DEFAULT_LLM_TIMEOUT_MS,
   };
 }
 
@@ -87,6 +108,8 @@ export function createApp(options: CreateAppOptions): Hono<AppEnv> {
   app.route('/api', statsRoutes(deps));
   app.route('/api', settingsRoutes(deps));
   app.route('/api', pinsRoutes(deps));
+  app.route('/api', insightsRoutes(deps));
+  app.route('/api', feynmanRoutes(deps));
   app.route('/api', internalRoutes(deps));
 
   app.notFound(() => errorResponse(404, 'NOT_FOUND', 'resource not found'));

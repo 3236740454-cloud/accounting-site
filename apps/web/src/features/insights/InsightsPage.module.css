@@ -1,0 +1,425 @@
+/* /insights 复盘页：只用 tokens.css 的语义变量，不写死颜色。 */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-bottom: var(--sp-6);
+  min-width: 0;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-tight);
+  color: var(--c-text);
+}
+
+.sectionHint {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+  color: var(--c-text-muted);
+}
+
+/* ---------------- 概览 ---------------- */
+
+.kpiSkeleton {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--sp-3);
+  margin: 0;
+}
+
+.kpi {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  min-width: 0;
+}
+
+.kpiLabel {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  letter-spacing: 0.02em;
+}
+
+.kpiValue {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: var(--lh-tight);
+  font-variant-numeric: tabular-nums;
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+}
+
+.todayLine {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}
+
+.todayLine strong {
+  color: var(--c-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: start;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+  padding: var(--sp-4);
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: var(--fs-md);
+  line-height: var(--lh-tight);
+  color: var(--c-text);
+}
+
+.recentList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.recentItem {
+  min-width: 0;
+}
+
+.recentButton {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--sp-2);
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  color: var(--c-text);
+  cursor: pointer;
+  font: inherit;
+}
+
+.recentButton:hover {
+  background: var(--c-surface-2);
+}
+
+.recentButton:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: -2px;
+}
+
+.recentTitle {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.recentMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+}
+
+.recentR {
+  font-variant-numeric: tabular-nums;
+  color: var(--c-text);
+}
+
+/* ---------------- 柱状图 ---------------- */
+
+.barsFigure {
+  margin: 0;
+  min-width: 0;
+}
+
+.barsSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.axis {
+  stroke: var(--c-border);
+  stroke-width: 1;
+}
+
+.tick {
+  fill: var(--c-text-muted);
+  font-size: 10px;
+  font-family: var(--font-body);
+}
+
+.bar {
+  fill: var(--c-accent);
+}
+
+/* ---------------- 遗忘曲线 + KP 列表 ---------------- */
+
+.forgetGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: var(--sp-4);
+  align-items: start;
+}
+
+.kpList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.kpItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  min-width: 0;
+}
+
+.kpItem[data-selected='true'] {
+  border-color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 8%, var(--c-surface));
+}
+
+.kpMain {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-height: 44px;
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: var(--c-text);
+  font: inherit;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.kpMain:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+.kpTitle {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+}
+
+.kpMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.kpActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.marksList {
+  list-style: none;
+  margin: 0;
+  padding: var(--sp-2) 0 0;
+  border-top: 1px dashed var(--c-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.markRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  min-height: 36px;
+  min-width: 0;
+}
+
+.markText {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.curveCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  min-width: 0;
+  scroll-margin-top: calc(56px + var(--sp-4));
+}
+
+.curveHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.curveTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-tight);
+  color: var(--c-text);
+  overflow-wrap: anywhere;
+}
+
+.curveMeta {
+  margin: 0;
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.curveActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.graphCard {
+  padding: var(--sp-3);
+  min-width: 0;
+}
+
+/* ---------------- 通用链接按钮 ---------------- */
+
+.linkButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 var(--sp-3);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text);
+  text-decoration: none;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--r-md);
+  white-space: nowrap;
+}
+
+.linkButton:hover {
+  background: var(--c-surface-2);
+}
+
+.linkButton:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 900px) {
+  .overviewGrid,
+  .forgetGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .curveCard {
+    scroll-margin-top: var(--sp-4);
+  }
+}
+
+@media (max-width: 767px) {
+  .page {
+    gap: var(--sp-5);
+  }
+
+  .kpi {
+    padding: var(--sp-3);
+  }
+
+  .kpiSkeleton {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recentList {
+    max-height: none;
+  }
+
+  /* 触控目标 ≥44px（01 §7 / 05 §4）：链接按钮与主按钮同高 */
+  .linkButton {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 374px) {
+  .kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpiValue {
+    font-size: var(--fs-lg);
+  }
+}

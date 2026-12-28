@@ -4,10 +4,14 @@ import type {
   SynonymsFile,
 } from '@accounting/contracts';
 
-/** 字段权重：title > tags > summary/stem > explanation（05 §5 搜索）。 */
+/**
+ * 字段权重：title > tags > aliases > summary/stem > explanation（05 §5 搜索）。
+ * v2：aliases（KP 别名/俗称）权重低于 title、高于 summary（docs/08 §5.5）。
+ */
 export const FIELD_WEIGHTS = {
   title: 100,
   tags: 60,
+  aliases: 50,
   summaryOrStem: 30,
   explanation: 15,
 } as const;
@@ -106,20 +110,30 @@ export function expandTerms(primary: string[], synonyms?: SynonymsFile | null): 
   return { primary, synonyms: map, all };
 }
 
-function fieldStringsKp(kp: KnowledgePointDTO): { title: string; tags: string; summary: string; explanation: string } {
+export interface FieldStrings {
+  title: string;
+  tags: string;
+  aliases: string;
+  summary: string;
+  explanation: string;
+}
+
+function fieldStringsKp(kp: KnowledgePointDTO): FieldStrings {
   return {
     title: normalizeText(kp.title ?? ''),
     tags: normalizeText((kp.tags ?? []).join(' ')),
+    aliases: normalizeText((Array.isArray(kp.aliases) ? kp.aliases : []).join(' ')),
     summary: normalizeText(kp.summary ?? ''),
     explanation: normalizeText(blocksPlainText(kp.blocks)),
   };
 }
 
-function fieldStringsQuestion(q: QuestionDTO): { title: string; tags: string; summary: string; explanation: string } {
+function fieldStringsQuestion(q: QuestionDTO): FieldStrings {
   const optionText = (q.options ?? []).map((o) => o.text).join(' ');
   return {
     title: normalizeText(q.stem ?? ''),
     tags: normalizeText(`${q.type ?? ''} ${(q.kpIds ?? []).join(' ')}`),
+    aliases: '',
     summary: normalizeText(q.stem ?? ''),
     explanation: normalizeText(`${q.explanation ?? ''} ${optionText}`),
   };
@@ -147,7 +161,7 @@ export interface ScoredDoc {
 
 /** 对单个文档打分；不命中任何词条返回 null。 */
 export function scoreFields(
-  fields: { title: string; tags: string; summary: string; explanation: string },
+  fields: FieldStrings,
   expanded: ExpandedTerms,
   normalizedQuery: string,
 ): ScoredDoc | null {
@@ -165,6 +179,10 @@ export function scoreFields(
     }
     if (hitIn(fields.tags)) {
       score += FIELD_WEIGHTS.tags * factor;
+      matched = true;
+    }
+    if (hitIn(fields.aliases)) {
+      score += FIELD_WEIGHTS.aliases * factor;
       matched = true;
     }
     if (hitIn(fields.summary)) {
@@ -185,7 +203,7 @@ export function scoreFields(
 
 /**
  * 内存索引检索：对 kps/questions 全量打分，返回按分数降序（同分按 id 升序）的两组结果。
- * - 权重：title 100 > tags 60 > summary/stem 30 > explanation 15；
+ * - 权重：title 100 > tags 60 > aliases 50 > summary/stem 30 > explanation 15；
  * - 同义词权重 0.6，主词与同义词任一命中即纳入结果。
  */
 export function searchContent(
@@ -221,6 +239,24 @@ export function searchContent(
     terms: expanded.all,
     primaryTerms: primary,
   };
+}
+
+/**
+ * v2：命中别名提示（docs/08 §5.5）——返回 KP 中「命中检索词、但标题里没有」的别名，
+ * 用于在搜索结果卡片上说明为什么该 KP 被命中。最多 3 个。
+ */
+export function kpAliasHints(kp: Pick<KnowledgePointDTO, 'title'> & { aliases?: string[] }, terms: string[]): string[] {
+  const aliases = Array.isArray(kp.aliases) ? kp.aliases : [];
+  const title = normalizeText(kp.title ?? '');
+  const hints: string[] = [];
+  for (const alias of aliases) {
+    const na = normalizeText(alias ?? '');
+    if (!na) continue;
+    const hit = terms.some((t) => t.length > 0 && na.includes(t) && !title.includes(t));
+    if (hit && !hints.includes(alias)) hints.push(alias);
+    if (hints.length >= 3) break;
+  }
+  return hints;
 }
 
 export interface HighlightPart {

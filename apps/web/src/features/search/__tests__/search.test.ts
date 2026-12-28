@@ -5,10 +5,12 @@ import {
   blocksPlainText,
   expandTerms,
   highlightParts,
+  kpAliasHints,
   normalizeText,
   searchContent,
   tokenizeQuery,
 } from '../search';
+import { CPA_SYNONYMS, mergeSynonyms } from '../cpaSynonyms';
 
 function makeKp(partial: Partial<KnowledgePointDTO> & { id: string }): KnowledgePointDTO {
   return {
@@ -30,6 +32,12 @@ function makeKp(partial: Partial<KnowledgePointDTO> & { id: string }): Knowledge
     },
     status: 'published',
     updatedAt: '2026-12-01T00:00:00.000Z',
+    aliases: [],
+    sectionId: null,
+    examVariants: [],
+    examples: [],
+    relations: [],
+    quotes: [],
     ...partial,
   };
 }
@@ -264,3 +272,66 @@ describe('highlightParts', () => {
     expect(highlightParts('', ['x'])).toEqual([]);
   });
 });
+
+describe('v2：别名索引与 CPA 术语同义词（docs/08 §5.5）', () => {
+  it('aliases 权重低于 title、高于 summary（FIELD_WEIGHTS 固定）', () => {
+    expect(FIELD_WEIGHTS.title).toBeGreaterThan(FIELD_WEIGHTS.aliases);
+    expect(FIELD_WEIGHTS.aliases).toBeGreaterThan(FIELD_WEIGHTS.summaryOrStem);
+    expect(FIELD_WEIGHTS.aliases).toBeLessThanOrEqual(FIELD_WEIGHTS.tags);
+  });
+
+  it('命中 aliases 的文档得分高于仅命中 summary、低于命中 title 的文档', () => {
+    const byTitle = makeKp({ id: 'kp-title', title: '借贷记账法' });
+    const byAlias = makeKp({ id: 'kp-alias', title: '复式记账原理', aliases: ['借贷记账法', '借贷记账'] });
+    const bySummary = makeKp({ id: 'kp-summary', title: '会计基础', summary: '介绍借贷记账法的概念' });
+    const res = searchContent(
+      { kps: { 'kp-title': byTitle, 'kp-alias': byAlias, 'kp-summary': bySummary } },
+      '借贷记账法',
+    );
+    expect(res.kps.map((h) => h.kp.id)).toEqual(['kp-title', 'kp-alias', 'kp-summary']);
+    expect(res.kps[0].score).toBeGreaterThan(res.kps[1].score);
+    expect(res.kps[1].score).toBeGreaterThan(res.kps[2].score);
+  });
+
+  it('「借贷记账法」必命中：标题不含该词、只有别名含该词的 KP 也能被搜到', () => {
+    const kp = makeKp({ id: 'kp-jd', title: '复式记账原理', aliases: ['借贷记账法'] });
+    const res = searchContent({ kps: { 'kp-jd': kp } }, '借贷记账法');
+    expect(res.kps).toHaveLength(1);
+    expect(res.kps[0].kp.id).toBe('kp-jd');
+  });
+
+  it('CPA 内置同义词：销项税 → 增值税（同义词命中权重低于主词）', () => {
+    const syn = mergedWithBuiltin();
+    const byMain = makeKp({ id: 'kp-main', title: '增值税法律制度' });
+    const bySyn = makeKp({ id: 'kp-syn', title: '销项税的计算' });
+    const res = searchContent({ kps: { 'kp-main': byMain, 'kp-syn': bySyn } }, '销项税', syn);
+    expect(res.kps.map((h) => h.kp.id)).toEqual(['kp-syn', 'kp-main']);
+    expect(res.primaryTerms).toEqual(['销项税']);
+    expect(res.terms).toContain('增值税');
+  });
+
+  it('mergeSynonyms：内容仓库优先、内置补缺、同键合并去重', () => {
+    const content: SynonymsFile = { version: 1, map: { 增值税: ['销项税'], 存货: ['库存'] } };
+    const merged = mergeSynonyms(content);
+    expect(merged.map['增值税']).toEqual(['销项税', '进项税', 'VAT']);
+    expect(merged.map['存货']).toEqual(['库存']);
+    expect(merged.map['借贷记账法']).toEqual(CPA_SYNONYMS.map['借贷记账法']);
+    expect(merged.map['销项税']).toContain('销项税额');
+    expect(mergeSynonyms(null).map['净现值']).toEqual(['NPV']);
+    expect(expandTerms([normalizeText('NPV')], mergeSynonyms(null)).all).toContain('净现值');
+  });
+
+  it('kpAliasHints：只提示「命中但标题里没有」的别名，最多 3 个', () => {
+    const kp = { title: '会计基础', aliases: ['借贷记账法', '借贷记账', '复式记账法', '复式记账', '其他'] };
+    expect(kpAliasHints(kp, ['借贷记账法'])).toEqual(['借贷记账法']);
+    expect(kpAliasHints(kp, ['复式记账'])).toEqual(['复式记账法', '复式记账']);
+    expect(kpAliasHints(kp, ['其他', '复式', '借贷'])).toHaveLength(3);
+    expect(kpAliasHints({ title: '借贷记账法' }, ['借贷记账法'])).toEqual([]);
+    expect(kpAliasHints({ title: 'x' }, [])).toEqual([]);
+  });
+});
+
+/** 仅内置 CPA 同义词（无内容仓库 synonyms）时使用。 */
+function mergedWithBuiltin(): SynonymsFile {
+  return mergeSynonyms(null);
+}

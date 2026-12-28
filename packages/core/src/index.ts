@@ -6,3 +6,4 @@ export * from './queue/ensure';
 export * from './feed/rank';
 export * from './stats';
 export * from './confidence';
+export * from './kp-memory';

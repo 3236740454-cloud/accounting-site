@@ -11,9 +11,20 @@ import type {
   CardStateDTO,
   ContentBlock,
   ContentSourceRef,
+  FeynmanNote,
+  FeynmanNoteCreateRequest,
+  FeynmanNoteCreateResponse,
+  FeynmanNotesResponse,
+  FeynmanReviewRequest,
+  FeynmanReviewResponse,
+  ForgetMarkRequest,
+  ForgetMarkResponse,
+  ForgetRevertResponse,
   HeartbeatRequest,
   HeartbeatResponse,
   HealthResponse,
+  InsightsForgettingResponse,
+  InsightsOverviewResponse,
   KnowledgePointDTO,
   MeResponse,
   MistakesResponse,
@@ -96,6 +107,12 @@ function kp(partial: {
     confidence: CONFIDENCE,
     status: partial.status ?? 'published',
     updatedAt: '2026-12-01T00:00:00.000Z',
+    aliases: [],
+    sectionId: null,
+    examVariants: [],
+    examples: [],
+    relations: [],
+    quotes: [],
   };
 }
 
@@ -753,6 +770,7 @@ export function createDemoSeed(): MockSeed {
  */
 export function createMockApi(seed: MockSeed = createDemoSeed()): ApiClient {
   let pins: Pin[] = seed.pins.map((pin) => ({ ...pin }));
+  let notes: FeynmanNote[] = [];
   let seq = 0;
   const nextId = (prefix: string) => `${prefix}-${++seq}`;
 
@@ -823,6 +841,57 @@ export function createMockApi(seed: MockSeed = createDemoSeed()): ApiClient {
     },
     deletePin: async (id: string): Promise<void> => {
       pins = pins.filter((pin) => pin.id !== id);
+    },
+
+    /* v2：复盘 / 费曼（最小 mock，仅为类型对齐；综合素养页不使用这些方法） */
+    getInsightsOverview: async (_days = 30): Promise<InsightsOverviewResponse> => ({
+      dayKey: seed.todayQueue.dayKey,
+      streakDays: seed.statsToday.streakDays,
+      learnedKpCount: 0,
+      reviewedToday: seed.statsToday.answered,
+      daily: [],
+      recent: [],
+      dueForecast: [],
+    }),
+    getForgetting: async (_days = 30, _limit = 30): Promise<InsightsForgettingResponse> => ({
+      dayKey: seed.todayQueue.dayKey,
+      items: [],
+    }),
+    markForget: async (input: ForgetMarkRequest): Promise<ForgetMarkResponse> => ({
+      kpId: input.kpId,
+      stability: 1,
+      retrievability: input.kind === 'forgot' ? 0.2 : 0.5,
+      nextDueAt: null,
+      eventId: nextId('mock-forget'),
+      adjustedQuestions: 0,
+    }),
+    undoForget: async (_eventId: string): Promise<ForgetRevertResponse> => ({ ok: true }),
+
+    reviewFeynman: async (_input: FeynmanReviewRequest): Promise<FeynmanReviewResponse> => ({
+      score: 60,
+      verdict: 'partial',
+      strengths: ['（mock）已提交复述'],
+      gaps: [],
+      suggestions: ['（mock）接入真实评审模型后返回评分'],
+      model: 'mock',
+    }),
+    getFeynmanNotes: async (kpId?: string, limit = 20): Promise<FeynmanNotesResponse> => ({
+      items: notes
+        .filter((note) => (kpId ? note.kpId === kpId : true))
+        .slice(0, limit)
+        .map((note) => ({ ...note })),
+    }),
+    saveFeynmanNote: async (input: FeynmanNoteCreateRequest): Promise<FeynmanNoteCreateResponse> => {
+      const note: FeynmanNote = {
+        id: nextId('mock-feynman-note'),
+        kpId: input.kpId,
+        text: input.text,
+        score: input.score ?? null,
+        review: input.review ?? null,
+        createdAt: seed.todayQueue.serverNow,
+      };
+      notes = [...notes, note];
+      return { id: note.id };
     },
 
     health: async (): Promise<HealthResponse> => ({ ok: true, time: seed.todayQueue.serverNow }),
