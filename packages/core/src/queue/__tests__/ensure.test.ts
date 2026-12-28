@@ -583,6 +583,79 @@ describe('E7 幂等性：已插 / 已排的题进入排除集，重跑为空', (
   });
 });
 
+describe('E5 每日新题配额：floor(C*newRatio) 是当日总量（I-07 重复调用不追加新题）', () => {
+  const mk = (i: number) => cand(`n${String(i + 1).padStart(2, '0')}`);
+
+  it('首轮已入 pending 但未满 cap 时，重复调用不再追加新题', () => {
+    const candidates = Array.from({ length: 10 }, (_, i) => mk(i));
+    const base = input({ settings: settings({ dailyCap: 10, newRatio: 0.4 }), candidates });
+    const first = ensureQueue(base);
+    expect(first.toInsert.map((i) => i.questionId)).toEqual(['n01', 'n02', 'n03', 'n04']);
+
+    const appliedPending = first.toInsert.map((ins) =>
+      qi(`p-${ins.questionId}`, ins.questionId, ins.origin, NOW.toISOString()),
+    );
+    const second = ensureQueue({
+      ...base,
+      pending: appliedPending,
+      todayItems: appliedPending.map((item) => ({ ...item })),
+    });
+    expect(second.toInsert).toEqual([]);
+  });
+
+  it('今日已答（done）的新题仍占当日 new 配额；到期复习不受 new 配额影响', () => {
+    const doneNew = ['d1', 'd2', 'd3', 'd4'].map((id) =>
+      qi(`t-${id}`, id, 'new', EARLIER_TODAY, { status: 'done' }),
+    );
+    const res = ensureQueue(
+      input({
+        settings: settings({ dailyCap: 10, newRatio: 0.4 }),
+        todayItems: doneNew,
+        states: { 'q-due': st({ nextDueAt: EARLIER_TODAY }) },
+        candidates: [cand('q-due'), cand('n-fresh')],
+      }),
+    );
+    expect(res.toInsert).toEqual([{ questionId: 'q-due', origin: 'review', priority: 0 }]);
+  });
+
+  it('跳过 / 淘汰的新题不占当日 new 配额（可补位，仍受 cap 预算约束）', () => {
+    const res = ensureQueue(
+      input({
+        settings: settings({ dailyCap: 10, newRatio: 0.4 }),
+        todayItems: [
+          qi('t1', 'x1', 'new', EARLIER_TODAY, { status: 'skipped' }),
+          qi('t2', 'x2', 'new', EARLIER_TODAY, { status: 'evicted' }),
+        ],
+        candidates: [cand('n01'), cand('n02'), cand('n03'), cand('n04'), cand('n05')],
+      }),
+    );
+    expect(res.toInsert.map((i) => i.questionId)).toEqual(['n01', 'n02', 'n03', 'n04']);
+  });
+
+  it('due 先占 budget，再从剩余 new 配额里取：quota = floor(C*newRatio) − 今日未放弃的 new', () => {
+    const res = ensureQueue(
+      input({
+        settings: settings({ dailyCap: 10, newRatio: 0.4 }),
+        pending: [
+          qi('p1', 'n00', 'new', EARLIER_TODAY),
+          qi('p2', 'n000', 'new', EARLIER_TODAY),
+        ],
+        todayItems: [
+          qi('p1', 'n00', 'new', EARLIER_TODAY),
+          qi('p2', 'n000', 'new', EARLIER_TODAY),
+        ],
+        states: { 'q-due': st({ nextDueAt: EARLIER_TODAY }) },
+        candidates: [cand('q-due'), cand('n01'), cand('n02'), cand('n03'), cand('n04')],
+      }),
+    );
+    expect(res.toInsert).toEqual([
+      { questionId: 'q-due', origin: 'review', priority: 0 },
+      { questionId: 'n01', origin: 'new', priority: 0 },
+      { questionId: 'n02', origin: 'new', priority: 1 },
+    ]);
+  });
+});
+
 describe('03 §4 补充：跨日 carryover、淘汰后又到期、ensureDailyQueue 别名', () => {
   it('跨日 carryover 的昨日 pending 仍占预算且不计入今日已入队', () => {
     const res = ensureQueue(

@@ -76,7 +76,8 @@ function ascWithEps(a: number, b: number): number {
 
 /**
  * 03 §4 纯函数：给定当日状态，计算应插入与应淘汰的队列项。
- * I-06：同 (user, dayKey) 幂等；I-04：回忆模式开启时永不淘汰 pending。
+ * I-07：同 (user, dayKey) 重复调用不产生重复条目（new 还受每日配额约束，见 E5）；
+ * I-04：回忆模式开启时永不淘汰 pending。
  */
 export function ensureQueue(input: EnsureQueueInput): EnsureQueueOutput {
   const { settings, pending, todayItems, answeredTodayQuestionIds, states, candidates, now } = input;
@@ -139,11 +140,19 @@ export function ensureQueue(input: EnsureQueueInput): EnsureQueueOutput {
     if (d !== 0) return d;
     return cmpStr(a.questionId, b.questionId);
   });
+  // 每日新题配额：floor(C * newRatio) 是「今天一共能生成多少道新题」。
+  // todayItems 中仍是 pending 或已 done 的 new 条目占配额（跳过/淘汰的可以补位）。
+  // 没有这一步，重复调用 ensure 会一次次把新题补进来，直到 pending 顶满 cap，
+  // 与 newRatio=40% 的语义和 I-07「重复调用不产生重复条目」相悖。
+  const newGeneratedToday = todayItems.filter(
+    (item) => item.origin === 'new' && (item.status === 'pending' || item.status === 'done'),
+  ).length;
   // +EPSILON 防止 57.99999999999999 这类浮点误差被 floor 少算 1 个名额。
-  const newBudget = Math.min(
-    Math.floor(cap * settings.newRatio + EPSILON),
-    Math.max(0, budget - dueTake),
+  const newDailyQuota = Math.max(
+    0,
+    Math.floor(cap * settings.newRatio + EPSILON) - newGeneratedToday,
   );
+  const newBudget = Math.min(newDailyQuota, Math.max(0, budget - dueTake));
   const newTake = Math.min(newC.length, Math.max(0, newBudget));
 
   // E6：review 在前、new 在后；priority 为各自列表内序号。
