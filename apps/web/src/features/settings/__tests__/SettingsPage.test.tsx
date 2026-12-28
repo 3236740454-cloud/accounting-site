@@ -29,6 +29,7 @@ vi.mock('../../../lib/api', () => {
 });
 
 import { useSessionStore } from '../../../stores/session';
+import { DEFAULT_THEME, THEME_STORAGE_KEY, useThemeStore } from '../../../stores/theme';
 import { SettingsPage } from '../SettingsPage';
 
 const USER: UserDTO = {
@@ -54,6 +55,9 @@ beforeEach(() => {
   apiMock.getMe.mockReset();
   apiMock.logout.mockReset().mockResolvedValue(undefined);
   apiMock.patchSettings.mockReset();
+  localStorage.clear();
+  useThemeStore.setState({ theme: DEFAULT_THEME });
+  document.documentElement.removeAttribute('data-theme');
   useSessionStore.setState({
     status: 'authenticated',
     user: USER,
@@ -70,6 +74,8 @@ afterEach(() => {
     settings: { ...DEFAULT_SETTINGS },
     error: null,
   });
+  useThemeStore.setState({ theme: DEFAULT_THEME });
+  document.documentElement.removeAttribute('data-theme');
   vi.restoreAllMocks();
 });
 
@@ -81,7 +87,7 @@ describe('SettingsPage', () => {
     expect(screen.getByTestId('settings-createdAt')).toHaveTextContent('2026-12-01T00:00:00.000Z');
     expect(screen.getByTestId('settings-recallMode')).toBeChecked();
     expect(screen.getByTestId('settings-showProgress')).toBeChecked();
-    expect(screen.getByTestId('settings-theme-' + DEFAULT_SETTINGS.theme)).toHaveAttribute('aria-checked', 'true');
+    expect(screen.getByTestId('settings-theme-' + DEFAULT_THEME)).toHaveAttribute('aria-checked', 'true');
     expect(screen.getByTestId('settings-targetRetention-value')).toHaveTextContent(
       `${Math.round(DEFAULT_SETTINGS.targetRetention * 100)}%`,
     );
@@ -100,7 +106,7 @@ describe('SettingsPage', () => {
     await waitFor(() => expect(screen.getByTestId('settings-recallMode')).not.toBeChecked());
   });
 
-  it('切换 showProgress 与主题（radio 语义）', async () => {
+  it('切换 showProgress 走服务端；主题（四套 radio）走本地并立即生效', async () => {
     const user = userEvent.setup();
     apiMock.patchSettings.mockImplementation(async (patch: Partial<SettingsDTO>) => ({
       ...DEFAULT_SETTINGS,
@@ -110,9 +116,20 @@ describe('SettingsPage', () => {
     await user.click(screen.getByTestId('settings-showProgress'));
     await waitFor(() => expect(apiMock.patchSettings).toHaveBeenCalledWith({ showProgress: false }));
 
-    await user.click(screen.getByTestId('settings-theme-dark'));
-    await waitFor(() => expect(apiMock.patchSettings).toHaveBeenCalledWith({ theme: 'dark' }));
-    await waitFor(() => expect(screen.getByTestId('settings-theme-dark')).toHaveAttribute('aria-checked', 'true'));
+    // 四套主题：纸墨账簿 / 数据终端 / 游戏大厅 / 极简瑞士。
+    for (const id of ['paper', 'terminal', 'lobby', 'swiss']) {
+      expect(screen.getByTestId(`settings-theme-${id}`)).toBeInTheDocument();
+    }
+    await user.click(screen.getByTestId('settings-theme-terminal'));
+    await waitFor(() => expect(screen.getByTestId('settings-theme-terminal')).toHaveAttribute('aria-checked', 'true'));
+    expect(document.documentElement).toHaveAttribute('data-theme', 'terminal');
+    expect(localStorage.getItem(THEME_STORAGE_KEY)).toBe('terminal');
+
+    await user.click(screen.getByTestId('settings-theme-swiss'));
+    await waitFor(() => expect(document.documentElement).toHaveAttribute('data-theme', 'swiss'));
+    expect(screen.getByTestId('settings-theme-swiss')).toHaveAttribute('aria-checked', 'true');
+    // 主题是本地偏好，不写服务端 settings.theme。
+    expect(apiMock.patchSettings).not.toHaveBeenCalledWith(expect.objectContaining({ theme: expect.anything() }));
   });
 
   it('目标保留率滑块松手后提交（键盘/指针），值显示同步', async () => {

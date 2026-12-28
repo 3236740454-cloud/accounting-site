@@ -7,6 +7,7 @@ import { toast } from '../../stores/toast';
 import { useUiStore } from '../../stores/ui';
 import { Icon } from '../Icon';
 import { RingProgress } from '../RingProgress';
+import { ThemeSwitcher } from './ThemeSwitcher';
 import styles from './Shell.module.css';
 
 /** 长按隐藏进度所需毫秒数（05 §3.1）。 */
@@ -217,6 +218,8 @@ export function TopBar() {
         >
           <Icon name="panel" size={20} />
         </button>
+
+        <ThemeSwitcher />
 
         {user ? (
           <div className={styles.menuWrap} ref={menuWrapRef}>

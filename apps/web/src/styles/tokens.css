@@ -1,43 +1,52 @@
 /*
- * design tokens —— T00 中性占位值（只保证可读与对比度）。
- * 最终配色/字体在 T05 风格 A/B/C（D 备选）选定后由 left-nav 定稿。
+ * design tokens —— 四套可切换主题（南哥 2026-12-28 定：A/B/C/D 全保留，右上角随时换）。
+ *
+ *   paper    A 纸墨账簿（默认）  暖纸 + 宋体 + 朱砂
+ *   terminal B 数据终端          深墨 + 全等宽 + 青绿
+ *   lobby    C 游戏大厅          电光紫 + 金 + 大圆角
+ *   swiss    D 极简瑞士          红黑 + 直角 + 大字
+ *
  * 命名遵循 05 §8 契约；组件只消费变量，禁止写死 hex。
+ * 由 stores/theme.ts 在 <html data-theme="..."> 上切换；值来自 docs/previews/README.md 的 token 草案，
+ * lead 按正式组件补齐了字阶与圆角/阴影的完整映射。
  */
-:root {
+:root,
+:root[data-theme='paper'] {
   color-scheme: light;
 
   /* 语义色板 */
-  --c-bg: #f6f5f2;
-  --c-surface: #ffffff;
-  --c-surface-2: #efede8;
-  --c-border: #d8d4cc;
-  --c-text: #1e1c19;
-  --c-text-muted: #625d55;
-  --c-accent: #2f5d8a;
-  --c-accent-contrast: #ffffff;
-  --c-success: #246b45;
-  --c-warn: #8a5a00;
-  --c-danger: #a4281f;
-  --c-info: #2b5f9e;
-  --c-focus: #2f5d8a;
+  --c-bg: #f4eee2;
+  --c-surface: #fcf8ef;
+  --c-surface-2: #efe6d5;
+  --c-border: #d9ccb4;
+  --c-border-strong: #b7a382;
+  --c-text: #2b241b;
+  --c-text-muted: #6d6150;
+  --c-accent: #9a2f1e;
+  --c-accent-contrast: #fff9ee;
+  --c-success: #3d6b4e;
+  --c-warn: #8a5f16;
+  --c-danger: #a3281b;
+  --c-info: #3c5a74;
+  --c-focus: #9a2f1e;
 
   /* 字体 */
-  --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
-  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-display: 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', 'STSong', SimSun, Georgia, serif;
+  --font-body: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace;
 
   /* 字阶 */
   --fs-xs: 12px;
   --fs-sm: 14px;
-  --fs-md: 16px;
-  --fs-lg: 18px;
-  --fs-xl: 22px;
-  --fs-2xl: 28px;
-  --fs-3xl: 36px;
-  --lh-tight: 1.25;
-  --lh-body: 1.6;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 21px;
+  --fs-2xl: 27px;
+  --fs-3xl: 34px;
+  --lh-tight: 1.3;
+  --lh-body: 1.75;
 
-  /* 间距（4 / 8 / 12 / 16 / 24 / 32 / 48 / 64） */
+  /* 间距 */
   --sp-1: 4px;
   --sp-2: 8px;
   --sp-3: 12px;
@@ -48,15 +57,15 @@
   --sp-8: 64px;
 
   /* 圆角 */
-  --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 16px;
+  --r-sm: 2px;
+  --r-md: 4px;
+  --r-lg: 8px;
   --r-full: 9999px;
 
   /* 阴影 */
-  --sh-1: 0 1px 2px rgba(30, 28, 25, 0.06);
-  --sh-2: 0 2px 8px rgba(30, 28, 25, 0.08);
-  --sh-3: 0 8px 24px rgba(30, 28, 25, 0.12);
+  --sh-1: 0 1px 0 rgba(43, 36, 27, 0.07);
+  --sh-2: 0 3px 10px rgba(43, 36, 27, 0.09);
+  --sh-3: 0 10px 26px rgba(43, 36, 27, 0.14);
 
   /* 层级 */
   --z-sticky: 10;
@@ -69,4 +78,135 @@
   --dur-base: 200ms;
   --dur-slow: 320ms;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ---------------- B 数据终端（深色） ---------------- */
+:root[data-theme='terminal'] {
+  color-scheme: dark;
+
+  --c-bg: #0a0e13;
+  --c-surface: #10161e;
+  --c-surface-2: #16202b;
+  --c-border: #243244;
+  --c-border-strong: #36506b;
+  --c-text: #d6e2ee;
+  --c-text-muted: #8397ab;
+  --c-accent: #4fd1c5;
+  --c-accent-contrast: #06201d;
+  --c-success: #4ade80;
+  --c-warn: #fbbf24;
+  --c-danger: #f87171;
+  --c-info: #60a5fa;
+  --c-focus: #4fd1c5;
+
+  --font-display: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Microsoft YaHei UI', 'PingFang SC', monospace;
+  --font-body: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Microsoft YaHei UI', 'PingFang SC', monospace;
+  --font-mono: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace;
+
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 13px;
+  --fs-lg: 15px;
+  --fs-xl: 18px;
+  --fs-2xl: 22px;
+  --fs-3xl: 28px;
+  --lh-tight: 1.2;
+  --lh-body: 1.6;
+
+  --r-sm: 2px;
+  --r-md: 3px;
+  --r-lg: 4px;
+  --r-full: 9999px;
+
+  --sh-1: 0 0 0 1px rgba(79, 209, 197, 0.08), 0 0 18px rgba(79, 209, 197, 0.05);
+  --sh-2: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --sh-3: 0 18px 44px rgba(0, 0, 0, 0.55);
+}
+
+/* ---------------- C 游戏大厅 ---------------- */
+:root[data-theme='lobby'] {
+  color-scheme: light;
+
+  --c-bg: #efebff;
+  --c-surface: #ffffff;
+  --c-surface-2: #f7f3ff;
+  --c-border: #e3dbff;
+  --c-border-strong: #c9bbff;
+  --c-text: #241b45;
+  --c-text-muted: #6e6390;
+  --c-accent: #6c4dff;
+  --c-accent-contrast: #ffffff;
+  --c-success: #0b7a45;
+  --c-warn: #b45309;
+  --c-danger: #d92d3a;
+  --c-info: #1d6fe0;
+  --c-focus: #6c4dff;
+  --c-gold: #ffc53d;
+  --c-gold-ink: #4a2c00;
+
+  --font-display: 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --font-body: 'PingFang SC', 'Microsoft YaHei', 'HarmonyOS Sans SC', 'Noto Sans SC', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace;
+
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 22px;
+  --fs-2xl: 26px;
+  --fs-3xl: 34px;
+  --lh-tight: 1.25;
+  --lh-body: 1.7;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-full: 9999px;
+
+  --sh-1: 0 2px 0 rgba(36, 27, 69, 0.08);
+  --sh-2: 0 10px 24px rgba(108, 77, 255, 0.16);
+  --sh-3: 0 18px 44px rgba(108, 77, 255, 0.24);
+}
+
+/* ---------------- D 极简瑞士 ---------------- */
+:root[data-theme='swiss'] {
+  color-scheme: light;
+
+  --c-bg: #f2f2ef;
+  --c-surface: #ffffff;
+  --c-surface-2: #e9e9e5;
+  --c-border: #111111;
+  --c-border-strong: #111111;
+  --c-text: #111111;
+  --c-text-muted: #666662;
+  --c-accent: #d0261a;
+  --c-accent-contrast: #ffffff;
+  --c-success: #157a4b;
+  --c-warn: #b35900;
+  --c-danger: #d92419;
+  --c-info: #1d4ed8;
+  --c-focus: #1d4ed8;
+
+  --font-display: 'Helvetica Neue', Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Helvetica Neue', Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace;
+
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 21px;
+  --fs-2xl: 30px;
+  --fs-3xl: 38px;
+  --lh-tight: 1.15;
+  --lh-body: 1.65;
+
+  --r-sm: 0px;
+  --r-md: 0px;
+  --r-lg: 0px;
+  --r-full: 0px;
+
+  --sh-1: none;
+  --sh-2: none;
+  --sh-3: none;
 }

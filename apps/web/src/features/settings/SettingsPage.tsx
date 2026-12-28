@@ -1,18 +1,13 @@
 import { useEffect, useId, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import type { SettingsDTO, SettingsPatch } from '@accounting/contracts';
+import type { SettingsPatch } from '@accounting/contracts';
 import { Button } from '../../components/Button';
 import { SectionHeader } from '../../components/SectionHeader';
 import { toast } from '../../stores/toast';
 import { useSessionStore } from '../../stores/session';
+import { THEMES, useThemeStore } from '../../stores/theme';
 import { describeApiError } from '../auth/errorText';
 import styles from './settings.module.css';
-
-const THEME_OPTIONS: Array<{ value: SettingsDTO['theme']; label: string }> = [
-  { value: 'light', label: '浅色' },
-  { value: 'dark', label: '深色' },
-  { value: 'system', label: '跟随系统' },
-];
 
 const RETENTION_MIN = 0.7;
 const RETENTION_MAX = 0.95;
@@ -27,13 +22,15 @@ function pct(v: number): string {
   return `${Math.round(v * 100)}%`;
 }
 
-/** /settings：账号信息 + 可改设置子集（recallMode / showProgress / theme / targetRetention）+ 登出。 */
+/** /settings：账号信息 + 可改设置子集（recallMode / showProgress / targetRetention）+ 主题（本地四套）+ 登出。 */
 export function SettingsPage() {
   const navigate = useNavigate();
   const user = useSessionStore((s) => s.user);
   const settings = useSessionStore((s) => s.settings);
   const patchSettings = useSessionStore((s) => s.patchSettings);
   const logout = useSessionStore((s) => s.logout);
+  const theme = useThemeStore((s) => s.theme);
+  const setTheme = useThemeStore((s) => s.setTheme);
   const [savingKey, setSavingKey] = useState<string | null>(null);
   const [loggingOut, setLoggingOut] = useState(false);
 
@@ -162,26 +159,28 @@ export function SettingsPage() {
         <div className={styles.row}>
           <div className={styles.rowText}>
             <span className={styles.rowTitle} id="settings-theme-label">
-              外观
+              主题
             </span>
-            <span className={styles.rowHint}>选择界面主题。</span>
+            <span className={styles.rowHint}>
+              四套外观（纸墨账簿 / 数据终端 / 游戏大厅 / 极简瑞士）随时换；右上角「主题」也能直接切换，偏好按设备记住。
+            </span>
           </div>
           <div className={styles.control}>
             <div className={styles.seg} role="radiogroup" aria-labelledby="settings-theme-label" data-testid="settings-theme-group">
-              {THEME_OPTIONS.map((opt) => (
+              {THEMES.map((opt) => (
                 <button
-                  key={opt.value}
+                  key={opt.id}
                   type="button"
                   role="radio"
-                  aria-checked={settings.theme === opt.value}
+                  aria-checked={theme === opt.id}
                   className={styles.segBtn}
-                  disabled={busy}
-                  data-testid={`settings-theme-${opt.value}`}
+                  data-testid={`settings-theme-${opt.id}`}
+                  title={`${opt.name} · ${opt.hint}`}
                   onClick={() => {
-                    if (settings.theme !== opt.value) saveSafe('theme', { theme: opt.value });
+                    if (theme !== opt.id) setTheme(opt.id);
                   }}
                 >
-                  {opt.label}
+                  {opt.name}
                 </button>
               ))}
             </div>

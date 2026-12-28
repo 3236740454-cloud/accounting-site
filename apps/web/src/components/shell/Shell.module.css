@@ -669,3 +669,146 @@
     transition: none;
   }
 }
+
+/* ---------------- ThemeSwitcher（右上角主题切换，南哥 2026-12-28） ---------------- */
+
+.themeWrap {
+  position: relative;
+  flex: none;
+}
+.themeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  min-width: 44px;
+  height: 44px;
+  padding: 0 var(--sp-2);
+  color: var(--c-text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-full);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+.themeBtn:hover {
+  background: var(--c-surface-2);
+}
+.themeBtn:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+.themeBtnLabel {
+  display: none;
+  white-space: nowrap;
+}
+.themeBtnChev {
+  flex: none;
+  color: var(--c-text-muted);
+}
+@media (min-width: 1180px) {
+  .themeBtnLabel {
+    display: inline;
+  }
+}
+.themeMenu {
+  position: fixed;
+  top: 60px;
+  right: var(--sp-3);
+  z-index: calc(var(--z-sticky) + 5);
+  width: min(300px, calc(100vw - 2 * var(--sp-4)));
+  padding: var(--sp-2);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--c-surface);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-3);
+}
+.themeMenuHead {
+  padding: var(--sp-1) var(--sp-2) var(--sp-2);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+  color: var(--c-text-muted);
+}
+.themeOption {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: 52px;
+  padding: var(--sp-2);
+  text-align: left;
+  color: var(--c-text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  font: inherit;
+  cursor: pointer;
+}
+.themeOption:hover {
+  background: var(--c-surface-2);
+}
+.themeOption:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: -2px;
+}
+.themeOption[aria-checked='true'] {
+  border-color: var(--c-accent);
+  background: color-mix(in srgb, var(--c-accent) 8%, var(--c-surface));
+}
+.themeSwatch {
+  flex: none;
+  display: inline-flex;
+  width: 42px;
+  height: 30px;
+  overflow: hidden;
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-sm);
+}
+.themeSwatch > span {
+  flex: 1 1 0;
+}
+.themeInfo {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.themeName {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.themeLatin {
+  margin-left: var(--sp-1);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--c-text-muted);
+}
+.themeHint {
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.themeCheck {
+  flex: none;
+  display: inline-flex;
+  color: var(--c-accent);
+}
+
+@media (max-width: 767px) {
+  .themeMenu {
+    top: 56px;
+    right: var(--sp-2);
+  }
+}

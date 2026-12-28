@@ -1,6 +1,6 @@
 # T05 · 风格预览（四版，待南哥选定）
 
-> 状态：**待南哥选定** · 2026-12-28 · 角色 left-nav · 任务 T05
+> 状态：**南哥已定（2026-12-28）——四套全部保留为可切换主题**（右上角「主题」随时换；正式 token 见 `apps/web/src/styles/tokens.css`，选型记录见 `docs/design/风格选定.md`）· 2026-12-28 · 角色 left-nav · 任务 T05
 > 本目录是「同一屏内容、四种气质」的静态视觉预览，供南哥选定 v1 视觉方向。选定后由 T06 把该版 token 落成正式的 `apps/web/src/styles/tokens.css`，并在 `docs/design/风格选定.md` 的选型记录表登记。**这里的 token 只是草案，不是最终 tokens.css。**
 
 ## 打开方式

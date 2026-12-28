@@ -3,8 +3,12 @@ import { createRoot } from 'react-dom/client';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { RouterProvider } from 'react-router-dom';
 import { router } from './router';
+import { initTheme } from './stores/theme';
 import './styles/tokens.css';
 import './styles/global.css';
+
+// 在 React 首次渲染前把已选主题（A/B/C/D）写到 <html data-theme>，避免刷新闪默认主题。
+initTheme();
 
 const queryClient = new QueryClient({
   defaultOptions: {
