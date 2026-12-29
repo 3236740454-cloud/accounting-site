@@ -1,9 +1,9 @@
-import { Hono } from 'hono';
+import { Hono, type Context } from 'hono';
 import type { QueueCandidate } from '@accounting/core';
 import type { SqlExecutor } from '@accounting/db';
 import { authMiddleware, isPublicApiPath } from './auth';
 import { createContentDirectoryProvider, type ContentDirectoryProvider } from './directory';
-import type { AppDeps } from './deps';
+import { resolveRequestEnv, type AppDeps } from './deps';
 import { DEFAULT_LLM_TIMEOUT_MS } from './llm';
 import type { AppBindings, AppEnv } from './types';
 import { HttpError, errorResponse } from './errors';
@@ -93,6 +93,32 @@ export function createApp(options: CreateAppOptions): Hono<AppEnv> {
     }
   });
 
+  // 跨站静态前端（如 GitHub Pages + 隧道 API）时的 CORS：仅当配置了 CORS_ORIGIN 才启用。
+  // 允许的来源逗号分隔；带 Origin 匹配时回显该来源并允许 credentials（配合 COOKIE_SAMESITE=None）。
+  app.use('/api/*', async (c, next) => {
+    const requestEnv = resolveRequestEnv(deps, c.env);
+    const corsOrigins = String(requestEnv.CORS_ORIGIN ?? '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (corsOrigins.length === 0) {
+      await next();
+      return;
+    }
+    const origin = c.req.header('origin');
+    if (origin && corsOrigins.includes(origin)) {
+      c.header('Access-Control-Allow-Origin', origin);
+      c.header('Vary', 'Origin');
+      c.header('Access-Control-Allow-Credentials', 'true');
+      c.header('Access-Control-Allow-Headers', 'Content-Type, Accept');
+      c.header('Access-Control-Allow-Methods', 'GET, POST, PATCH, DELETE, OPTIONS');
+    }
+    if (c.req.method === 'OPTIONS') {
+      return c.body(null, 204);
+    }
+    await next();
+  });
+
   // 鉴权中间件：除公开路径外，全部 /api/* 都要求有效 sid cookie。
   const requireAuth = authMiddleware(deps);
   app.use('/api/*', (c, next) => {
@@ -112,16 +138,40 @@ export function createApp(options: CreateAppOptions): Hono<AppEnv> {
   app.route('/api', feynmanRoutes(deps));
   app.route('/api', internalRoutes(deps));
 
-  app.notFound(() => errorResponse(404, 'NOT_FOUND', 'resource not found'));
+  // 直接返回原生 Response（notFound / onError）不会合并 c.header 预置头，这里手动补 CORS。
+  // 注意：必须用「新建 Response + 新 Headers」的方式补头，不能原地改 res.headers。
+  // @hono/node-server 在 overrideGlobalObjects 默认开启时会把全局 Response 换成轻量实现，
+  // 轻量实现把 #init.headers 与 res.headers 缓存的 Headers 分离：原地改 res.headers 后，
+  // 一旦 Hono 因后续 c.header('Cache-Control') 触发 `new Response(body, res)` 克隆，
+  // 克隆体回读的是原始 #init.headers，刚补的 CORS 头会全部丢失（表现为 401/404 无 ACAO）。
+  const attachCors = (c: Context<AppEnv>, res: Response): Response => {
+    const requestEnv = resolveRequestEnv(deps, c.env);
+    const origins = String(requestEnv.CORS_ORIGIN ?? '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const origin = c.req.header('origin');
+    if (origins.length > 0 && origin && origins.includes(origin)) {
+      const headers = new Headers(res.headers);
+      headers.set('Access-Control-Allow-Origin', origin);
+      headers.set('Access-Control-Allow-Credentials', 'true');
+      headers.set('Vary', 'Origin');
+      const rebuilt = new Response(res.body, { status: res.status, headers });
+      return rebuilt;
+    }
+    return res;
+  };
 
-  app.onError((err) => {
+  app.notFound((c) => attachCors(c, errorResponse(404, 'NOT_FOUND', 'resource not found')));
+
+  app.onError((err, c) => {
     if (err instanceof HttpError) {
-      return errorResponse(err.status, err.code, err.message, err.details);
+      return attachCors(c, errorResponse(err.status, err.code, err.message, err.details));
     }
     // 未预期错误：服务端留日志，响应不泄露堆栈/内部细节。
     // eslint-disable-next-line no-console
     console.error('[api] unhandled error:', err);
-    return errorResponse(500, 'INTERNAL', 'internal server error');
+    return attachCors(c, errorResponse(500, 'INTERNAL', 'internal server error'));
   });
 
   return app;

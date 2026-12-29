@@ -45,11 +45,20 @@ export function isPublicApiPath(method: string, path: string): boolean {
   return false;
 }
 
+/** sid cookie 的 SameSite：默认 Lax（同源部署）；跨站前端（COOKIE_SAMESITE=None）时放开。 */
+function sidSameSite(c: Context): 'Lax' | 'None' | 'Strict' {
+  const fromCtx = (c.env as { COOKIE_SAMESITE?: unknown } | undefined)?.COOKIE_SAMESITE;
+  const fromProcess =
+    typeof process !== 'undefined' && process.env ? process.env.COOKIE_SAMESITE : undefined;
+  const raw = fromCtx ?? fromProcess;
+  return raw === 'None' || raw === 'Strict' ? raw : 'Lax';
+}
+
 export function setSidCookie(c: Context, token: string): void {
   setCookie(c, SID_COOKIE, token, {
     httpOnly: true,
     secure: true,
-    sameSite: 'Lax',
+    sameSite: sidSameSite(c),
     path: '/',
     maxAge: SESSION_TTL_SECONDS,
   });
@@ -60,7 +69,7 @@ export function clearSidCookie(c: Context): void {
     path: '/',
     secure: true,
     httpOnly: true,
-    sameSite: 'Lax',
+    sameSite: sidSameSite(c),
   });
 }
 

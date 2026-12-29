@@ -76,6 +76,8 @@ const app = createApp({
     FEYNMAN_LLM_BASE_URL: readEnv('FEYNMAN_LLM_BASE_URL'),
     FEYNMAN_LLM_API_KEY: readEnv('FEYNMAN_LLM_API_KEY'),
     FEYNMAN_LLM_MODEL: readEnv('FEYNMAN_LLM_MODEL'),
+    CORS_ORIGIN: readEnv('CORS_ORIGIN'),
+    COOKIE_SAMESITE: readEnv('COOKIE_SAMESITE'),
   },
 });
 

@@ -9,6 +9,10 @@ export interface AppBindings {
   FEYNMAN_LLM_BASE_URL?: string;
   FEYNMAN_LLM_API_KEY?: string;
   FEYNMAN_LLM_MODEL?: string;
+  /** 跨站静态前端（如 GitHub Pages）部署时设置：逗号分隔的允许来源，配合 COOKIE_SAMESITE=None。 */
+  CORS_ORIGIN?: string;
+  /** sid cookie 的 SameSite 属性：默认 Lax；跨站前端需设为 None（必须 HTTPS）。 */
+  COOKIE_SAMESITE?: string;
   [key: string]: unknown;
 }
 
