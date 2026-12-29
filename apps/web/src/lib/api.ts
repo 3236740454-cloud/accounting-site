@@ -40,9 +40,23 @@ import type {
 
 /**
  * API 根地址：默认空字符串（同源 `/api/...`）。
- * 仅当静态前端与后端不在同一域名时用 VITE_API_BASE 指定（如 Pages 静态站 + 隧道 API）。
+ * 静态前端与后端不在同一域名时用 VITE_API_BASE 指定（如 Pages 静态站 + 隧道 API）。
+ * 运行时可由站点同目录的 `api-base.json` 覆盖（见 runtimeConfig.ts）：隧道地址变了只改那个 JSON，
+ * 无需重新构建前端。空值表示不覆盖、回退到构建时的 VITE_API_BASE。
  */
-export const API_BASE: string = (import.meta.env.VITE_API_BASE ?? '').replace(/\/+$/, '');
+const ENV_API_BASE: string = (import.meta.env.VITE_API_BASE ?? '').replace(/\/+$/, '');
+
+let runtimeApiBase: string | null = null;
+
+/** 设置运行时 API 根地址（空值 = 取消覆盖）。 */
+export function setApiBase(base: string | null | undefined): void {
+  runtimeApiBase = base ? base.replace(/\/+$/, '') : null;
+}
+
+/** 当前生效的 API 根地址（运行时覆盖优先，其次构建期 VITE_API_BASE，否则同源）。 */
+export function getApiBase(): string {
+  return runtimeApiBase || ENV_API_BASE;
+}
 
 /** 统一 API 客户端错误：携带 HTTP 状态、业务 code 与 details（对应契约 ApiError）。 */
 export class ApiClientError extends Error {
@@ -89,7 +103,7 @@ async function request<T>(path: string, options: RequestOptions = {}): Promise<T
 
   let res: Response;
   try {
-    res = await fetch(`${API_BASE}${path}`, {
+    res = await fetch(`${getApiBase()}${path}`, {
       method,
       credentials: 'include',
       cache: 'no-store',

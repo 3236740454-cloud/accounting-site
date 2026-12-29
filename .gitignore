@@ -14,3 +14,6 @@ test-results/
 *.log
 .DS_Store
 Thumbs.db
+
+# Windows 保留设备名：MSYS/Git 会把 CON 当作未跟踪文件，实际无法 stat/删除
+/CON
